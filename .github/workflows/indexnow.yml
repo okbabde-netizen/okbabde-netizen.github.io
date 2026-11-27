@@ -1,0 +1,73 @@
+name: IndexNow Automation
+
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Submit published URLs to IndexNow
+        env:
+          SITE_URL: https://okbabde-netizen.github.io
+          INDEXNOW_KEY: ad323d7ba4ec4b3bb8520ed5dfd645ae
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+          import xml.etree.ElementTree as ET
+
+          site = os.environ["SITE_URL"]
+          key = os.environ["INDEXNOW_KEY"]
+
+          with urllib.request.urlopen(site + "/sitemap.xml", timeout=30) as response:
+              root = ET.fromstring(response.read())
+
+          urls = list(dict.fromkeys(
+              node.text.strip()
+              for node in root.findall(".//{*}loc")
+              if node.text and node.text.strip().startswith(site + "/")
+          ))
+
+          if not urls:
+              raise SystemExit("No URLs found in sitemap.")
+
+          payload = {
+              "host": "okbabde-netizen.github.io",
+              "key": key,
+              "keyLocation": site + "/" + key + ".txt",
+              "urlList": urls
+          }
+
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+
+          print("Submitting URLs:")
+          for url in urls:
+              print(url)
+
+          try:
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  print("IndexNow HTTP status:", response.status)
+                  if response.status not in (200, 202):
+                      raise SystemExit("Unexpected response.")
+          except urllib.error.HTTPError as error:
+              print("IndexNow HTTP error:", error.code)
+              print(error.read().decode("utf-8", errors="replace"))
+              raise SystemExit(1)
+          PY
