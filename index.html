@@ -4,6 +4,25 @@
 <head>
 
 <meta charset="utf-8">
+  <!-- Google Consent Mode V2 - Default Privacy Settings -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+</script>
+<!-- End Google Consent Mode V2 -->
+  <!-- Google Tag Manager -->
+<script>
+  gtag('js', new Date());
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K55XBTFS"></script>
+<!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Okba Abdelaoui | Academic Research &amp; Publications</title>
@@ -339,5 +358,151 @@ https://doi.org/10.2478/ceej-2024-0017
 <section id="about" aria-labelledby="about-heading"><h2 id="about-heading">Academic profile</h2><p>Full Professor of Economics at the University of El Oued, Algeria, specializing in international economics, environmental economics, sustainable development and applied econometrics.</p><details><summary>Author name variants</summary><p>Also published as Okba Abdellaoui, Abdellaoui Okba, Abdelaoui Okba and Okba Ahmed Abdelaoui.</p></details><h3>Research collaboration</h3><p>For academic research interests and institutional information, consult the <a href="https://research.univ-eloued.dz/en/persons/okba-abdellaoui/">institutional research profile</a>.</p></section>
 </main>
 <footer class="site-footer"><div class="footer-grid"><div><strong>Okba Abdelaoui</strong><br>Academic Research &amp; Publications</div><div><a href="https://www.univ-eloued.dz/">University of El Oued, Algeria</a><br><a href="https://ror.org/05416s909">Institutional ROR</a></div><div><a href="ar.html" lang="ar" dir="rtl">العربية</a><br><a href="#main-content">Back to top</a></div></div></footer>
+<!-- Research Impact 2030 - Privacy Consent Banner -->
+
+<section id="privacy-banner"
+  aria-labelledby="privacy-title"
+  hidden
+  style="position:fixed;bottom:20px;left:20px;right:20px;
+  max-width:760px;margin:auto;padding:24px;
+  background:#ffffff;color:#142b45;
+  border:1px solid #dbe4ec;border-radius:14px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.15);
+  z-index:9999;box-sizing:border-box;">
+
+  <h2 id="privacy-title"
+    style="font-size:20px;margin:0 0 10px;">
+    Privacy &amp; Analytics Preferences
+  </h2>
+
+  <p style="font-size:14px;line-height:1.7;margin:0 0 18px;">
+    This academic website uses optional analytics to understand
+    how visitors discover and engage with research publications
+    and scientific resources. Analytics are activated only with
+    your consent. Advertising and personalized advertising
+    remain disabled.
+  </p>
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;">
+
+    <button id="accept-analytics" type="button"
+      style="background:#142b45;color:#ffffff;
+      padding:12px 20px;border:1px solid #142b45;
+      border-radius:7px;cursor:pointer;font-weight:600;">
+      Accept Analytics
+    </button>
+
+    <button id="reject-analytics" type="button"
+      style="background:#142b45;color:#ffffff;
+      padding:12px 20px;border:1px solid #142b45;
+      border-radius:7px;cursor:pointer;font-weight:600;">
+      Reject Analytics
+    </button>
+
+  </div>
+
+</section>
+
+<button id="privacy-settings" type="button"
+  style="position:fixed;bottom:12px;right:12px;
+  background:#ffffff;color:#142b45;
+  border:1px solid #142b45;border-radius:6px;
+  padding:8px 12px;font-size:12px;
+  cursor:pointer;z-index:9998;">
+  Privacy Settings
+</button>
+
+<!-- End Privacy Consent Banner -->
+  <!-- Research Impact 2030 - Consent Management Logic -->
+
+<script>
+(function () {
+  'use strict';
+
+  const consentKey = 'academic_analytics_consent_v1';
+
+  const banner = document.getElementById('privacy-banner');
+  const acceptButton = document.getElementById('accept-analytics');
+  const rejectButton = document.getElementById('reject-analytics');
+  const settingsButton = document.getElementById('privacy-settings');
+
+  function readConsent() {
+    try {
+      return localStorage.getItem(consentKey);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveConsent(value) {
+    try {
+      localStorage.setItem(consentKey, value);
+    } catch (error) {
+      console.warn('Consent preference could not be stored.');
+    }
+  }
+
+  function applyConsent(granted) {
+
+    gtag('consent', 'update', {
+      'analytics_storage': granted ? 'granted' : 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+
+    if (granted) {
+      window.dataLayer.push({
+        event: 'analytics_consent_granted'
+      });
+    }
+  }
+
+  function setConsent(granted) {
+
+    const previousConsent = readConsent();
+
+    saveConsent(granted ? 'granted' : 'denied');
+
+    applyConsent(granted);
+
+    banner.hidden = true;
+
+    if (!granted && previousConsent === 'granted') {
+      window.location.reload();
+    }
+  }
+
+  acceptButton.addEventListener('click', function () {
+    setConsent(true);
+  });
+
+  rejectButton.addEventListener('click', function () {
+    setConsent(false);
+  });
+
+  settingsButton.addEventListener('click', function () {
+    banner.hidden = false;
+    acceptButton.focus();
+  });
+
+  const storedConsent = readConsent();
+
+  if (storedConsent === 'granted') {
+    applyConsent(true);
+    banner.hidden = true;
+
+  } else if (storedConsent === 'denied') {
+    applyConsent(false);
+    banner.hidden = true;
+
+  } else {
+    banner.hidden = false;
+  }
+
+})();
+</script>
+
+<!-- End Consent Management Logic -->
 </body>
 </html>
