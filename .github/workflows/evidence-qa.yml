@@ -10,8 +10,8 @@ jobs:
   evidence:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - run: npm install --no-save playwright @axe-core/playwright
@@ -40,7 +40,8 @@ jobs:
           import assert from 'node:assert/strict';
           const browser=await chromium.launch();
           for(const width of [390,1280]){
-            const page=await browser.newPage({viewport:{width,height:900}});
+            const context=await browser.newContext({viewport:{width,height:900}});
+            const page=await context.newPage();
             const errors=[];
             page.on('pageerror',e=>errors.push(e.message));
             await page.goto('http://127.0.0.1:8765/renewable-energy.html');
@@ -58,7 +59,7 @@ jobs:
             const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
             console.log(JSON.stringify(violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))));
             assert.equal(violations.length,0);
-            await page.close();
+            await context.close();
           }
           await browser.close();
           JS
