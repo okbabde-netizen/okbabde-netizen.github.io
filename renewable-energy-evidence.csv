@@ -1,0 +1,193 @@
+variable,model,quantile,coefficient,significance,p_upper_bound,standard_error,exact_p_value,observations,table,page
+"Environmental policy stringency","Pooled",,-0.273,"***",0.01,,,1056,3,259
+"Environmental policy stringency","Fixed",,0.152,"***",0.01,,,1056,3,259
+"Environmental policy stringency","Random",,0.145,"***",0.01,,,1056,3,259
+"Environmental policy stringency","GLS",,0.056,"***",0.01,,,1056,3,259
+"Environmentally related tax revenue","Pooled",,-0.161,"***",0.01,,,1056,3,259
+"Environmentally related tax revenue","Fixed",,-0.029,"NS",,,,1056,3,259
+"Environmentally related tax revenue","Random",,-0.038,"NS",,,,1056,3,259
+"Environmentally related tax revenue","GLS",,0.08,"***",0.01,,,1056,3,259
+"CO2 emissions","Pooled",,-0.045,"NS",,,,1056,3,259
+"CO2 emissions","Fixed",,-1.297,"***",0.01,,,1056,3,259
+"CO2 emissions","Random",,-0.805,"***",0.01,,,1056,3,259
+"CO2 emissions","GLS",,0.203,"***",0.01,,,1056,3,259
+"Patent applications","Pooled",,-0.208,"***",0.01,,,1056,3,259
+"Patent applications","Fixed",,0.026,"NS",,,,1056,3,259
+"Patent applications","Random",,0.016,"NS",,,,1056,3,259
+"Patent applications","GLS",,0.196,"***",0.01,,,1056,3,259
+"Research and development expenditure","Pooled",,0.428,"***",0.01,,,1056,3,259
+"Research and development expenditure","Fixed",,0.433,"***",0.01,,,1056,3,259
+"Research and development expenditure","Random",,0.443,"***",0.01,,,1056,3,259
+"Research and development expenditure","GLS",,-0.028,"***",0.01,,,1056,3,259
+"Growth rate","Pooled",,-0.014,"NS",,,,1056,3,259
+"Growth rate","Fixed",,-0.034,"***",0.01,,,1056,3,259
+"Growth rate","Random",,-0.031,"***",0.01,,,1056,3,259
+"Growth rate","GLS",,-0.004,"***",0.01,,,1056,3,259
+"Gross fixed capital formation","Pooled",,1.077,"***",0.01,,,1056,3,259
+"Gross fixed capital formation","Fixed",,0.44,"***",0.01,,,1056,3,259
+"Gross fixed capital formation","Random",,0.475,"***",0.01,,,1056,3,259
+"Gross fixed capital formation","GLS",,0.286,"***",0.01,,,1056,3,259
+"Constant","Pooled",,-14.236,"***",0.01,,,1056,3,259
+"Constant","Fixed",,12.773,"***",0.01,,,1056,3,259
+"Constant","Random",,6.329,"***",0.01,,,1056,3,259
+"Constant","GLS",,-1.848,"***",0.01,,,1056,3,259
+"Environmental policy stringency","Non-robust",10,-0.177,"NS",,,,1056,4,259
+"Environmental policy stringency","Non-robust",25,0.177,"*",0.1,,,1056,4,259
+"Environmental policy stringency","Non-robust",50,0.201,"***",0.01,,,1056,4,259
+"Environmental policy stringency","Non-robust",75,0.563,"***",0.01,,,1056,4,259
+"Environmental policy stringency","Non-robust",90,-0.016,"NS",,,,1056,4,259
+"Environmentally related tax revenue","Non-robust",10,0.184,"NS",,,,1056,4,259
+"Environmentally related tax revenue","Non-robust",25,0.241,"***",0.01,,,1056,4,259
+"Environmentally related tax revenue","Non-robust",50,-0.086,"NS",,,,1056,4,259
+"Environmentally related tax revenue","Non-robust",75,-0.013,"NS",,,,1056,4,259
+"Environmentally related tax revenue","Non-robust",90,-0.159,"**",0.05,,,1056,4,259
+"CO2 emissions","Non-robust",10,-2.585,"***",0.01,,,1056,4,259
+"CO2 emissions","Non-robust",25,-0.698,"**",0.05,,,1056,4,259
+"CO2 emissions","Non-robust",50,-0.01,"NS",,,,1056,4,259
+"CO2 emissions","Non-robust",75,-1,"***",0.01,,,1056,4,259
+"CO2 emissions","Non-robust",90,-2.162,"***",0.01,,,1056,4,259
+"Patent applications","Non-robust",10,-0.779,"***",0.01,,,1056,4,259
+"Patent applications","Non-robust",25,-0.188,"NS",,,,1056,4,259
+"Patent applications","Non-robust",50,0.115,"NS",,,,1056,4,259
+"Patent applications","Non-robust",75,0.043,"NS",,,,1056,4,259
+"Patent applications","Non-robust",90,-0.056,"NS",,,,1056,4,259
+"Research and development expenditure","Non-robust",10,0.862,"***",0.01,,,1056,4,259
+"Research and development expenditure","Non-robust",25,1.074,"***",0.01,,,1056,4,259
+"Research and development expenditure","Non-robust",50,0.196,"*",0.1,,,1056,4,259
+"Research and development expenditure","Non-robust",75,-0.148,"NS",,,,1056,4,259
+"Research and development expenditure","Non-robust",90,0.391,"***",0.01,,,1056,4,259
+"Growth rate","Non-robust",10,-0.017,"NS",,,,1056,4,259
+"Growth rate","Non-robust",25,-0.035,"***",0.01,,,1056,4,259
+"Growth rate","Non-robust",50,-0.045,"***",0.01,,,1056,4,259
+"Growth rate","Non-robust",75,-0.011,"NS",,,,1056,4,259
+"Growth rate","Non-robust",90,-0.013,"NS",,,,1056,4,259
+"Gross fixed capital formation","Non-robust",10,2.201,"***",0.01,,,1056,4,259
+"Gross fixed capital formation","Non-robust",25,0.658,"***",0.01,,,1056,4,259
+"Gross fixed capital formation","Non-robust",50,0.182,"NS",,,,1056,4,259
+"Gross fixed capital formation","Non-robust",75,-0.65,"***",0.01,,,1056,4,259
+"Gross fixed capital formation","Non-robust",90,-0.128,"NS",,,,1056,4,259
+"Constant","Non-robust",10,-14.352,"*",0.1,,,1056,4,259
+"Constant","Non-robust",25,-2.208,"NS",,,,1056,4,259
+"Constant","Non-robust",50,4.678,"NS",,,,1056,4,259
+"Constant","Non-robust",75,37.747,"***",0.01,,,1056,4,259
+"Constant","Non-robust",90,40.951,"***",0.01,,,1056,4,259
+"Environmental policy stringency","Cluster-robust",10,-0.177,"NS",,,,1056,5,260
+"Environmental policy stringency","Cluster-robust",25,0.177,"NS",,,,1056,5,260
+"Environmental policy stringency","Cluster-robust",50,0.201,"NS",,,,1056,5,260
+"Environmental policy stringency","Cluster-robust",75,0.563,"**",0.05,,,1056,5,260
+"Environmental policy stringency","Cluster-robust",90,-0.016,"NS",,,,1056,5,260
+"Environmentally related tax revenue","Cluster-robust",10,0.184,"NS",,,,1056,5,260
+"Environmentally related tax revenue","Cluster-robust",25,0.241,"*",0.1,,,1056,5,260
+"Environmentally related tax revenue","Cluster-robust",50,-0.086,"NS",,,,1056,5,260
+"Environmentally related tax revenue","Cluster-robust",75,-0.013,"NS",,,,1056,5,260
+"Environmentally related tax revenue","Cluster-robust",90,-0.159,"NS",,,,1056,5,260
+"CO2 emissions","Cluster-robust",10,-2.585,"*",0.1,,,1056,5,260
+"CO2 emissions","Cluster-robust",25,-0.698,"NS",,,,1056,5,260
+"CO2 emissions","Cluster-robust",50,-0.01,"NS",,,,1056,5,260
+"CO2 emissions","Cluster-robust",75,-1,"NS",,,,1056,5,260
+"CO2 emissions","Cluster-robust",90,-2.162,"*",0.1,,,1056,5,260
+"Patent applications","Cluster-robust",10,-0.779,"NS",,,,1056,5,260
+"Patent applications","Cluster-robust",25,-0.188,"NS",,,,1056,5,260
+"Patent applications","Cluster-robust",50,0.115,"NS",,,,1056,5,260
+"Patent applications","Cluster-robust",75,0.043,"NS",,,,1056,5,260
+"Patent applications","Cluster-robust",90,-0.056,"NS",,,,1056,5,260
+"Research and development expenditure","Cluster-robust",10,0.862,"NS",,,,1056,5,260
+"Research and development expenditure","Cluster-robust",25,1.074,"**",0.05,,,1056,5,260
+"Research and development expenditure","Cluster-robust",50,0.196,"NS",,,,1056,5,260
+"Research and development expenditure","Cluster-robust",75,-0.148,"NS",,,,1056,5,260
+"Research and development expenditure","Cluster-robust",90,0.391,"*",0.1,,,1056,5,260
+"Growth rate","Cluster-robust",10,-0.017,"NS",,,,1056,5,260
+"Growth rate","Cluster-robust",25,-0.035,"NS",,,,1056,5,260
+"Growth rate","Cluster-robust",50,-0.045,"*",0.1,,,1056,5,260
+"Growth rate","Cluster-robust",75,-0.011,"NS",,,,1056,5,260
+"Growth rate","Cluster-robust",90,-0.013,"NS",,,,1056,5,260
+"Gross fixed capital formation","Cluster-robust",10,2.201,"**",0.05,,,1056,5,260
+"Gross fixed capital formation","Cluster-robust",25,0.658,"NS",,,,1056,5,260
+"Gross fixed capital formation","Cluster-robust",50,0.182,"NS",,,,1056,5,260
+"Gross fixed capital formation","Cluster-robust",75,-0.65,"**",0.05,,,1056,5,260
+"Gross fixed capital formation","Cluster-robust",90,-0.128,"NS",,,,1056,5,260
+"Constant","Cluster-robust",10,-14.352,"NS",,,,1056,5,260
+"Constant","Cluster-robust",25,-2.208,"NS",,,,1056,5,260
+"Constant","Cluster-robust",50,4.678,"NS",,,,1056,5,260
+"Constant","Cluster-robust",75,37.747,"***",0.01,,,1056,5,260
+"Constant","Cluster-robust",90,40.951,"***",0.01,,,1056,5,260
+"Environmental policy stringency","Bootstrap",10,-0.177,"NS",,,,1056,6,260
+"Environmental policy stringency","Bootstrap",25,0.177,"**",0.05,,,1056,6,260
+"Environmental policy stringency","Bootstrap",50,0.201,"***",0.01,,,1056,6,260
+"Environmental policy stringency","Bootstrap",75,0.563,"***",0.01,,,1056,6,260
+"Environmental policy stringency","Bootstrap",90,-0.016,"NS",,,,1056,6,260
+"Environmentally related tax revenue","Bootstrap",10,0.184,"NS",,,,1056,6,260
+"Environmentally related tax revenue","Bootstrap",25,0.241,"**",0.05,,,1056,6,260
+"Environmentally related tax revenue","Bootstrap",50,-0.086,"*",0.1,,,1056,6,260
+"Environmentally related tax revenue","Bootstrap",75,-0.013,"NS",,,,1056,6,260
+"Environmentally related tax revenue","Bootstrap",90,-0.159,"**",0.05,,,1056,6,260
+"CO2 emissions","Bootstrap",10,-2.585,"***",0.01,,,1056,6,260
+"CO2 emissions","Bootstrap",25,-0.698,"**",0.05,,,1056,6,260
+"CO2 emissions","Bootstrap",50,-0.01,"NS",,,,1056,6,260
+"CO2 emissions","Bootstrap",75,-1,"***",0.01,,,1056,6,260
+"CO2 emissions","Bootstrap",90,-2.162,"***",0.01,,,1056,6,260
+"Patent applications","Bootstrap",10,-0.779,"***",0.01,,,1056,6,260
+"Patent applications","Bootstrap",25,-0.188,"NS",,,,1056,6,260
+"Patent applications","Bootstrap",50,0.115,"NS",,,,1056,6,260
+"Patent applications","Bootstrap",75,0.043,"NS",,,,1056,6,260
+"Patent applications","Bootstrap",90,-0.056,"NS",,,,1056,6,260
+"Research and development expenditure","Bootstrap",10,0.862,"***",0.01,,,1056,6,260
+"Research and development expenditure","Bootstrap",25,1.074,"***",0.01,,,1056,6,260
+"Research and development expenditure","Bootstrap",50,0.196,"*",0.1,,,1056,6,260
+"Research and development expenditure","Bootstrap",75,-0.148,"NS",,,,1056,6,260
+"Research and development expenditure","Bootstrap",90,0.391,"***",0.01,,,1056,6,260
+"Growth rate","Bootstrap",10,-0.017,"NS",,,,1056,6,260
+"Growth rate","Bootstrap",25,-0.035,"***",0.01,,,1056,6,260
+"Growth rate","Bootstrap",50,-0.045,"***",0.01,,,1056,6,260
+"Growth rate","Bootstrap",75,-0.011,"NS",,,,1056,6,260
+"Growth rate","Bootstrap",90,-0.013,"NS",,,,1056,6,260
+"Gross fixed capital formation","Bootstrap",10,2.201,"***",0.01,,,1056,6,260
+"Gross fixed capital formation","Bootstrap",25,0.658,"***",0.01,,,1056,6,260
+"Gross fixed capital formation","Bootstrap",50,0.182,"**",0.05,,,1056,6,260
+"Gross fixed capital formation","Bootstrap",75,-0.65,"***",0.01,,,1056,6,260
+"Gross fixed capital formation","Bootstrap",90,-0.128,"NS",,,,1056,6,260
+"Constant","Bootstrap",10,-14.352,"NS",,,,1056,6,260
+"Constant","Bootstrap",25,-2.208,"NS",,,,1056,6,260
+"Constant","Bootstrap",50,4.678,"NS",,,,1056,6,260
+"Constant","Bootstrap",75,37.747,"***",0.01,,,1056,6,260
+"Constant","Bootstrap",90,40.951,"***",0.01,,,1056,6,260
+"Environmental policy stringency","Cluster-bootstrap",10,-0.177,"NS",,,,1056,7,261
+"Environmental policy stringency","Cluster-bootstrap",25,0.177,"NS",,,,1056,7,261
+"Environmental policy stringency","Cluster-bootstrap",50,0.201,"NS",,,,1056,7,261
+"Environmental policy stringency","Cluster-bootstrap",75,0.563,"***",0.01,,,1056,7,261
+"Environmental policy stringency","Cluster-bootstrap",90,-0.016,"NS",,,,1056,7,261
+"Environmentally related tax revenue","Cluster-bootstrap",10,0.184,"NS",,,,1056,7,261
+"Environmentally related tax revenue","Cluster-bootstrap",25,0.241,"NS",,,,1056,7,261
+"Environmentally related tax revenue","Cluster-bootstrap",50,-0.086,"NS",,,,1056,7,261
+"Environmentally related tax revenue","Cluster-bootstrap",75,-0.013,"NS",,,,1056,7,261
+"Environmentally related tax revenue","Cluster-bootstrap",90,-0.159,"NS",,,,1056,7,261
+"CO2 emissions","Cluster-bootstrap",10,-2.585,"NS",,,,1056,7,261
+"CO2 emissions","Cluster-bootstrap",25,-0.698,"NS",,,,1056,7,261
+"CO2 emissions","Cluster-bootstrap",50,-0.01,"NS",,,,1056,7,261
+"CO2 emissions","Cluster-bootstrap",75,-1,"NS",,,,1056,7,261
+"CO2 emissions","Cluster-bootstrap",90,-2.162,"***",0.01,,,1056,7,261
+"Patent applications","Cluster-bootstrap",10,-0.779,"NS",,,,1056,7,261
+"Patent applications","Cluster-bootstrap",25,-0.188,"NS",,,,1056,7,261
+"Patent applications","Cluster-bootstrap",50,0.115,"NS",,,,1056,7,261
+"Patent applications","Cluster-bootstrap",75,0.043,"NS",,,,1056,7,261
+"Patent applications","Cluster-bootstrap",90,-0.056,"NS",,,,1056,7,261
+"Research and development expenditure","Cluster-bootstrap",10,0.862,"NS",,,,1056,7,261
+"Research and development expenditure","Cluster-bootstrap",25,1.074,"*",0.1,,,1056,7,261
+"Research and development expenditure","Cluster-bootstrap",50,0.196,"NS",,,,1056,7,261
+"Research and development expenditure","Cluster-bootstrap",75,-0.148,"NS",,,,1056,7,261
+"Research and development expenditure","Cluster-bootstrap",90,0.391,"NS",,,,1056,7,261
+"Growth rate","Cluster-bootstrap",10,-0.017,"NS",,,,1056,7,261
+"Growth rate","Cluster-bootstrap",25,-0.035,"NS",,,,1056,7,261
+"Growth rate","Cluster-bootstrap",50,-0.045,"NS",,,,1056,7,261
+"Growth rate","Cluster-bootstrap",75,-0.011,"NS",,,,1056,7,261
+"Growth rate","Cluster-bootstrap",90,-0.013,"NS",,,,1056,7,261
+"Gross fixed capital formation","Cluster-bootstrap",10,2.201,"**",0.05,,,1056,7,261
+"Gross fixed capital formation","Cluster-bootstrap",25,0.658,"NS",,,,1056,7,261
+"Gross fixed capital formation","Cluster-bootstrap",50,0.182,"NS",,,,1056,7,261
+"Gross fixed capital formation","Cluster-bootstrap",75,-0.65,"**",0.05,,,1056,7,261
+"Gross fixed capital formation","Cluster-bootstrap",90,-0.128,"NS",,,,1056,7,261
+"Constant","Cluster-bootstrap",10,-14.352,"NS",,,,1056,7,261
+"Constant","Cluster-bootstrap",25,-2.208,"NS",,,,1056,7,261
+"Constant","Cluster-bootstrap",50,4.678,"NS",,,,1056,7,261
+"Constant","Cluster-bootstrap",75,37.747,"***",0.01,,,1056,7,261
+"Constant","Cluster-bootstrap",90,40.951,"***",0.01,,,1056,7,261
