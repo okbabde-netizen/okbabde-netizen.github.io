@@ -1,0 +1,23 @@
+{
+  "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+  "authors": [
+    "Amal Rahmane",
+    "Okba Abdelaoui",
+    "Issam Djouadi"
+  ],
+  "doi": "10.2478/ceej-2024-0017",
+  "year": 2024,
+  "journal": "Central European Economic Journal",
+  "volume": 11,
+  "issue": 58,
+  "pages": "252–268",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "countries": 33,
+  "period": [
+    1990,
+    2021
+  ],
+  "observations": 1056,
+  "source": "Tables 3–7, pp. 259–261",
+  "note": "Transcribed and reorganized from the published article. NS means not significant at 10%; exact p-values, standard errors and confidence intervals are not reported in these tables. Repeated quantile coefficients reflect alternative inference methods, not independent estimates. Associations are not causal estimates."
+}
