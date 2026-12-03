@@ -108,6 +108,43 @@
         "Bai–Perron least squares with multiple structural breaks"
       ],
       "interpretation": "Seven estimated structural breaks and eight regimes in the S&P 500 index level, 1 March 2020–14 April 2022. Health and monetary coefficients vary; no causal inference."
+    },
+    {
+      "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
+      "citation": "Khaldi, K., Abdelaoui, O., & Mekhzoumi, L. (2024). Zagreb International Review of Economics & Business, 27(2), 199–222.",
+      "doi": "10.2478/zireb-2024-0023",
+      "authors": [
+        "Khalifa Khaldi",
+        "Okba Abdelaoui",
+        "Lotfi Mekhzoumi"
+      ],
+      "official": "https://doi.org/10.2478/zireb-2024-0023",
+      "brief": "https://okbabde-netizen.github.io/trade-facilitation-human-development.html",
+      "fullText": "https://hrcak.srce.hr/en/file/467345",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/trade-facilitation-human-development-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/trade-facilitation-human-development-evidence.csv",
+        "source": "Selected numerical facts: Tables 2–4, 6–10 and Figure 2, pp.206–214; no original article or modified article redistributed.",
+        "records": 79
+      },
+      "visual": "https://okbabde-netizen.github.io/trade-facilitation-human-development-graphical-abstract.svg",
+      "sample": {
+        "countries": 24,
+        "period": [
+          2007,
+          2019
+        ],
+        "descriptiveObservations": 311,
+        "reportedModelObservations": 312
+      },
+      "methods": [
+        "FGLS",
+        "FGLS-igls",
+        "PCSE",
+        "Driscoll–Kraay"
+      ],
+      "interpretation": "Container traffic is positive and marked significant in all four estimators; port quality and customs efficiency change sign. Unit-normalized contrasts are editorial calculations, not causal rankings.",
+      "sourceLicense": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
   ]
 }
