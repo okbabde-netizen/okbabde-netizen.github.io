@@ -1,0 +1,36 @@
+name: Corruption evidence QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [research-impact/corruption-growth-v1]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check corruption-growth-explorers.js && node --check corruption-growth-comparison.js
+      - run: |
+          python - <<'PY'
+          import json,csv
+          d=json.load(open('corruption-growth-evidence.json'))
+          rows=list(csv.DictReader(open('corruption-growth-regression-diagnostics.csv')))
+          assert len(rows)==len(d['records'])==118
+          for a,b in zip(rows,d['records']):
+              assert all(str(b[k])==a[k] or (k=='value' and float(a[k])==b[k]) for k in a)
+          assert len(d['sample']['countries'])==23
+          assert d['threshold']['ci95'][0]<d['threshold']['estimate']<d['threshold']['ci95'][1]
+          PY
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          (async()=>{const browser=await chromium.launch();try{for(const width of [390,1280]){const ctx=await browser.newContext({viewport:{width,height:900}});const page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('file://'+process.cwd()+'/corruption-economic-growth.html');for(const m of ['2','4','6']){await page.selectOption('#curve-model',m);await page.selectOption('#curve-mode','marginal');if(!(await page.locator('#curve-output').innerText()).includes('stationary point'))throw Error('curve');}for(const m of ['1','2','3','4','5','6']){await page.selectOption('#regime-model',m);await page.selectOption('#diagnostic-model',m);if(!(await page.locator('#diagnostic-output').innerText()).includes('Model '+m))throw Error('comparison');}if(errors.length)throw Error(errors.join(';'));if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('horizontal overflow');const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();if(a.violations.length)throw Error(JSON.stringify(a.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));await ctx.close();}}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
