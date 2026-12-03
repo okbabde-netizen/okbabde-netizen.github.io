@@ -1269,6 +1269,90 @@
     "Blank model cells omitted, not zero.",
     "Stars reproduced as printed; no exact p-values or standard errors inferred.",
     "Quadratic turning points and investment threshold are distinct.",
-    "Correlation signs transcribed from table image."
-  ]
+    "Correlation signs transcribed from table image.",
+    "Table 7 model ordering differs from equations 2–5 on pp.55–56; use printed Table 7 column labels.",
+    "Threshold tests are sequential: double threshold not rejected; triple test also reported significant but not selected.",
+    "No covariance matrix supplied; marginal effect confidence intervals cannot be calculated.",
+    "Difference-GMM described in text; Table 6 also labels GMM instruments for levels; exact instrument specification requires clarification."
+  ],
+  "variables": {
+    "LY": {
+      "definition": "Log of expenditure-side real GDP at chained PPPs per capita",
+      "source": "Penn World Table 10.0"
+    },
+    "Inv": {
+      "definition": "Gross fixed capital formation share of GDP",
+      "source": "Penn World Table 10.0"
+    },
+    "Hc": {
+      "definition": "Human capital index based on schooling and returns to education",
+      "source": "Penn World Table 10.0"
+    },
+    "Ope": {
+      "definition": "Trade share of GDP",
+      "source": "Penn World Table 10.0"
+    },
+    "Cg": {
+      "definition": "Government final consumption expenditure share of GDP",
+      "source": "Penn World Table 10.0"
+    },
+    "Cor": {
+      "definition": "Inverse of control of corruption plus 2.5, as described in article; exact transformation requires clarification",
+      "source": "Kaufmann et al. 2022"
+    },
+    "Cor2": {
+      "definition": "Squared corruption index",
+      "source": "Derived from Cor"
+    },
+    "RL": {
+      "definition": "Rule of law",
+      "source": "Kaufmann et al. 2022"
+    },
+    "RQ": {
+      "definition": "Regulatory quality",
+      "source": "Kaufmann et al. 2022"
+    },
+    "Nra": {
+      "definition": "Natural resource revenue share of GDP",
+      "source": "World Bank 2022"
+    }
+  },
+  "variable_source": {
+    "table": 1,
+    "page": 54
+  },
+  "sample": {
+    "period": [
+      1996,
+      2019
+    ],
+    "countries": [
+      "Algeria",
+      "Bahrain",
+      "China",
+      "Egypt",
+      "Hong Kong",
+      "Indonesia",
+      "Iraq",
+      "Japan",
+      "Jordan",
+      "Korea, Rep.",
+      "Kuwait",
+      "Malaysia",
+      "Mauritania",
+      "Morocco",
+      "Philippines",
+      "Qatar",
+      "Saudi Arabia",
+      "Singapore",
+      "Sudan",
+      "Thailand",
+      "Tunisia",
+      "United Arab Emirates",
+      "Yemen"
+    ],
+    "descriptive_n": 552,
+    "model_n": 529,
+    "source_page": 55
+  }
 }
