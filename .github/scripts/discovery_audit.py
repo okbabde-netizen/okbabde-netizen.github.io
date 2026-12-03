@@ -7,11 +7,13 @@ ROOT=pathlib.Path(__file__).resolve().parents[2]
 LIVE="--live" in sys.argv
 class Page(HTMLParser):
     def __init__(self,s):
-        super().__init__(); self.links=[]; self.meta={}; self.ids=set(); self.graphs=[]; self.graph=False; self.buf=[]; self.feed(s)
+        super().__init__(); self.links=[]; self.anchors=[]; self.images=[]; self.meta={}; self.ids=set(); self.graphs=[]; self.graph=False; self.buf=[]; self.feed(s)
     def handle_starttag(self,tag,attrs):
         d=dict(attrs)
         if d.get("id"): self.ids.add(d["id"])
         if tag=="link": self.links.append(d)
+        if tag=="a" and d.get("href"): self.anchors.append(d["href"])
+        if tag=="img": self.images.append(d)
         if tag=="meta": self.meta.setdefault(d.get("name",d.get("property","")),[]).append(d.get("content",""))
         if tag=="script" and d.get("type")=="application/ld+json": self.graph=True; self.buf=[]
     def handle_data(self,s):
@@ -48,12 +50,22 @@ def main():
         for bot in ["Googlebot","bingbot","OAI-SearchBot","PerplexityBot","Claude-SearchBot"]:
             assert robot.can_fetch(bot,u),(bot,u)
         assert p.graphs,u
+        assert all("alt" in im for im in p.images),u
+        assert any(l.get("rel")=="icon" for l in p.links),u
     for u in [BASE,BASE+"ar.html"]:
         al={l.get("hreflang"):l.get("href") for l in pages[u].links if l.get("rel")=="alternate" and l.get("hreflang")}
         assert al=={"en":BASE,"ar":BASE+"ar.html","x-default":BASE},(u,al)
     for pub in cat["publications"]:
         u=pub["brief"]; p=pages[u]; doi=pub["doi"]
         assert p.meta["citation_doi"]==[doi],u
+        for field in ["citation_title","citation_author","citation_publication_date","citation_journal_title","citation_volume","citation_issue","citation_firstpage","citation_lastpage"]:
+            assert p.meta.get(field) and all(p.meta[field]),(u,field)
+        assert p.meta["citation_title"]==[pub["title"]],u
+        assert len(p.meta["citation_author"])==3,u
+        for home in [BASE,BASE+"ar.html"]:
+            assert u in {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
+        for key in ["json","csv"]:
+            assert pub["evidence"][key] in {urllib.parse.urljoin(u,a).split("#")[0] for a in p.anchors},(u,key,"missing evidence link")
         assert p.meta["citation_pdf_url"]==[pub["fullText"]],u
         assert any(n.get("@id")=="https://doi.org/"+doi and n.get("@type")=="ScholarlyArticle" for n in nodes(p)),u
         assert any(n.get("@id")==BASE+"#person" for n in nodes(p)),u
@@ -64,5 +76,5 @@ def main():
         assert ET.fromstring(read(local(pub["visual"]))).tag.endswith("svg")
     atom={"a":"http://www.w3.org/2005/Atom"}
     assert {n.text for n in feed.findall("a:entry/a:id",atom)}=={p["brief"] for p in cat["publications"]}
-    print(json.dumps({"mode":"public HTTP" if LIVE else "repository","pages":len(urls),"publications":len(cat["publications"]),"canonical_and_robots":"pass","citation_and_evidence":"pass","feed_and_language":"pass"},indent=2))
+    print(json.dumps({"mode":"public HTTP" if LIVE else "repository","pages":len(urls),"publications":len(cat["publications"]),"canonical_and_robots":"pass","citation_and_evidence":"pass","feed_and_language":"pass","human_navigation_and_citation_fields":"pass","favicon_and_image_alt":"pass","crawler_scope":"robots.txt policy checked; not proof of actual bot visits"},indent=2))
 if __name__=="__main__": main()
