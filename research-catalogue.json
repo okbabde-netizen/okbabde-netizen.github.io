@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "dateModified": "2026-12-03",
+  "title": "Okba Abdelaoui – Academic Research & Publications",
+  "homepage": "https://okbabde-netizen.github.io/",
+  "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
+  "researcher": {
+    "name": "Okba Abdelaoui",
+    "publishedNameVariant": "Okba Abdellaoui",
+    "orcid": "https://orcid.org/0000-0001-5367-4912",
+    "openalex": "https://openalex.org/A5033265812",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=59675411100",
+    "googleScholar": "https://scholar.google.com/citations?user=tIKqOBYAAAAJ",
+    "affiliation": {
+      "name": "University of El Oued, Algeria",
+      "ror": "https://ror.org/05416s909"
+    }
+  },
+  "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
+  "publications": [
+    {
+      "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "citation": "Rahmane, A., Abdellaoui, O., & Djouadi, I. (2024). Central European Economic Journal, 11(58), 252–268.",
+      "doi": "10.2478/ceej-2024-0017",
+      "official": "https://doi.org/10.2478/ceej-2024-0017",
+      "brief": "https://okbabde-netizen.github.io/renewable-energy.html",
+      "fullText": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/renewable-energy-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/renewable-energy-evidence.csv",
+        "source": "Tables 3–7, pp.259–261",
+        "records": 192
+      },
+      "visual": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
+      "sample": {
+        "countries": 33,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
+      },
+      "methods": [
+        "Generalized panel unconditional quantile regression"
+      ],
+      "interpretation": "Associations vary across quantiles; inference depends on the method. Quantiles are not country groups or temporal stages."
+    },
+    {
+      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). Business Ethics and Leadership, 8(2), 49–62.",
+      "doi": "10.61093/bel.8(2).49-62.2024",
+      "official": "https://doi.org/10.61093/bel.8(2).49-62.2024",
+      "brief": "https://okbabde-netizen.github.io/corruption-economic-growth.html",
+      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/corruption-growth-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/corruption-growth-regression-diagnostics.csv",
+        "source": "Tables 1–7, pp.54–58; CSV contains Tables 6–7",
+        "regressionDiagnosticRecords": 118
+      },
+      "visual": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
+      "sample": {
+        "countries": 23,
+        "period": [
+          1996,
+          2019
+        ],
+        "descriptiveObservations": 552,
+        "observationsPerModel": 529
+      },
+      "methods": [
+        "Panel threshold estimation",
+        "Dynamic panel models"
+      ],
+      "interpretation": "The outcome is log real GDP per capita, not its annual growth rate. The reported model-2 stationary point 0.2228 and investment threshold 0.3028 are distinct; quadratic evidence is specification-sensitive. No causal inference."
+    }
+  ]
+}

@@ -114,7 +114,8 @@
         "https://orcid.org/0000-0001-5367-4912",
         "https://scholar.google.com/citations?user=tIKqOBYAAAAJ",
         "https://www.scopus.com/authid/detail.uri?authorId=59675411100",
-        "https://research.univ-eloued.dz/en/persons/okba-abdellaoui/"
+        "https://research.univ-eloued.dz/en/persons/okba-abdellaoui/",
+        "https://openalex.org/A5033265812"
       ],
       "knowsAbout": [
         "International Economics",
@@ -178,8 +179,11 @@
       "@type": "WebSite",
       "@id": "https://okbabde-netizen.github.io/#website",
       "url": "https://okbabde-netizen.github.io/",
-      "name": "Okba Abdelaoui | Academic Research & Publications",
-      "inLanguage": ["en", "ar"],
+      "name": "Okba Abdelaoui – Academic Research & Publications",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
       "publisher": {
         "@id": "https://okbabde-netizen.github.io/#person"
       }
@@ -196,9 +200,14 @@
       "mainEntity": {
         "@id": "https://okbabde-netizen.github.io/#person"
       },
-      "mentions": {
-        "@id": "https://doi.org/10.2478/ceej-2024-0017"
-      }
+      "mentions": [
+        {
+          "@id": "https://doi.org/10.2478/ceej-2024-0017"
+        },
+        {
+          "@id": "https://doi.org/10.61093/bel.8(2).49-62.2024"
+        }
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -284,12 +293,101 @@
       "pageStart": "252",
       "pageEnd": "268",
       "inLanguage": "en"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.61093/bel.8(2).49-62.2024",
+      "name": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "headline": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "url": "https://okbabde-netizen.github.io/corruption-economic-growth.html",
+      "sameAs": [
+        "https://doi.org/10.61093/bel.8(2).49-62.2024",
+        "https://research.univ-eloued.dz/fr/publications/corruption-and-economic-growth-nexus-empirical-evidence-from-dyn/"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.61093/bel.8(2).49-62.2024"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://orcid.org/0000-0001-9460-1330",
+          "name": "Issam Djouadi",
+          "sameAs": "https://orcid.org/0000-0001-9460-1330"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://orcid.org/0000-0002-0349-4259",
+          "name": "Ahmed Zakane",
+          "sameAs": "https://orcid.org/0000-0002-0349-4259"
+        },
+        {
+          "@id": "https://okbabde-netizen.github.io/#person"
+        }
+      ],
+      "datePublished": "2024-07-03",
+      "inLanguage": "en",
+      "description": "Dynamic panel study of 23 economies during 1996–2019, distinguishing a quadratic corruption stationary point from an investment regime threshold. The website presents reported estimates and methodological limitations, not causal identification.",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "pageStart": 49,
+      "pageEnd": 62,
+      "isPartOf": {
+        "@type": "PublicationIssue",
+        "issueNumber": "2",
+        "isPartOf": {
+          "@type": "PublicationVolume",
+          "volumeNumber": "8",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Business Ethics and Leadership",
+            "issn": "2520-6311"
+          }
+        }
+      },
+      "keywords": [
+        "corruption",
+        "economic development",
+        "investment",
+        "dynamic panel models",
+        "threshold regression"
+      ],
+      "image": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://okbabde-netizen.github.io/#publications-list",
+      "name": "Featured academic publications",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://doi.org/10.2478/ceej-2024-0017"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://doi.org/10.61093/bel.8(2).49-62.2024"
+          }
+        }
+      ]
     }
   ]
 }
 </script>
 
 <link rel="stylesheet" href="academic-research-v3.css">
+<link rel="alternate" type="application/atom+xml" title="Research updates" href="research-feed.xml">
+<link rel="alternate" type="application/json" title="Research catalogue" href="research-catalogue.json">
 </head>
 
 <body>
@@ -352,7 +450,7 @@ https://doi.org/10.2478/ceej-2024-0017
 <article class="research-card"><h3>Applied econometrics &amp; data science</h3><p>Applied econometrics, quantitative economic modeling and machine learning.</p></article>
 </div>
 </section>
-<section id="research-lab" aria-labelledby="lab-heading"><div class="section-heading"><p class="eyebrow">INTERACTIVE RESEARCH</p><h2 id="lab-heading">Research lab &amp; evidence</h2><p>Explore published econometric results, compare models, and trace findings back to their original tables.</p></div><div class="resource-grid"><article class="resource-card"><h3>Distributional heterogeneity</h3><p>Quantile coefficients and inference sensitivity across four specifications.</p><a href="renewable-energy.html#evidence-hub">Quantile &amp; inference explorer</a></article><article class="resource-card"><h3>Nonlinear associations</h3><p>Quadratic curves, marginal associations, and investment regime comparisons.</p><a href="corruption-economic-growth.html#explorers">Threshold &amp; model explorer</a></article><article class="resource-card"><h3>Machine-readable evidence</h3><p>Published table entries, not original estimation data.</p><p><a href="renewable-energy-evidence.json">Renewable energy JSON</a><br><a href="corruption-growth-evidence.json">Corruption JSON</a></p></article></div></section><section id="resources" aria-labelledby="resources-heading"><h2 id="resources-heading">Research resources</h2><div class="resource-grid">
+<section id="research-lab" aria-labelledby="lab-heading"><div class="section-heading"><p class="eyebrow">INTERACTIVE RESEARCH</p><h2 id="lab-heading">Research lab &amp; evidence</h2><p>Explore published econometric results, compare models, and trace findings back to their original tables.</p></div><div class="resource-grid"><article class="resource-card"><h3>Distributional heterogeneity</h3><p>Quantile coefficients and inference sensitivity across four specifications.</p><a href="renewable-energy.html#evidence-hub">Quantile &amp; inference explorer</a></article><article class="resource-card"><h3>Nonlinear associations</h3><p>Quadratic curves, marginal associations, and investment regime comparisons.</p><a href="corruption-economic-growth.html#explorers">Threshold &amp; model explorer</a></article><article class="resource-card"><h3>Machine-readable evidence</h3><p>Published table entries, not original estimation data.</p><p><a href="renewable-energy-evidence.json">Renewable energy JSON</a><br><a href="corruption-growth-evidence.json">Corruption JSON</a></p></article></div></section><section id="resources" aria-labelledby="resources-heading"><h2 id="resources-heading">Research resources</h2><p>Follow the <a href="research-feed.xml">research updates feed (Atom)</a> or download the <a href="research-catalogue.json">machine-readable research catalogue (JSON)</a>. <a href="https://openalex.org/A5033265812">OpenAlex research profile</a>.</p><div class="resource-grid">
 <article class="resource-card"><h3>Research evidence</h3><p>Study scope, methodology, findings and methodological limitations.</p><a href="renewable-energy.html">Explore the study</a></article>
 <article class="resource-card"><h3>Graphical abstract</h3><p>Visual summary of the renewable energy study.</p><a class="download-button" href="renewable-energy-graphical-abstract-v3.svg" download>Download SVG</a></article>
 <article class="resource-card"><h3>Bibliographic record</h3><p>BibTeX citation for the featured publication.</p><a class="download-button" href="article.bib" download>Download BibTeX</a></article>
