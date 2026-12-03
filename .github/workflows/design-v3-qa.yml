@@ -1,0 +1,71 @@
+name: Academic design V3 QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [research-impact/design-system-v3]
+permissions:
+  contents: read
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 > /tmp/design-server.log 2>&1 &
+          mkdir -p screenshots
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{const browser=await chromium.launch();try{
+          for(const width of [390,768,1440]){
+            const context=await browser.newContext({viewport:{width,height:1000}});
+            for(const path of ['index.html','ar.html','renewable-energy.html','corruption-economic-growth.html']){
+              const page=await context.newPage(),errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/'+path);
+              await page.locator('main').waitFor();
+              if(path==='corruption-economic-growth.html'){
+                await page.selectOption('#diagnostic-model','all');
+                assert.equal(await page.locator('#diagnostic-output thead th').count(),7);
+                assert.equal(await page.locator('#regime-chart circle').count(),12);
+                for(const m of ['2','4','6'])for(const mode of ['quadratic','marginal']){
+                  await page.selectOption('#curve-model',m);await page.selectOption('#curve-mode',mode);
+                  assert.equal(await page.locator('#curve-chart polyline').count(),1);
+                }
+                await page.selectOption('#diagnostic-model','1');
+              }
+              if(path.includes('renewable')||path.includes('corruption')){
+                assert.equal(await page.locator('.article-layout>.article-toc').count(),1);
+                assert.equal(await page.locator('.article-layout>.article-body').count(),1);
+                await page.locator('#article-contents').evaluate(e=>e.open=true);
+                for(const a of await page.locator('.article-toc a').all())assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
+              }
+              assert.deepEqual(errors,[]);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' page overflow at '+width);
+              const missing=await page.locator('main img').evaluateAll(async imgs=>{for(const img of imgs){img.loading='eager';try{await img.decode()}catch{}}return imgs.filter(i=>!i.naturalWidth).map(i=>i.src)});
+              assert.deepEqual(missing,[]);
+              if(path!=='index.html'){
+                const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+                console.log(path,width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+                assert.equal(violations.length,0);
+              }
+              await page.screenshot({path:'screenshots/'+path+'-'+width+'.png',fullPage:true});
+              await page.close();
+            }
+            await context.close();
+          }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-v3-browser-screenshots
+          path: screenshots
+          retention-days: 30
