@@ -12,6 +12,9 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v5
       - name: Validate discovery metadata in repository
