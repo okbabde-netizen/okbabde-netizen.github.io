@@ -3,7 +3,7 @@
   "source": "Business Ethics and Leadership 8(2), 49–62 (2024)",
   "publisher_url": "https://armgpublishing.com/journals/bel/volume-8-issue-2/article-4/",
   "license": "CC BY 4.0",
-  "status": "Initial transcription; independent QA pending",
+  "status": "Tables 1–7 checked against supplied published PDF, 3 December 2026; transcription check, not independent replication",
   "records": [
     {
       "table": 7,
@@ -1269,11 +1269,11 @@
     "Blank model cells omitted, not zero.",
     "Stars reproduced as printed; no exact p-values or standard errors inferred.",
     "Quadratic turning points and investment threshold are distinct.",
-    "Correlation signs transcribed from table image.",
     "Table 7 model ordering differs from equations 2–5 on pp.55–56; use printed Table 7 column labels.",
     "Threshold tests are sequential: double threshold not rejected; triple test also reported significant but not selected.",
     "No covariance matrix supplied; marginal effect confidence intervals cannot be calculated.",
-    "Difference-GMM described in text; Table 6 also labels GMM instruments for levels; exact instrument specification requires clarification."
+    "Difference-GMM described in text; Table 6 also labels GMM instruments for levels; exact instrument specification requires clarification.",
+    "Table 3 signs checked against layout-preserving PDF extraction; source text and table values retained."
   ],
   "variables": {
     "LY": {
