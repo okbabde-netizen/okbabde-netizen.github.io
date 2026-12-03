@@ -1,0 +1,99 @@
+name: Trade and HD evidence QA
+on:
+  push:
+    branches: [research-impact/trade-human-development-v1]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check trade-facilitation-human-development-explorer.js
+      - run: |
+          python3 - <<'PY'
+          import csv,json,xml.etree.ElementTree as ET
+          from pathlib import Path
+          s='trade-facilitation-human-development'
+          d=json.loads(Path(s+'-evidence.json').read_text())
+          r=d['records']
+          assert len(r)==79
+          c=list(csv.DictReader(open(s+'-evidence.csv')))
+          assert len(c)==len(r)
+          for a,b in zip(c,r):
+              for k,v in b.items():
+                  assert (float(a[k])==v if isinstance(v,(int,float)) else a[k]==('' if v is None else str(v))),(k,a[k],v)
+          assert len(d['countries'])==24
+          assert d['metadata']['descriptiveObservations']==311 and d['metadata']['reportedModelObservations']==312
+          a=[x for x in r if x['type']=='estimate']
+          assert len(a)==28 and all(x['se']>0 for x in a)
+          expected={'GEE':[.0231,.000303,.0235,.00104],'LSCI':[.00106,.0000142,.00113,.000980],'QPII':[.00358,-.00193,.00359,.00105],'BCPI':[-.0202,-.000634,-.0219,.00241],'CPTI':[7.66e-9,6.01e-10,7.35e-9,5.05e-9],'IEF':[-.000920,.000252,-.000786,.000842],'Constant':[.564,.848,.560,.514]}
+          for k,v in expected.items():
+              assert [x['value'] for x in a if x['variable']==k]==v
+          assert all(x['stars'] for x in a if x['variable']=='CPTI')
+          assert [x['value'] for x in r if x['type']=='sample_mean_hdi']==[.582,.588,.592,.598,.604,.611,.616,.621,.626,.631,.634,.637,.651]
+          assert ET.parse(s+'-graphical-abstract.svg').getroot().tag.endswith('svg')
+          PY
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/trade-server.log 2>&1 &
+          mkdir -p trade-screenshots
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{const browser=await chromium.launch();try{
+            for(const width of [390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:1000}});
+              const page=await context.newPage(),errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/trade-facilitation-human-development.html');
+              for(const v of ['GEE','LSCI','QPII','BCPI','CPTI','IEF']){
+                await page.selectOption('#trade-variable',v);
+                for(const scale of ['sd','raw']){
+                  await page.selectOption('#trade-scale',scale);
+                  assert.equal(await page.locator('#trade-forest circle').count(),4);
+                  assert.ok((await page.locator('#trade-readout').innerText()).includes('Driscoll'));
+                }
+                for(const m of ['FGLS','FGLS-igls','PCSE','Driscoll–Kraay']){
+                  await page.selectOption('#scenario-model',m);
+                  assert.ok((await page.locator('#scenario-readout').innerText()).includes(m));
+                }
+              }
+              for(const year of ['2007','2013','2019']){
+                await page.selectOption('#hdi-year',year);
+                assert.equal(await page.locator('#hdi-chart circle').count(),13);
+                assert.ok((await page.locator('#hdi-readout').innerText()).includes(year));
+              }
+              await page.selectOption('#trade-variable','CPTI');
+              await page.selectOption('#trade-scale','sd');
+              await page.selectOption('#scenario-model','FGLS');
+              await page.locator('#article-contents').evaluate(e=>e.open=true);
+              for(const a of await page.locator('.article-toc a').all())assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
+              await page.locator('#expand-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents):not([open])').count(),0);
+              await page.locator('#collapse-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents)[open]').count(),0);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow');
+              assert.ok(await page.locator('main img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+              assert.deepEqual(errors,[]);
+              const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+              console.log(width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+              assert.equal(violations.length,0);
+              await page.screenshot({path:'trade-screenshots/article-'+width+'.png',fullPage:true});
+              await context.close();
+            }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trade-human-development-browser-screenshots
+          path: trade-screenshots
+          retention-days: 30
