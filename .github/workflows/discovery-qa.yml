@@ -1,0 +1,21 @@
+name: Scholarly discovery QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [research-impact/discovery-v1]
+  workflow_dispatch:
+  schedule:
+    - cron: '20 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate discovery metadata in repository
+        run: python3 .github/scripts/discovery_audit.py
+      - name: Validate deployed public pages
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 .github/scripts/discovery_audit.py --live
