@@ -1,0 +1,85 @@
+name: COVID market evidence QA
+on:
+  push:
+    branches: [research-impact/covid-markets-v1]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check covid-financial-markets-explorer.js
+      - run: |
+          python3 - <<'PY'
+          import csv,json,math
+          from pathlib import Path
+          d=json.loads(Path('covid-financial-markets-evidence.json').read_text())
+          r=d['records']
+          assert len(r)==48
+          assert len({(x['type'],x['variable'],x['regime']) for x in r})==48
+          c=list(csv.DictReader(open('covid-financial-markets-evidence.csv')))
+          assert len(c)==len(r)
+          for a,b in zip(c,r):
+              for k,v in b.items():
+                  assert a[k]==('' if v is None else str(v)),(k,a[k],v)
+          coef=[x for x in r if x['type']=='coefficient']
+          assert len(coef)==33
+          expected={'N.C.':[-.01,.004,.0002,.0002,-.0003,.0003,6.36e-5,4.78e-5],'N.D.':[-.245,-.005,-.026,-.02,.019,-.001,-.015,.006],'I.N.D.':[10.59,1.57,4.82,6.70,20.78,20.13,23.42,24.71],'R.I.R.':[-302.96,-483.47,-704.89,-720.91,-74.74,-121.92,-206.41,243.80]}
+          for k,v in expected.items():
+              assert [x['value'] for x in coef if x['variable']==k]==v
+          assert coef[-1]['reported']=='2139.84***'
+          tests=[x for x in r if x['type']=='break_test']
+          assert len(tests)==8
+          assert [x['value']>x['critical'] for x in tests]==[True]*7+[False]
+          assert [x['date'] for x in r if x['type']=='break_date']==['2020-03-26','2020-06-18','2020-11-05','2021-04-05','2021-06-24','2021-10-18','2022-01-19']
+          PY
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/covid-server.log 2>&1 &
+          mkdir -p covid-screenshots
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{const browser=await chromium.launch();try{
+            for(const width of [390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:1000}});
+              const page=await context.newPage(),errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/covid-financial-markets.html');
+              for(const v of ['N.C.','N.D.','I.N.D.','R.I.R.']){
+                await page.selectOption('#regime-variable',v);
+                assert.equal(await page.locator('#regime-chart rect').count(),9);
+                assert.ok((await page.locator('#regime-readout').innerText()).includes('R8'));
+              }
+              assert.equal(await page.locator('#break-chart circle').count(),8);
+              await page.locator('#article-contents').evaluate(e=>e.open=true);
+              for(const a of await page.locator('.article-toc a').all())assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
+              await page.locator('#expand-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents):not([open])').count(),0);
+              await page.locator('#collapse-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents)[open]').count(),0);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow');
+              assert.ok(await page.locator('main img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+              assert.deepEqual(errors,[]);
+              const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+              console.log(width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+              assert.equal(violations.length,0);
+              await page.screenshot({path:'covid-screenshots/article-'+width+'.png',fullPage:true});
+              await context.close();
+            }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: covid-market-browser-screenshots
+          path: covid-screenshots
+          retention-days: 30
