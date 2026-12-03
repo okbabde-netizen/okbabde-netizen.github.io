@@ -27,7 +27,7 @@ jobs:
           assert len(c)==len(r)
           for a,b in zip(c,r):
               for k,v in b.items():
-                  assert a[k]==('' if v is None else str(v)),(k,a[k],v)
+                  assert (float(a[k])==v if isinstance(v,(int,float)) else a[k]==('' if v is None else str(v))),(k,a[k],v)
           coef=[x for x in r if x['type']=='coefficient']
           assert len(coef)==33
           expected={'N.C.':[-.01,.004,.0002,.0002,-.0003,.0003,6.36e-5,4.78e-5],'N.D.':[-.245,-.005,-.026,-.02,.019,-.001,-.015,.006],'I.N.D.':[10.59,1.57,4.82,6.70,20.78,20.13,23.42,24.71],'R.I.R.':[-302.96,-483.47,-704.89,-720.91,-74.74,-121.92,-206.41,243.80]}
