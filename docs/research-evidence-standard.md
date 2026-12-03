@@ -1,4 +1,4 @@
-# Research Evidence Hub v1.0
+# Research Evidence Hub v2.0
 
 Reusable publication standard (24 components)
 
@@ -29,4 +29,15 @@ Reusable publication standard (24 components)
 
 Release gates: verify original bibliography and licence; independently compare every numeric cell and significance marker against the published source; preserve missing values and units; distinguish models from inference variants; document discrepancies; ensure canonical URL and valid structured data; validate HTML, JavaScript, keyboard and mobile behavior; check links; reconcile CSV/JSON/HTML; verify privacy integration; obtain publication approval before merging. Missing components must be explicitly documented, not invented.
 
-Evidence exports are transcriptions, not replication datasets. No claims of causation without identification. The first implementation is a draft until source verification and browser testing pass.
+Evidence exports are transcriptions, not replication datasets. No claims of causation without identification. The first implementation is the reference implementation in main; final live-site verification remains a release gate.
+
+## Presentation standard: progressive disclosure
+
+Keep highlights, summary, graphical abstract, research gap, contribution, findings, interpretation, limitations, evidence explorer, citation and downloads visible. Use native details/summary for theoretical motivation, variable details, study specifications, individual FAQ answers, data/code availability and future research. Keep all scientific text in initial HTML. Provide unique anchor IDs, an article contents navigation, and keyboard-accessible expand/collapse controls. On large screens use a compact sticky top navigation; on small screens collapse the contents list. Preserve static tables and no-JavaScript access.
+
+## Reference implementation and release record
+
+- renewable-energy.html; article-reading.js; renewable-energy-evidence.js.
+- Evidence QA runs 47047109604 and 47047116473: success (3 December 2026); 390px and 1280px Chromium, 28 explorer combinations, disclosure controls, anchors, automated axe checks. Automated checks do not certify WCAG 2.2 AA.
+- Merge dc2a9925767993f73763d8a2f20f86065ad8b820. Live v2 visual check, external markup validation, privacy integration across the site and renewed search crawl remain unverified.
+- Public identity: Okba Abdelaoui – Academic Research & Publications. Research Impact 2030 is internal only.
