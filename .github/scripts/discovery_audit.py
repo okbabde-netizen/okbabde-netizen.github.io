@@ -61,7 +61,10 @@ def main():
         for field in ["citation_title","citation_author","citation_publication_date","citation_journal_title","citation_volume","citation_issue","citation_firstpage","citation_lastpage"]:
             assert p.meta.get(field) and all(p.meta[field]),(u,field)
         assert p.meta["citation_title"]==[pub["title"]],u
-        assert len(p.meta["citation_author"])==3,u
+        article=next(n for n in nodes(p) if n.get("@id")=="https://doi.org/"+doi and n.get("@type")=="ScholarlyArticle")
+        assert len(p.meta["citation_author"])==len(article["author"]),u
+        if pub.get("authors"):
+            assert p.meta["citation_author"]==pub["authors"],u
         for home in [BASE,BASE+"ar.html"]:
             assert u in {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
         for key in ["json","csv"]:
