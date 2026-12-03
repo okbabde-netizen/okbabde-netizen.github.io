@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [research-impact/discovery-v1]
+    branches: [research-impact/discovery-v1, research-impact/discovery-v2]
   workflow_dispatch:
   schedule:
     - cron: '20 6 * * 1'
@@ -15,7 +15,13 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Validate discovery metadata in repository
-        run: python3 .github/scripts/discovery_audit.py
+        run: python3 .github/scripts/discovery_audit.py | tee discovery-repository.json
       - name: Validate deployed public pages
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: python3 .github/scripts/discovery_audit.py --live
+        run: python3 .github/scripts/discovery_audit.py --live | tee discovery-live.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scholarly-discovery-audit
+          path: discovery-*.json
+          retention-days: 90
