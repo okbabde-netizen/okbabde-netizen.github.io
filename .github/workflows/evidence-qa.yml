@@ -1,7 +1,7 @@
 name: Evidence QA
 on:
   push:
-    branches: [research-impact/evidence-renewable-v1]
+    branches: [research-impact/evidence-renewable-v1, research-impact/publication-layout-v2]
   pull_request:
     branches: [main]
 permissions:
@@ -53,7 +53,17 @@ jobs:
               await page.selectOption('#ev-variable',v);await page.selectOption('#ev-method',m);
               assert.equal(await page.locator('#ev-output tr').count(),5);
             }
-            assert.equal(await page.locator('details').count(),8);
+            assert.equal(await page.locator('#evidence-hub details:not(.reading-detail)').count(),8);
+            assert.equal(await page.locator('.reading-detail').count(),9);
+            await page.locator('#expand-reading').click();
+            assert.equal(await page.locator('main details:not(#article-contents):not([open])').count(),0);
+            await page.locator('#collapse-reading').click();
+            assert.equal(await page.locator('main details:not(#article-contents)[open]').count(),0);
+            await page.evaluate(()=>location.hash='future-research');
+            await page.waitForFunction(()=>document.getElementById('future-research').open);
+            assert.ok(await page.locator('#future-research p').isVisible());
+            await page.locator('#article-contents').evaluate(e=>e.open=true);
+            for(const a of await page.locator('.article-toc a').all())assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
             assert.deepEqual(errors,[]);
             assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal page overflow');
             const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
