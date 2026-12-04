@@ -19,6 +19,43 @@
   "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
   "publications": [
     {
+      "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
+      "citation": "Abdellaoui, O., Djouadi, I., Mekhzoumi, L., & Hezla, M. (2026). Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm. In B. Laabas & W. Abdmoulah (Eds.), Proceedings of API Conference 2025: Empowering the future: Energy Transition and Economic Diversification in Arab Countries (Atlantis Highlights in Sustainable Development, vol. 10, pp. 157–180). Atlantis Press.",
+      "doi": "10.2991/978-94-6239-743-9_9",
+      "authors": [
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Lotfi Mekhzoumi",
+        "Moussa Hezla"
+      ],
+      "publicationType": "conferenceChapter",
+      "official": "https://doi.org/10.2991/978-94-6239-743-9_9",
+      "publisher": "https://www.atlantis-press.com/proceedings/apiconf-25/126026522",
+      "brief": "https://okbabde-netizen.github.io/green-growth-arab-countries.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html",
+      "fullText": "https://www.atlantis-press.com/article/126026522.pdf",
+      "visual": "https://okbabde-netizen.github.io/green-growth-arab-countries-graphical-abstract.svg",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/green-growth-arab-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/green-growth-arab-countries-evidence.csv",
+        "records": 24,
+        "source": "Table 1, p. 170; Figure 1 and discussion, p. 171; abstract, p. 157"
+      },
+      "sample": {
+        "countries": 13,
+        "period": [
+          2000,
+          2022
+        ]
+      },
+      "methods": [
+        "Directional distance function",
+        "XGBoost regression",
+        "Bayesian optimization"
+      ],
+      "interpretation": "Research complexity, control of corruption and trade complexity form the leading group in a model of green productivity across 13 Arab economies. Figure 1 and the chapter text exchange the first two places."
+    },
+    {
       "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
       "citation": "Abdelaoui, O., Djouadi, I., & Rahmane, A. (2026). Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries. Economics and Business, 40, 140–155.",
       "doi": "10.7250/eb-2026-0009",

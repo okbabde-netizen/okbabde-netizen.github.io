@@ -58,19 +58,26 @@ def main():
     for pub in cat["publications"]:
         u=pub["brief"]; p=pages[u]; doi=pub["doi"]
         assert p.meta["citation_doi"]==[doi],u
-        for field in ["citation_title","citation_author","citation_publication_date","citation_journal_title","citation_volume","citation_issue","citation_firstpage","citation_lastpage"]:
+        venue_fields = ["citation_journal_title"]
+        if pub.get("publicationType") == "conferenceChapter":
+            venue_fields = ["citation_conference_title", "citation_inbook_title", "citation_isbn"]
+        for field in ["citation_title","citation_author","citation_publication_date","citation_volume","citation_firstpage","citation_lastpage", *venue_fields]:
             assert p.meta.get(field) and all(p.meta[field]),(u,field)
         assert p.meta["citation_title"]==[pub["title"]],u
-        article=next(n for n in nodes(p) if n.get("@id")=="https://doi.org/"+doi and n.get("@type")=="ScholarlyArticle")
+        article=next(n for n in nodes(p) if n.get("@id")=="https://doi.org/"+doi and "ScholarlyArticle" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", [])))
         assert len(p.meta["citation_author"])==len(article["author"]),u
         if pub.get("authors"):
             assert p.meta["citation_author"]==pub["authors"],u
         for home in [BASE,BASE+"ar.html"]:
-            assert u in {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
+            targets = {u}
+            if home == BASE+"ar.html":
+                arabic_url = pub.get("arabicBrief", u.removesuffix(".html")+"-ar.html")
+                if arabic_url in pages: targets.add(arabic_url)
+            assert targets & {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
         for key in ["json","csv"]:
             assert pub["evidence"][key] in {urllib.parse.urljoin(u,a).split("#")[0] for a in p.anchors},(u,key,"missing evidence link")
         assert p.meta["citation_pdf_url"]==[pub["fullText"]],u
-        assert any(n.get("@id")=="https://doi.org/"+doi and n.get("@type")=="ScholarlyArticle" for n in nodes(p)),u
+        assert any(n.get("@id")=="https://doi.org/"+doi and "ScholarlyArticle" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", [])) for n in nodes(p)),u
         assert any(n.get("@id")==BASE+"#person" for n in nodes(p)),u
         assert any(n.get("@type")=="Dataset" for n in nodes(p)),u
         d=json.loads(read(local(pub["evidence"]["json"])))

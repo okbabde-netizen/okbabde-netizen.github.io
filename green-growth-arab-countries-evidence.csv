@@ -1,0 +1,25 @@
+source,measure,code,label,value
+"Table 1, p. 170",parameter,eta,Learning rate,0.0248
+"Table 1, p. 170",parameter,max_depth,Maximum tree depth,3
+"Table 1, p. 170",parameter,subsample,Row sampling fraction,0.5
+"Table 1, p. 170",parameter,min_child_weight,Minimum child weight,9.86
+"Table 1, p. 170",parameter,colsample_bytree,Feature sampling fraction per tree,0.672
+"Table 1, p. 170",error,MAE,Mean absolute error,0.1153
+"Table 1, p. 170",error,RMSE,Root mean squared error,0.1565
+"Figure 1, p. 171",ordinal_rank,CC,Control of corruption,1
+"Figure 1, p. 171",ordinal_rank,RCI,Research complexity,2
+"Figure 1, p. 171",ordinal_rank,TCI,Trade complexity,3
+"Figure 1, p. 171",ordinal_rank,ECI,Export concentration,4
+"Figure 1, p. 171",ordinal_rank,EFI,Economic freedom,5
+"Figure 1, p. 171",ordinal_rank,AIRP,Exposure to fine particulate matter,6
+"Figure 1, p. 171",ordinal_rank,CO2,Carbon dioxide emissions,7
+"Figure 1, p. 171",ordinal_rank,RQ,Regulatory quality,8
+"Figure 1, p. 171",ordinal_rank,DNGY,Energy depletion,9
+"Figure 1, p. 171",ordinal_rank,INOV,Resident patent applications,10
+"Figure 1, p. 171",ordinal_rank,ELCP,Renewable electricity excluding hydropower,11
+"Figure 1, p. 171",ordinal_rank,HDI,Human development,12
+"Figure 1, p. 171",ordinal_rank,REP,Clean and nuclear energy,13
+"Figure 1, p. 171",ordinal_rank,EG-USE,Combustible renewables and waste,14
+"Abstract, p. 157; discussion, p. 171",ordinal_rank,RCI,Research complexity,1
+"Abstract, p. 157; discussion, p. 171",ordinal_rank,CC,Control of corruption,2
+"Abstract, p. 157; discussion, p. 171",ordinal_rank,TCI,Trade complexity,3

@@ -1,0 +1,176 @@
+{
+  "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
+  "doi": "10.2991/978-94-6239-743-9_9",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "scope": "Published model settings, errors and source-specific ranks. Figure 1 supplies bar order without exact numeric Gain labels.",
+  "records": [
+    {
+      "source": "Table 1, p. 170",
+      "measure": "parameter",
+      "code": "eta",
+      "label": "Learning rate",
+      "value": 0.0248
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "parameter",
+      "code": "max_depth",
+      "label": "Maximum tree depth",
+      "value": 3
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "parameter",
+      "code": "subsample",
+      "label": "Row sampling fraction",
+      "value": 0.5
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "parameter",
+      "code": "min_child_weight",
+      "label": "Minimum child weight",
+      "value": 9.86
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "parameter",
+      "code": "colsample_bytree",
+      "label": "Feature sampling fraction per tree",
+      "value": 0.672
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "error",
+      "code": "MAE",
+      "label": "Mean absolute error",
+      "value": 0.1153
+    },
+    {
+      "source": "Table 1, p. 170",
+      "measure": "error",
+      "code": "RMSE",
+      "label": "Root mean squared error",
+      "value": 0.1565
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "CC",
+      "label": "Control of corruption",
+      "value": 1
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "RCI",
+      "label": "Research complexity",
+      "value": 2
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "TCI",
+      "label": "Trade complexity",
+      "value": 3
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "ECI",
+      "label": "Export concentration",
+      "value": 4
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "EFI",
+      "label": "Economic freedom",
+      "value": 5
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "AIRP",
+      "label": "Exposure to fine particulate matter",
+      "value": 6
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "CO2",
+      "label": "Carbon dioxide emissions",
+      "value": 7
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "RQ",
+      "label": "Regulatory quality",
+      "value": 8
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "DNGY",
+      "label": "Energy depletion",
+      "value": 9
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "INOV",
+      "label": "Resident patent applications",
+      "value": 10
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "ELCP",
+      "label": "Renewable electricity excluding hydropower",
+      "value": 11
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "HDI",
+      "label": "Human development",
+      "value": 12
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "REP",
+      "label": "Clean and nuclear energy",
+      "value": 13
+    },
+    {
+      "source": "Figure 1, p. 171",
+      "measure": "ordinal_rank",
+      "code": "EG-USE",
+      "label": "Combustible renewables and waste",
+      "value": 14
+    },
+    {
+      "source": "Abstract, p. 157; discussion, p. 171",
+      "measure": "ordinal_rank",
+      "code": "RCI",
+      "label": "Research complexity",
+      "value": 1
+    },
+    {
+      "source": "Abstract, p. 157; discussion, p. 171",
+      "measure": "ordinal_rank",
+      "code": "CC",
+      "label": "Control of corruption",
+      "value": 2
+    },
+    {
+      "source": "Abstract, p. 157; discussion, p. 171",
+      "measure": "ordinal_rank",
+      "code": "TCI",
+      "label": "Trade complexity",
+      "value": 3
+    }
+  ]
+}
