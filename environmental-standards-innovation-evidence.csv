@@ -1,0 +1,197 @@
+table,page,outcome,model,inference,column,term,reported_value,value,stars,p_reported
+1,146,PAR,Static panel,As published,Pooled OLS,RDE,1.305***,1.305,***,0.000
+1,146,PAR,Static panel,As published,Fixed effects,RDE,0.223***,0.223,***,0.000
+1,146,PAR,Static panel,As published,Random effects,RDE,0.239***,0.239,***,0.000
+1,146,PAR,Static panel,As published,FGLS,RDE,0.152***,0.152,***,0.000
+1,146,PAR,Static panel,As published,Pooled OLS,EPS,0.102*,0.102,*,0.086
+1,146,PAR,Static panel,As published,Fixed effects,EPS,0.028,0.028,,0.123
+1,146,PAR,Static panel,As published,Random effects,EPS,0.026,0.026,,0.165
+1,146,PAR,Static panel,As published,FGLS,EPS,0.027***,0.027,***,0.000
+1,146,PAR,Static panel,As published,Pooled OLS,ERTR,-0.439***,-0.439,***,0.000
+1,146,PAR,Static panel,As published,Fixed effects,ERTR,0.246***,0.246,***,0.000
+1,146,PAR,Static panel,As published,Random effects,ERTR,0.244***,0.244,***,0.000
+1,146,PAR,Static panel,As published,FGLS,ERTR,0.007***,0.007,***,0.008
+1,146,PAR,Static panel,As published,Pooled OLS,Constant,7.896***,7.896,***,0.000
+1,146,PAR,Static panel,As published,Fixed effects,Constant,5.352***,5.352,***,0.000
+1,146,PAR,Static panel,As published,Random effects,Constant,5.345***,5.345,***,0.000
+1,146,PAR,Static panel,As published,FGLS,Constant,6.216***,6.216,***,0.000
+2,146,RDE,Static panel,As published,Pooled OLS,EPS,0.331***,0.331,***,0.000
+2,146,RDE,Static panel,As published,Fixed effects,EPS,0.248***,0.248,***,0.000
+2,146,RDE,Static panel,As published,Random effects,EPS,0.248***,0.248,***,0.000
+2,146,RDE,Static panel,As published,FGLS,EPS,0.088***,0.088,***,0.000
+2,146,RDE,Static panel,As published,Pooled OLS,ERTR,0.204***,0.204,***,0.000
+2,146,RDE,Static panel,As published,Fixed effects,ERTR,0.045***,0.045,***,0.004
+2,146,RDE,Static panel,As published,Random effects,ERTR,0.047***,0.047,***,0.003
+2,146,RDE,Static panel,As published,FGLS,ERTR,0.072***,0.072,***,0.000
+2,146,RDE,Static panel,As published,Pooled OLS,Constant,-0.339*,-0.339,*,0.072
+2,146,RDE,Static panel,As published,Fixed effects,Constant,0.877***,0.877,***,0.000
+2,146,RDE,Static panel,As published,Random effects,Constant,0.863***,0.863,***,0.000
+2,146,RDE,Static panel,As published,FGLS,Constant,0.582***,0.582,***,0.000
+1,146,PAR,Static panel,As published,Pooled OLS,N,1056,1056.0,,
+1,146,PAR,Static panel,As published,Fixed effects,N,1056,1056.0,,
+1,146,PAR,Static panel,As published,Random effects,N,1056,1056.0,,
+1,146,PAR,Static panel,As published,FGLS,N,1056,1056.0,,
+2,146,RDE,Static panel,As published,Pooled OLS,N,1056,1056.0,,
+2,146,RDE,Static panel,As published,Fixed effects,N,1056,1056.0,,
+2,146,RDE,Static panel,As published,Random effects,N,1056,1056.0,,
+2,146,RDE,Static panel,As published,FGLS,N,1056,1056.0,,
+3,147,Both,Panel diagnostics,As published,PAR,Fisher,548.87***,548.87,***,0.0000
+3,147,Both,Panel diagnostics,As published,RDE,Fisher,171.12***,171.12,***,0.0000
+3,147,Both,Panel diagnostics,As published,PAR,Hausman,22.90***,22.9,***,0.0000
+3,147,Both,Panel diagnostics,As published,RDE,Hausman,14.34***,14.34,***,0.0008
+3,147,Both,Panel diagnostics,As published,PAR,Pesaran CD,4.224***,4.224,***,0.0000
+3,147,Both,Panel diagnostics,As published,RDE,Pesaran CD,4.799***,4.799,***,0.0000
+3,147,Both,Panel diagnostics,As published,PAR,Modified Wald,28 229.00***,28229.0,***,0.0000
+3,147,Both,Panel diagnostics,As published,RDE,Modified Wald,11 333.76***,11333.76,***,0.0000
+3,147,Both,Panel diagnostics,As published,PAR,Wooldridge,28.695***,28.695,***,0.0000
+3,147,Both,Panel diagnostics,As published,RDE,Wooldridge,290.792***,290.792,***,0.0000
+4,148,PAR,UQR,Conventional,Q10,RDE,-0.347,-0.347,,0.134
+4,148,PAR,UQR,Conventional,Q25,RDE,0.437***,0.437,***,0.000
+4,148,PAR,UQR,Conventional,Q50,RDE,0.012,0.012,,0.867
+4,148,PAR,UQR,Conventional,Q75,RDE,-0.07,-0.07,,0.510
+4,148,PAR,UQR,Conventional,Q90,RDE,0.622**,0.622,**,0.021
+4,148,PAR,UQR,Conventional,Q10,EPS,0.279***,0.279,***,0.004
+4,148,PAR,UQR,Conventional,Q25,EPS,0.039,0.039,,0.449
+4,148,PAR,UQR,Conventional,Q50,EPS,-0.062**,-0.062,**,0.034
+4,148,PAR,UQR,Conventional,Q75,EPS,0.193***,0.193,***,0.000
+4,148,PAR,UQR,Conventional,Q90,EPS,0.081,0.081,,0.471
+4,148,PAR,UQR,Conventional,Q10,ERTR,0.605***,0.605,***,0.000
+4,148,PAR,UQR,Conventional,Q25,ERTR,0.124**,0.124,**,0.047
+4,148,PAR,UQR,Conventional,Q50,ERTR,0.091***,0.091,***,0.010
+4,148,PAR,UQR,Conventional,Q75,ERTR,0.058,0.058,,0.273
+4,148,PAR,UQR,Conventional,Q90,ERTR,0.243*,0.243,*,0.074
+4,148,PAR,UQR,Conventional,Q10,Constant,0.652,0.652,,0.396
+4,148,PAR,UQR,Conventional,Q25,Constant,4.425***,4.425,***,0.000
+4,148,PAR,UQR,Conventional,Q50,Constant,6.878***,6.878,***,0.000
+4,148,PAR,UQR,Conventional,Q75,Constant,7.647***,7.647,***,0.000
+4,148,PAR,UQR,Conventional,Q90,Constant,7.97***,7.97,***,0.000
+4,148,PAR,UQR,Cluster robust,Q10,RDE,-0.347,-0.347,,0.738
+4,148,PAR,UQR,Cluster robust,Q25,RDE,0.437,0.437,,0.204
+4,148,PAR,UQR,Cluster robust,Q50,RDE,0.012,0.012,,0.897
+4,148,PAR,UQR,Cluster robust,Q75,RDE,-0.07,-0.07,,0.746
+4,148,PAR,UQR,Cluster robust,Q90,RDE,0.622,0.622,,0.157
+4,148,PAR,UQR,Cluster robust,Q10,EPS,0.279,0.279,,0.609
+4,148,PAR,UQR,Cluster robust,Q25,EPS,0.039,0.039,,0.790
+4,148,PAR,UQR,Cluster robust,Q50,EPS,-0.062,-0.062,,0.452
+4,148,PAR,UQR,Cluster robust,Q75,EPS,0.193,0.193,,0.293
+4,148,PAR,UQR,Cluster robust,Q90,EPS,0.081,0.081,,0.328
+4,148,PAR,UQR,Cluster robust,Q10,ERTR,0.605,0.605,,0.130
+4,148,PAR,UQR,Cluster robust,Q25,ERTR,0.124,0.124,,0.378
+4,148,PAR,UQR,Cluster robust,Q50,ERTR,0.091,0.091,,0.299
+4,148,PAR,UQR,Cluster robust,Q75,ERTR,0.058,0.058,,0.582
+4,148,PAR,UQR,Cluster robust,Q90,ERTR,0.243,0.243,,0.451
+4,148,PAR,UQR,Cluster robust,Q10,Constant,0.652,0.652,,0.804
+4,148,PAR,UQR,Cluster robust,Q25,Constant,4.425***,4.425,***,0.000
+4,148,PAR,UQR,Cluster robust,Q50,Constant,6.878***,6.878,***,0.000
+4,148,PAR,UQR,Cluster robust,Q75,Constant,7.647***,7.647,***,0.000
+4,148,PAR,UQR,Cluster robust,Q90,Constant,7.97***,7.97,***,0.006
+4,148,PAR,UQR,Bootstrap,Q10,RDE,-0.347,-0.347,,0.406
+4,148,PAR,UQR,Bootstrap,Q25,RDE,0.437***,0.437,***,0.007
+4,148,PAR,UQR,Bootstrap,Q50,RDE,0.012,0.012,,0.846
+4,148,PAR,UQR,Bootstrap,Q75,RDE,-0.07,-0.07,,0.578
+4,148,PAR,UQR,Bootstrap,Q90,RDE,0.622,0.622,,0.155
+4,148,PAR,UQR,Bootstrap,Q10,EPS,0.279,0.279,,0.163
+4,148,PAR,UQR,Bootstrap,Q25,EPS,0.039,0.039,,0.462
+4,148,PAR,UQR,Bootstrap,Q50,EPS,-0.062*,-0.062,*,0.058
+4,148,PAR,UQR,Bootstrap,Q75,EPS,0.193**,0.193,**,0.012
+4,148,PAR,UQR,Bootstrap,Q90,EPS,0.081,0.081,,0.318
+4,148,PAR,UQR,Bootstrap,Q10,ERTR,0.605,0.605,,0.065
+4,148,PAR,UQR,Bootstrap,Q25,ERTR,0.124,0.124,,0.440
+4,148,PAR,UQR,Bootstrap,Q50,ERTR,0.091*,0.091,*,0.100
+4,148,PAR,UQR,Bootstrap,Q75,ERTR,0.058,0.058,,0.312
+4,148,PAR,UQR,Bootstrap,Q90,ERTR,0.243,0.243,,0.337
+4,148,PAR,UQR,Bootstrap,Q10,Constant,0.652,0.652,,0.752
+4,148,PAR,UQR,Bootstrap,Q25,Constant,4.425***,4.425,***,0.000
+4,148,PAR,UQR,Bootstrap,Q50,Constant,6.878***,6.878,***,0.000
+4,148,PAR,UQR,Bootstrap,Q75,Constant,7.647***,7.647,***,0.000
+4,148,PAR,UQR,Bootstrap,Q90,Constant,7.97***,7.97,***,0.000
+4,148,PAR,UQR,Cluster bootstrap,Q10,RDE,-0.347,-0.347,,0.728
+4,148,PAR,UQR,Cluster bootstrap,Q25,RDE,0.437,0.437,,0.378
+4,148,PAR,UQR,Cluster bootstrap,Q50,RDE,0.012,0.012,,0.942
+4,148,PAR,UQR,Cluster bootstrap,Q75,RDE,-0.07,-0.07,,0.773
+4,148,PAR,UQR,Cluster bootstrap,Q90,RDE,0.622,0.622,,0.456
+4,148,PAR,UQR,Cluster bootstrap,Q10,EPS,0.279,0.279,,0.555
+4,148,PAR,UQR,Cluster bootstrap,Q25,EPS,0.039,0.039,,0.821
+4,148,PAR,UQR,Cluster bootstrap,Q50,EPS,-0.062,-0.062,,0.524
+4,148,PAR,UQR,Cluster bootstrap,Q75,EPS,0.193,0.193,,0.149
+4,148,PAR,UQR,Cluster bootstrap,Q90,EPS,0.081,0.081,,0.767
+4,148,PAR,UQR,Cluster bootstrap,Q10,ERTR,0.605,0.605,,0.395
+4,148,PAR,UQR,Cluster bootstrap,Q25,ERTR,0.124,0.124,,0.836
+4,148,PAR,UQR,Cluster bootstrap,Q50,ERTR,0.091,0.091,,0.660
+4,148,PAR,UQR,Cluster bootstrap,Q75,ERTR,0.058,0.058,,0.788
+4,148,PAR,UQR,Cluster bootstrap,Q90,ERTR,0.243,0.243,,0.707
+4,148,PAR,UQR,Cluster bootstrap,Q10,Constant,0.652,0.652,,0.880
+4,148,PAR,UQR,Cluster bootstrap,Q25,Constant,4.425,4.425,,0.283
+4,148,PAR,UQR,Cluster bootstrap,Q50,Constant,6.878***,6.878,***,0.000
+4,148,PAR,UQR,Cluster bootstrap,Q75,Constant,7.647***,7.647,***,0.000
+4,148,PAR,UQR,Cluster bootstrap,Q90,Constant,7.97,7.97,,0.114
+4,148,PAR,UQR,As published,Q10,N,1056,1056.0,,
+4,148,PAR,UQR,As published,Q25,N,1056,1056.0,,
+4,148,PAR,UQR,As published,Q50,N,1056,1056.0,,
+4,148,PAR,UQR,As published,Q75,N,1056,1056.0,,
+4,148,PAR,UQR,As published,Q90,N,1056,1056.0,,
+5,149,RDE,UQR,Conventional,Q10,EPS,0.185***,0.185,***,0.000
+5,149,RDE,UQR,Conventional,Q25,EPS,0.281***,0.281,***,0.000
+5,149,RDE,UQR,Conventional,Q50,EPS,0.175***,0.175,***,0.000
+5,149,RDE,UQR,Conventional,Q75,EPS,0.291***,0.291,***,0.000
+5,149,RDE,UQR,Conventional,Q90,EPS,0.349***,0.349,***,0.000
+5,149,RDE,UQR,Conventional,Q10,ERTR,0.046,0.046,,0.161
+5,149,RDE,UQR,Conventional,Q25,ERTR,0.001,0.001,,0.986
+5,149,RDE,UQR,Conventional,Q50,ERTR,0.078***,0.078,***,0.004
+5,149,RDE,UQR,Conventional,Q75,ERTR,0.037,0.037,,0.390
+5,149,RDE,UQR,Conventional,Q90,ERTR,-0.027,-0.027,,0.634
+5,149,RDE,UQR,Conventional,Q10,Constant,-0.196,-0.196,,0.345
+5,149,RDE,UQR,Conventional,Q25,Constant,0.44**,0.44,**,0.044
+5,149,RDE,UQR,Conventional,Q50,Constant,0.735***,0.735,***,0.000
+5,149,RDE,UQR,Conventional,Q75,Constant,1.487***,1.487,***,0.000
+5,149,RDE,UQR,Conventional,Q90,Constant,2.5***,2.5,***,0.000
+5,149,RDE,UQR,Cluster robust,Q10,EPS,0.185**,0.185,**,0.015
+5,149,RDE,UQR,Cluster robust,Q25,EPS,0.281***,0.281,***,0.003
+5,149,RDE,UQR,Cluster robust,Q50,EPS,0.175***,0.175,***,0.002
+5,149,RDE,UQR,Cluster robust,Q75,EPS,0.291***,0.291,***,0.007
+5,149,RDE,UQR,Cluster robust,Q90,EPS,0.349***,0.349,***,0.005
+5,149,RDE,UQR,Cluster robust,Q10,ERTR,0.046,0.046,,0.624
+5,149,RDE,UQR,Cluster robust,Q25,ERTR,0.001,0.001,,0.992
+5,149,RDE,UQR,Cluster robust,Q50,ERTR,0.078**,0.078,**,0.012
+5,149,RDE,UQR,Cluster robust,Q75,ERTR,0.037,0.037,,0.469
+5,149,RDE,UQR,Cluster robust,Q90,ERTR,-0.027,-0.027,,0.715
+5,149,RDE,UQR,Cluster robust,Q10,Constant,-0.196,-0.196,,0.769
+5,149,RDE,UQR,Cluster robust,Q25,Constant,0.44,0.44,,0.278
+5,149,RDE,UQR,Cluster robust,Q50,Constant,0.735***,0.735,***,0.001
+5,149,RDE,UQR,Cluster robust,Q75,Constant,1.487***,1.487,***,0.001
+5,149,RDE,UQR,Cluster robust,Q90,Constant,2.5***,2.5,***,0.000
+5,149,RDE,UQR,Bootstrap,Q10,EPS,0.185***,0.185,***,0.000
+5,149,RDE,UQR,Bootstrap,Q25,EPS,0.281***,0.281,***,0.000
+5,149,RDE,UQR,Bootstrap,Q50,EPS,0.175***,0.175,***,0.000
+5,149,RDE,UQR,Bootstrap,Q75,EPS,0.291***,0.291,***,0.000
+5,149,RDE,UQR,Bootstrap,Q90,EPS,0.349***,0.349,***,0.000
+5,149,RDE,UQR,Bootstrap,Q10,ERTR,0.046,0.046,,0.352
+5,149,RDE,UQR,Bootstrap,Q25,ERTR,0.001,0.001,,0.993
+5,149,RDE,UQR,Bootstrap,Q50,ERTR,0.078***,0.078,***,0.001
+5,149,RDE,UQR,Bootstrap,Q75,ERTR,0.037,0.037,,0.266
+5,149,RDE,UQR,Bootstrap,Q90,ERTR,-0.027,-0.027,,0.528
+5,149,RDE,UQR,Bootstrap,Q10,Constant,-0.196,-0.196,,0.520
+5,149,RDE,UQR,Bootstrap,Q25,Constant,0.440,0.44,,0.300
+5,149,RDE,UQR,Bootstrap,Q50,Constant,0.735***,0.735,***,0.000
+5,149,RDE,UQR,Bootstrap,Q75,Constant,1.487***,1.487,***,0.000
+5,149,RDE,UQR,Bootstrap,Q90,Constant,2.5***,2.5,***,0.000
+5,150,RDE,UQR,Cluster bootstrap,Q10,EPS,0.185**,0.185,**,0.003
+5,150,RDE,UQR,Cluster bootstrap,Q25,EPS,0.281***,0.281,***,0.000
+5,150,RDE,UQR,Cluster bootstrap,Q50,EPS,0.175**,0.175,**,0.002
+5,150,RDE,UQR,Cluster bootstrap,Q75,EPS,0.291**,0.291,**,0.015
+5,150,RDE,UQR,Cluster bootstrap,Q90,EPS,0.349***,0.349,***,0.001
+5,150,RDE,UQR,Cluster bootstrap,Q10,ERTR,0.046,0.046,,0.906
+5,150,RDE,UQR,Cluster bootstrap,Q25,ERTR,0.001,0.001,,0.998
+5,150,RDE,UQR,Cluster bootstrap,Q50,ERTR,0.078,0.078,,0.317
+5,150,RDE,UQR,Cluster bootstrap,Q75,ERTR,0.037,0.037,,0.729
+5,150,RDE,UQR,Cluster bootstrap,Q90,ERTR,-0.027,-0.027,,0.925
+5,150,RDE,UQR,Cluster bootstrap,Q10,Constant,-0.196,-0.196,,0.938
+5,150,RDE,UQR,Cluster bootstrap,Q25,Constant,0.440,0.44,,0.789
+5,150,RDE,UQR,Cluster bootstrap,Q50,Constant,0.735,0.735,,0.161
+5,150,RDE,UQR,Cluster bootstrap,Q75,Constant,1.487*,1.487,*,0.042
+5,150,RDE,UQR,Cluster bootstrap,Q90,Constant,2.5**,2.5,**,0.178
+5,150,RDE,UQR,As published,Q10,N,1056,1056.0,,
+5,150,RDE,UQR,As published,Q25,N,1056,1056.0,,
+5,150,RDE,UQR,As published,Q50,N,1056,1056.0,,
+5,150,RDE,UQR,As published,Q75,N,1056,1056.0,,
+5,150,RDE,UQR,As published,Q90,N,1056,1056.0,,

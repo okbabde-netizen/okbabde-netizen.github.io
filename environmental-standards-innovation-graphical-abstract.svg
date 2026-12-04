@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+<title id="title">Environmental regulation and innovation in 33 OECD countries</title>
+<desc id="desc">Environmental policy stringency has a positive R&amp;D coefficient at all five quantiles under all inference methods. No patent slope reaches five percent under either clustered method.</desc>
+<rect width="1440" height="940" rx="32" fill="#f0f7f6"/>
+<rect width="1440" height="235" rx="32" fill="#112a43"/>
+<g font-family="system-ui,sans-serif">
+<text x="74" y="84" font-size="29" fill="#a5ded5">PORTER HYPOTHESIS · OECD EVIDENCE</text>
+<text x="74" y="150" font-size="50" font-weight="700" fill="white">Environmental regulation and innovation</text>
+<text x="74" y="201" font-size="28" fill="white">33 countries · 1990–2021 · 1,056 observations</text>
+<rect x="70" y="280" width="825" height="540" rx="24" fill="white"/>
+<rect x="925" y="280" width="445" height="540" rx="24" fill="white"/>
+<text x="115" y="345" font-size="33" font-weight="700" fill="#112a43">Policy stringency and R&amp;D</text>
+<text x="115" y="394" font-size="24" fill="#304b5d">Reported coefficients by unconditional quantile</text>
+<text x="968" y="345" font-size="33" font-weight="700" fill="#112a43">Patent applications</text>
+<text x="968" y="467" font-size="65" font-weight="700" fill="#006559">0 / 15</text>
+<text x="968" y="525" font-size="25" fill="#304b5d">Slope estimates at p &lt; 0.05</text>
+<text x="968" y="560" font-size="25" fill="#304b5d">under either clustered method</text>
+<text x="968" y="629" font-size="23" fill="#304b5d">Five quantiles for each of EPS,</text>
+<text x="968" y="661" font-size="23" fill="#304b5d">ERTR and R&amp;D expenditure.</text>
+<text x="115" y="773" font-size="23" font-weight="600" fill="#006559">All five: p &lt; 0.05 under all four inference methods</text>
+<text x="74" y="886" font-size="24" fill="#304b5d">Source: Abdelaoui, Djouadi &amp; Rahmane (2026), Tables 4–5 · DOI 10.7250/eb-2026-0009</text>
+<rect x="135" y="580" width="94" height="115" rx="6" fill="#08776b"/><text x="182" y="568" text-anchor="middle" font-size="22" fill="#112a43">0.185</text><text x="182" y="729" text-anchor="middle" font-size="22" fill="#112a43">Q10</text>
+<rect x="280" y="521" width="94" height="174" rx="6" fill="#08776b"/><text x="327" y="509" text-anchor="middle" font-size="22" fill="#112a43">0.281</text><text x="327" y="729" text-anchor="middle" font-size="22" fill="#112a43">Q25</text>
+<rect x="425" y="587" width="94" height="108" rx="6" fill="#08776b"/><text x="472" y="575" text-anchor="middle" font-size="22" fill="#112a43">0.175</text><text x="472" y="729" text-anchor="middle" font-size="22" fill="#112a43">Q50</text>
+<rect x="570" y="515" width="94" height="180" rx="6" fill="#08776b"/><text x="617" y="503" text-anchor="middle" font-size="22" fill="#112a43">0.291</text><text x="617" y="729" text-anchor="middle" font-size="22" fill="#112a43">Q75</text>
+<rect x="715" y="479" width="94" height="216" rx="6" fill="#08776b"/><text x="762" y="467" text-anchor="middle" font-size="22" fill="#112a43">0.349</text><text x="762" y="729" text-anchor="middle" font-size="22" fill="#112a43">Q90</text>
+</g></svg>
