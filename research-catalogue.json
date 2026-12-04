@@ -208,6 +208,61 @@
       ],
       "interpretation": "Resource revenues are positive and marked significant in all 12 reported fits; investment is positive in all and significant in eight binary and two Tobit fits. Regulatory quality is significant in its three included fits. Binary and censored outcomes are not directly comparable.",
       "sourceLicense": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
+      "citation": "Djouadi, I., Rahmane, A., Abdelaoui, O., & Touati, H. (2024). International Journal of Professional Business Review, 9(11), e05116.",
+      "doi": "10.26668/businessreview/2024.v9i11.5116",
+      "authors": [
+        "Issam Djouadi",
+        "Amal Rahmane",
+        "Okba Abdelaoui",
+        "Hichem Touati"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Issam Djouadi",
+          "orcid": "https://orcid.org/0000-0001-9460-1330"
+        },
+        {
+          "name": "Amal Rahmane",
+          "orcid": "https://orcid.org/0000-0003-4581-7033"
+        },
+        {
+          "name": "Okba Abdelaoui",
+          "orcid": "https://orcid.org/0000-0001-5367-4912"
+        },
+        {
+          "name": "Hichem Touati",
+          "orcid": null
+        }
+      ],
+      "official": "https://doi.org/10.26668/businessreview/2024.v9i11.5116",
+      "brief": "https://okbabde-netizen.github.io/environmental-standards-trade.html",
+      "fullText": "https://dialnet.unirioja.es/descarga/articulo/9869621.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.csv",
+        "source": "Tables 1–2, pp.9–10; 100 coefficient entries and 10 observation counts",
+        "records": 110
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
+      "sample": {
+        "population": "OECD",
+        "countries": null,
+        "period": [
+          1990,
+          2021
+        ],
+        "observationsPerQuantile": 1024
+      },
+      "methods": [
+        "Unconditional quantile regression",
+        "Non-robust inference",
+        "Bootstrap inference"
+      ],
+      "interpretation": "Environmental policy stringency is positive and significant at 5% or better at all five marginal quantiles in both inference methods. Environmental tax revenue is positive at Q10 and Q25; renewable energy at Q75. Point estimates are unchanged across inference methods; nine significance categories change. No causal claim.",
+      "sourceLicenseNote": "Publisher page and PDF indicate CC BY-ND 4.0; publisher boilerplate also mentions CC BY-NC. No modified article or original figures redistributed."
     }
   ]
 }
