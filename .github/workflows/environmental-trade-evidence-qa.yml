@@ -1,0 +1,107 @@
+name: Environmental trade evidence QA
+on:
+  push:
+    branches: [research-impact/environmental-trade-v1]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check environmental-standards-trade-explorer.js
+      - run: |
+          python3 - <<'PY'
+          import csv,json,xml.etree.ElementTree as ET
+          from pathlib import Path
+          s='environmental-standards-trade'
+          d=json.loads(Path(s+'-evidence.json').read_text())
+          r=d['records']
+          assert len(r)==110
+          assert len({(x['method'],x['variable'],x['quantile']) for x in r})==110
+          c=list(csv.DictReader(open(s+'-evidence.csv')))
+          assert len(c)==len(r)
+          for a,b in zip(c,r):
+              for k,v in b.items():
+                  assert (float(a[k])==v if isinstance(v,(int,float)) else a[k]==('' if v is None else str(v))),(k,a[k],v)
+          a=[x for x in r if x['type']=='coefficient']
+          assert len(a)==100
+          assert all(x['standardError'] is None and x['pValue'] is None and x['confidenceInterval'] is None for x in a)
+          assert len([x for x in r if x['type']=='observations' and x['value']==1024])==10
+          a1=[x for x in a if x['table']==1]; a2=[x for x in a if x['table']==2]
+          assert [x['value'] for x in a1]==[x['value'] for x in a2]
+          assert sum(x['stars']!=y['stars'] for x,y in zip(a1,a2))==9
+          expected={'EPS':[.033,.018,.044,.015,.012],'ETR':[.049,.011,-.002,.002,-.0004],'CO2EME':[.166,.057,-.036,-.008,-.006],'EAMPG':[.0004]*5,'PAR':[-.007,-.004,-.003,-.007,-.004],'RDE':[.006,-.008,-.005,-.012,-.011],'TRE':[-.002,-.004,.005,.005,.002],'FCE':[.082,.056,.159,.112,.037],'GFCF':[-.002,-.018,-.054,-.066,-.025],'Constant':[-.011,2.694,1.961,3.292,4.235]}
+          for k,v in expected.items():
+              assert [x['value'] for x in a2 if x['variable']==k]==v,k
+          assert all(len(x['stars'])>=2 for x in a if x['variable']=='EPS')
+          assert [x['quantile'] for x in a2 if x['variable']=='ETR' and x['stars']]==[10,25]
+          assert [x['quantile'] for x in a2 if x['variable']=='TRE' and x['stars']]==[75]
+          assert d['metadata']['countries'] is None
+          assert d['metadata']['authorIdentifiers'][-1]['orcid'] is None
+          assert ET.parse(s+'-graphical-abstract.svg').getroot().tag.endswith('svg')
+          PY
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/env-trade-server.log 2>&1 &
+          mkdir -p env-trade-screenshots
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{const browser=await chromium.launch();try{
+            for(const width of [390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:1000}});
+              const page=await context.newPage(),errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/environmental-standards-trade.html');
+              for(const v of ['EPS','ETR','CO2EME','EAMPG','PAR','RDE','TRE','FCE','GFCF']){
+                await page.selectOption('#trade-env-variable',v);
+                for(const m of ['Non-robust','Bootstrap']){
+                  await page.selectOption('#trade-env-method',m);
+                  assert.equal(await page.locator('#trade-env-chart circle').count(),5);
+                  assert.ok((await page.locator('#trade-env-readout').innerText()).includes(m));
+                }
+              }
+              for(const a of ['1','2','3']){
+                await page.selectOption('#trade-env-alpha',a);
+                assert.equal(await page.locator('#trade-env-audit tbody tr').count(),9);
+              }
+              await page.selectOption('#trade-env-variable','EPS');
+              await page.selectOption('#trade-env-qa','10');
+              await page.selectOption('#trade-env-qb','90');
+              assert.ok((await page.locator('#trade-env-contrast').innerText()).includes('-0.021.'));
+              await page.selectOption('#trade-env-qb','10');
+              assert.ok((await page.locator('#trade-env-contrast').innerText()).includes('= 0.'));
+              await page.selectOption('#trade-env-qb','90');
+              await page.selectOption('#trade-env-alpha','2');
+              await page.locator('#article-contents').evaluate(e=>e.open=true);
+              for(const a of await page.locator('.article-toc a').all())assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
+              await page.locator('#expand-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents):not([open])').count(),0);
+              await page.locator('#collapse-reading').click();
+              assert.equal(await page.locator('main details:not(#article-contents)[open]').count(),0);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow');
+              assert.ok(await page.locator('main img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+              assert.deepEqual(errors,[]);
+              const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+              console.log(width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+              assert.equal(violations.length,0);
+              await page.screenshot({path:'env-trade-screenshots/article-'+width+'.png',fullPage:true});
+              await context.close();
+            }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: environmental-trade-browser-screenshots
+          path: env-trade-screenshots
+          retention-days: 30
