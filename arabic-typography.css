@@ -90,3 +90,7 @@ footer {font-size:.87rem; padding-block:1rem;}
   .site-nav,.nav-links {gap:.45rem .85rem;}
   .publication-card {padding-block:.65rem;}
 }
+.study-faq { margin-block: 1rem; }
+.study-faq details { border-block-end: 1px solid var(--rule); padding-block: .4rem; }
+.study-faq summary { color: var(--ink); cursor: pointer; font-weight: 600; }
+.study-faq details p { margin-block: .4rem .15rem; }
