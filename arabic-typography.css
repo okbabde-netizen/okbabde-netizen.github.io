@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("fonts/NotoNaskhArabic.woff") format("woff");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("fonts/NotoSansArabic.woff") format("woff");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+html[lang="ar"] body {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: clamp(1.125rem, 1.04rem + 0.32vw, 1.3rem);
+  line-height: 1.9;
+}
+
+h1, h2, h3 {
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 2rem + 3vw, 4.6rem);
+  line-height: 1.35;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 1.45rem + 1vw, 2.3rem);
+}
+
+h3 {
+  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.65rem);
+  font-weight: 600;
+}
+
+.site-nav, .eyebrow, .button, .tag, .badge, footer {
+  font-family: "Noto Sans Arabic", Tahoma, sans-serif;
+  line-height: 1.7;
+  letter-spacing: normal;
+}
+
+.site-nav, .button, footer {
+  font-size: 1rem;
+}
+
+.site-brand { letter-spacing: normal; }
+.lead, .publication-card p { max-inline-size: 64ch; }
+[lang="en"], [dir="ltr"] { unicode-bidi: isolate; }
