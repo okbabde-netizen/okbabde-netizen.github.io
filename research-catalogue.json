@@ -159,6 +159,55 @@
           "orcid": "https://orcid.org/0000-0002-3752-7178"
         }
       ]
+    },
+    {
+      "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
+      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). SocioEconomic Challenges, 8(1), 208–218.",
+      "doi": "10.61093/sec.8(1).208-218.2024",
+      "authors": [
+        "Issam Djouadi",
+        "Ahmed Zakane",
+        "Okba Abdellaoui"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Issam Djouadi",
+          "orcid": "https://orcid.org/0000-0001-9460-1330"
+        },
+        {
+          "name": "Ahmed Zakane",
+          "orcid": "https://orcid.org/0000-0002-0349-4259"
+        },
+        {
+          "name": "Okba Abdellaoui",
+          "orcid": "https://orcid.org/0000-0001-5367-4912"
+        }
+      ],
+      "official": "https://doi.org/10.61093/sec.8(1).208-218.2024",
+      "brief": "https://okbabde-netizen.github.io/growth-acceleration.html",
+      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/growth-acceleration-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/growth-acceleration-evidence.csv",
+        "source": "Tables 2–3, pp.214–215; 72 coefficients and 24 test statistics",
+        "records": 96
+      },
+      "visual": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
+      "sample": {
+        "countries": 23,
+        "period": [
+          1996,
+          2019
+        ],
+        "observations": null
+      },
+      "methods": [
+        "Mixed-effects Logit",
+        "Mixed-effects Probit",
+        "Mixed-effects Tobit (outcome coding not established)"
+      ],
+      "interpretation": "Resource revenues are positive and marked significant in all 12 reported fits; investment is positive in all and significant in eight binary and two Tobit fits. Regulatory quality is significant in its three included fits. Binary and censored outcomes are not directly comparable.",
+      "sourceLicense": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
