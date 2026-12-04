@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+const ar=document.documentElement.lang==="ar", T=(e,a)=>ar?a:e;
 
   const controls = document.getElementById("porter-controls");
   const outcome = document.getElementById("porter-outcome");
@@ -12,7 +13,7 @@
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("viewBox", "0 0 550 210");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Reported point estimates. Exact values follow in the table.");
+    svg.setAttribute("aria-label", T("Reported point estimates. Exact values follow in the table.","التقديرات النقطية المنشورة، والقيم الدقيقة في الجدول."));
     const lower = Math.min(0, ...records.map(row => row.value));
     const upper = Math.max(0, ...records.map(row => row.value));
     const height = value => 165 - 140 * (value - lower) / (upper - lower || 1);
@@ -39,9 +40,9 @@
 
   function renderTable(records) {
     const table = document.createElement("table");
-    table.createCaption().textContent = "Reported values for the selected profile";
+    table.createCaption().textContent = T("Reported values for the selected profile","القيم المنشورة للمواصفة المختارة");
     const heading = table.createTHead().insertRow();
-    for (const label of ["Quantile", "Coefficient and printed stars", "Reported p-value"]) {
+    for (const label of [T("Quantile","الكمية"), T("Coefficient and printed stars","المعامل ونجوم الدلالة المطبوعة"), T("Reported p-value","القيمة الاحتمالية المنشورة")]) {
       const th = document.createElement("th");
       th.scope = "col";
       th.textContent = label;
@@ -77,7 +78,7 @@
       );
       profile.replaceChildren(renderChart(selected), renderTable(selected));
       const significant = selected.filter(row => Number(row.p_reported) < 0.05).length;
-      status.textContent = `${significant} of ${selected.length} quantiles have a reported p-value below 0.05.`;
+      status.textContent = T(`${significant} of ${selected.length} quantiles have a reported p-value below 0.05.`, `${significant} من ${selected.length} كميات لها قيمة احتمالية منشورة دون 0.05.`);
     }
 
     for (const control of [outcome, term, method]) control.addEventListener("change", render);
@@ -86,6 +87,6 @@
   }
 
   initialize().catch(() => {
-    status.textContent = "The interactive profile could not load. Tables 4–5 below provide all estimates.";
+    status.textContent = T("The interactive profile could not load. Tables 4–5 below provide all estimates.","تعذر تحميل الرسم التفاعلي. يعرض الجدولان 4 و5 أدناه جميع التقديرات.");
   });
 })();
