@@ -144,7 +144,21 @@
         "Driscoll–Kraay"
       ],
       "interpretation": "Container traffic is positive and marked significant in all four estimators; port quality and customs efficiency change sign. Unit-normalized contrasts are editorial calculations, not causal rankings.",
-      "sourceLicense": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      "sourceLicense": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "authorIdentifiers": [
+        {
+          "name": "Khalifa Khaldi",
+          "orcid": "https://orcid.org/0000-0002-8563-4162"
+        },
+        {
+          "name": "Okba Abdelaoui",
+          "orcid": "https://orcid.org/0000-0001-5367-4912"
+        },
+        {
+          "name": "Lotfi Mekhzoumi",
+          "orcid": "https://orcid.org/0000-0002-3752-7178"
+        }
+      ]
     }
   ]
 }
