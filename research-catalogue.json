@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-04",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -18,6 +18,42 @@
   },
   "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
   "publications": [
+    {
+      "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
+      "citation": "Abdelaoui, O., Djouadi, I., & Rahmane, A. (2026). Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries. Economics and Business, 40, 140–155.",
+      "doi": "10.7250/eb-2026-0009",
+      "authors": [
+        "Okba Abdelaoui",
+        "Issam Djouadi",
+        "Amal Rahmane"
+      ],
+      "datePublished": "2026-12-04",
+      "official": "https://doi.org/10.7250/eb-2026-0009",
+      "publisher": "https://eb-journals.rtu.lv/eb/article/view/eb-2026-0009",
+      "brief": "https://okbabde-netizen.github.io/environmental-standards-innovation.html",
+      "fullText": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.csv",
+        "source": "Tables 1–5, pp. 146–150",
+        "records": 196
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
+      "sample": {
+        "countries": 33,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
+      },
+      "methods": [
+        "FGLS",
+        "Unconditional quantile regression"
+      ],
+      "interpretation": "In 33 OECD countries, policy stringency is positively associated with R&D spending across five unconditional quantiles under all four inference methods. Quantile-level patent associations are more sensitive to the treatment of uncertainty."
+    },
     {
       "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
       "citation": "Rahmane, A., Abdelaoui, O., & Djouadi, I. (2024). Central European Economic Journal, 11(58), 252–268.",
