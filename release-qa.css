@@ -1,0 +1,8 @@
+/* Release QA: keyboard access, consent panel, long titles and bidirectional metadata. */
+#privacy-banner[hidden]{display:none!important}
+#privacy-banner{position:fixed!important;inset:auto 12px 12px!important;max-height:calc(100dvh - 24px);max-width:760px;overflow:auto;margin-inline:auto!important;z-index:9999}
+#privacy-banner button{min-height:44px}
+#privacy-settings{position:static!important;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 6px;font:inherit;color:inherit;background:transparent;border:0;text-decoration:underline;cursor:pointer}
+#privacy-settings:focus-visible{outline:3px solid #b48421;outline-offset:3px}
+@media(max-width:480px){#privacy-banner{padding:16px!important}#privacy-banner button{flex:1 1 130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

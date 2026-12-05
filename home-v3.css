@@ -65,3 +65,12 @@
 @media(max-width:600px){.hero-grid{grid-template-columns:1fr;min-height:0}.portrait{height:245px;position:relative}.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%;mask-image:linear-gradient(0deg,transparent,#000 30%)}.portrait::before{background:linear-gradient(0deg,#083747,transparent 38%),linear-gradient(90deg,rgba(7,42,60,.15),transparent 65%)}.identity{grid-column:1;padding:4px 5% 24px;max-width:none}.economic-texture{width:100%;opacity:.09;background-position:right bottom;mask-image:linear-gradient(0deg,#000,transparent 70%)}}
 
 .footer-privacy{border:0;background:transparent;color:white;padding:6px 0;font:inherit;cursor:pointer}.footer-privacy:hover{text-decoration:underline}.foot-inner{padding-right:0}.economic-texture{opacity:.27}@media(max-width:960px){.economic-texture{opacity:.10}}@media(max-width:600px){.economic-texture{opacity:.09}}#privacy-settings{font-family:system-ui,sans-serif}#privacy-banner[hidden]{display:none!important}
+
+/* Release QA: avoid over-wide grid tracks and clipped keyboard focus. */
+.feature-body{grid-template-columns:minmax(0,43fr) minmax(0,57fr)}
+.header .navlinks a{display:inline-flex;align-items:center;min-height:44px}
+.navlinks .language{justify-content:center;min-width:44px}
+.footer-privacy{min-height:44px}
+.pub-card p,.library-item h2,.library-item .meta{overflow-wrap:anywhere}
+.lab-links a:focus-visible,.domain:focus-visible{outline-offset:-3px}
+@media(max-width:600px){.feature-body{display:flex}.navlinks a{min-height:44px}.feature-copy h3{overflow-wrap:anywhere}.foot-links a{min-height:44px}}
