@@ -1,0 +1,15 @@
+/* Release QA: keyboard access, consent panel, long titles and bidirectional metadata. */
+#privacy-banner[hidden]{display:none!important}
+#privacy-banner{position:fixed!important;inset:auto 12px 12px!important;max-height:calc(100dvh - 24px);max-width:760px;overflow:auto;margin-inline:auto!important;z-index:9999}
+#privacy-banner button{min-height:44px}
+#privacy-settings{position:static!important;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 6px;font:inherit;color:inherit;background:transparent;border:0;text-decoration:underline;cursor:pointer}
+#privacy-settings:focus-visible{outline:3px solid #b48421;outline-offset:3px}
+@media(max-width:480px){#privacy-banner{padding:16px!important}#privacy-banner button{flex:1 1 130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* Narrow-screen reflow: break long DOI strings and constrain intrinsic control widths. */
+.library-page,.library-page .library-list,.library-item,.library-item .links,.library-item .links>a,.library-page .filters,.library-page .filters label,.library-page .filters input,.library-page .filters select,.ar-resources .links,.ar-resources .links>a{min-width:0;max-width:100%}
+.library-item a,.ar-resources a,.library-item .meta,.ar-resources p{overflow-wrap:anywhere;word-break:normal}
+.library-item .links>a,.ar-resources .links>a{white-space:normal}
+.library-page .filters label{flex-basis:min(230px,100%)}
+@media(max-width:480px){.library-page .filters{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.library-page .filters label{width:100%}.library-page .filters input,.library-page .filters select{width:100%}.library-item{padding:12px}.foot-links{max-width:100%;min-width:0}.navlinks{max-width:100%;min-width:0}.library-page .links{gap:8px 12px}.library-page a{overflow-wrap:anywhere}}
