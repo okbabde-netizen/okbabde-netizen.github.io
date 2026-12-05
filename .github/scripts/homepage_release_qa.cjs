@@ -1,0 +1,96 @@
+/* Isolated Chromium release tests. External requests blocked or mocked, no analytics transmitted. */
+const { chromium }=require('playwright');
+const { AxeBuilder }=require('@axe-core/playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const base='http://127.0.0.1:8765/';
+const pages=['index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html'];
+const widths=[320,390,768,1024,1280,1440];
+const key='academic_analytics_consent_v1';
+const results=[];
+const failures=[];
+const note=(label,error)=>{failures.push({label,error:String(error)});console.error(label,error)};
+async function isolate(context,requests){
+  await context.route('**/*',async route=>{
+    const url=route.request().url();
+    if(url.startsWith(base)||url.startsWith('data:')||url.startsWith('blob:'))return route.continue();
+    if(url.includes('www.googletagmanager.com/gtm.js')){
+      requests.push(url);
+      return route.fulfill({status:200,contentType:'application/javascript',body:'/* GTM test stub: no real analytics */'});
+    }
+    return route.abort();
+  });
+}
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ fs.mkdirSync('release-qa/screenshots',{recursive:true});
+ try{
+  for(const width of widths){
+   const context=await browser.newContext({viewport:{width,height:950},reducedMotion:'reduce'});
+   const requests=[];await isolate(context,requests);
+   await context.addInitScript(k=>localStorage.setItem(k,'denied'),key);
+   for(const file of pages){
+    const p=await context.newPage();const errors=[];const failed=[];const status=[];
+    p.on('pageerror',e=>errors.push(e.message));
+    p.on('requestfailed',r=>{if(r.url().startsWith(base))failed.push(r.url());});
+    p.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)status.push([r.status(),r.url()]);});
+    try{
+     const response=await p.goto(base+file,{waitUntil:'load'});assert.equal(response.status(),200);
+     await p.evaluate(()=>document.fonts.ready);
+     const state=await p.evaluate(async()=>{
+       for(const i of document.images){i.loading='eager';try{await i.decode()}catch{}}
+       const ids=Array.from(document.querySelectorAll('[id]'),e=>e.id);
+       return {overflow:document.documentElement.scrollWidth-innerWidth,missingImages:Array.from(document.images).filter(i=>!i.naturalWidth).map(i=>i.src),duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),h1:document.querySelectorAll('h1').length,rtl:document.documentElement.dir==='rtl',settings:document.querySelectorAll('#privacy-settings').length};
+     });
+     assert.ok(state.overflow<=1,'horizontal overflow: '+state.overflow);
+     assert.deepEqual(state.missingImages,[]);assert.deepEqual(state.duplicateIds,[]);assert.equal(state.h1,1);assert.equal(state.settings,1);
+     assert.equal(state.rtl,file==='ar.html'||file.endsWith('-ar.html'));
+     assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(status,[]);
+     assert.equal(requests.length,0,'GTM requested with consent denied');
+     const row={file,width,...state};
+     if(width===390||width===1440){
+       const axe=await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+       row.axeViolations=axe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}));
+       if(row.axeViolations.length)note(file+' '+width+' accessibility',JSON.stringify(row.axeViolations));
+       await p.screenshot({path:'release-qa/screenshots/'+file+'-'+width+'.png',fullPage:true});
+     }
+     results.push(row);
+    }catch(e){note(file+' '+width,e);try{await p.screenshot({path:'release-qa/screenshots/failure-'+file+'-'+width+'.png',fullPage:true})}catch{}}
+    finally{await p.close();}
+   }
+   await context.close();
+  }
+  for(const ar of [false,true]){
+   const context=await browser.newContext({viewport:{width:390,height:950}});const requests=[];await isolate(context,requests);
+   const p=await context.newPage();const label=ar?'ar':'en';
+   try{
+    await p.goto(base+(ar?'ar.html':'index.html'));
+    assert.ok(await p.locator('#privacy-banner').isVisible());assert.equal(requests.length,0);
+    await p.locator('#reject-analytics').click();assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),'denied');assert.equal(requests.length,0);
+    await p.locator('[data-library]').first().click();
+    assert.ok(await p.locator('#library-dialog').isVisible());
+    await p.locator('#pub-search').fill('10.7250/eb-2026-0009');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-search').fill(ar?'النمو الأخضر':'Green Growth');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-search').fill('');await p.locator('#pub-domain').selectOption('Islamic economics');assert.equal(await p.locator('.library-item:not([hidden])').count(),0);
+    assert.ok(await p.locator('#pub-empty').isVisible());await p.keyboard.press('Escape');assert.ok(!(await p.locator('#library-dialog').isVisible()));
+    await p.goto(base+(ar?'publications-ar.html':'publications.html')+'?domain=AI%20%26%20machine%20learning');
+    assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-domain').selectOption('');assert.equal(await p.locator('.library-item:not([hidden])').count(),8);
+    await p.locator('#privacy-settings').click();await p.locator('#accept-analytics').click();
+    await p.waitForFunction(()=>!!document.querySelector('script[src*="googletagmanager.com/gtm.js"]'));
+    assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),'granted');
+    for(let i=0;i<40&&requests.length===0;i++)await p.waitForTimeout(50);
+    assert.equal(requests.length,1);
+    await p.locator('#privacy-settings').click();
+    await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.locator('#reject-analytics').click()]);
+    assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),'denied');
+    assert.equal(await p.locator('script[src*="googletagmanager.com/gtm.js"]').count(),0);
+    assert.equal(requests.length,1);
+    results.push({flow:label,search:true,filter:true,dialog:true,consent:true});
+   }catch(e){note('interactive '+label,e)}finally{await context.close();}
+  }
+ }finally{await browser.close();}
+ fs.writeFileSync('release-qa/browser-report.json',JSON.stringify({results,failures},null,2));
+ if(failures.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1});

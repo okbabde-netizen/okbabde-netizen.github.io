@@ -7,7 +7,7 @@
   const reject=document.getElementById('reject-analytics');
   const settings=document.getElementById('privacy-settings');
   if(!banner||!accept||!reject||!settings||typeof window.gtag!=='function')return;
-  let loaded=false, granted=false;
+  let loaded=false, granted=false, openedFromSettings=false;
   function read(){try{return localStorage.getItem(key);}catch(e){return null;}}
   function save(value){try{localStorage.setItem(key,value);}catch(e){}}
   function apply(value){
@@ -31,12 +31,13 @@
     save(value?'granted':'denied');
     apply(value);
     banner.hidden=true;
-    settings.focus();
+    if(openedFromSettings){settings.focus({preventScroll:true});openedFromSettings=false;}
+    else {const main=document.getElementById('main-content');if(main){main.tabIndex=-1;main.focus({preventScroll:true});}}
     if(!value&&wasGranted)window.location.reload();
   }
   accept.addEventListener('click',()=>set(true));
   reject.addEventListener('click',()=>set(false));
-  settings.addEventListener('click',()=>{banner.hidden=false;accept.focus();});
+  settings.addEventListener('click',()=>{openedFromSettings=true;banner.hidden=false;accept.focus();});
   const stored=read();
   if(stored==='granted'||stored==='denied'){
     apply(stored==='granted');banner.hidden=true;

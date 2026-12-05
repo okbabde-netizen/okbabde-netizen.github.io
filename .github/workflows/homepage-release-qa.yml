@@ -1,0 +1,67 @@
+name: Bilingual homepage release QA
+on:
+  push:
+    branches: [academic-homepage-v3]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'ar.html'
+      - 'publications*.html'
+      - 'research-resources*.html'
+      - 'home-v3*.css'
+      - 'home-v3.js'
+      - 'academic-consent.js'
+      - 'release-qa.css'
+      - 'sitemap.xml'
+      - '.github/scripts/homepage_release_qa.cjs'
+      - '.github/workflows/homepage-release-qa.yml'
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Discovery audit
+        run: |
+          mkdir -p release-qa
+          set -o pipefail
+          python3 .github/scripts/discovery_audit.py | tee release-qa/discovery.json
+      - name: Install browser QA tools
+        if: always()
+        run: |
+          npm install --no-save playwright@1 @axe-core/playwright@4 lighthouse@12
+          npx playwright install --with-deps chromium
+      - name: Start local static server
+        if: always()
+        run: |
+          python3 -m http.server 8765 > /tmp/homepage-server.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/index.html -o /dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Responsive, functional, privacy and accessibility checks
+        if: always()
+        run: node .github/scripts/homepage_release_qa.cjs
+      - name: Lighthouse (mobile and desktop)
+        if: always()
+        run: |
+          mkdir -p release-qa
+          export CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
+          for page in index ar; do
+            for mode in mobile desktop; do
+              extra=()
+              if [ "$mode" = desktop ]; then extra+=(--preset=desktop); fi
+              npx lighthouse "http://127.0.0.1:8765/$page.html" "${extra[@]}" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="release-qa/lighthouse-$page-$mode.json" --quiet
+            done
+          done
+          node -e "const fs=require('fs'); for(const f of fs.readdirSync('release-qa').filter(x=>x.startsWith('lighthouse-'))){ const d=JSON.parse(fs.readFileSync('release-qa/'+f)); console.log(f,JSON.stringify(Object.fromEntries(Object.entries(d.categories).map(([k,v])=>[k,Math.round(v.score*100)])))); }"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilingual-homepage-release-qa
+          path: release-qa
+          retention-days: 30
