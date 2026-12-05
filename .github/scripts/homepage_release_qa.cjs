@@ -43,6 +43,7 @@ async function isolate(context,requests){
        const ids=Array.from(document.querySelectorAll('[id]'),e=>e.id);
        return {overflow:document.documentElement.scrollWidth-innerWidth,missingImages:Array.from(document.images).filter(i=>!i.naturalWidth).map(i=>i.src),duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),h1:document.querySelectorAll('h1').length,rtl:document.documentElement.dir==='rtl',settings:document.querySelectorAll('#privacy-settings').length};
      });
+     if(state.overflow>1)console.log('Overflow elements',await p.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+1||r.left< -1)}).slice(0,15).map(e=>({tag:e.tagName,cls:String(e.className),text:e.textContent.slice(0,65),left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right}))));
      assert.ok(state.overflow<=1,'horizontal overflow: '+state.overflow);
      assert.deepEqual(state.missingImages,[]);assert.deepEqual(state.duplicateIds,[]);assert.equal(state.h1,1);assert.equal(state.settings,1);
      assert.equal(state.rtl,file==='ar.html'||file.endsWith('-ar.html'));
