@@ -1,7 +1,7 @@
 name: Bilingual homepage release QA
 on:
   push:
-    branches: [academic-homepage-v3]
+    branches: [academic-homepage-v3, homepage-v33-visual]
   pull_request:
     branches: [main]
     paths:
@@ -10,6 +10,10 @@ on:
       - 'publications*.html'
       - 'research-resources*.html'
       - 'home-v3*.css'
+      - 'assets/hero-economics-v33.svg'
+      - 'assets/portrait-mask-v33.png'
+      - 'assets/academic-portrait-v33.webp'
+      - 'assets/thumb-*.webp'
       - 'home-v3.js'
       - 'academic-consent.js'
       - 'release-qa.css'
