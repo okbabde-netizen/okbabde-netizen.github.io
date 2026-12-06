@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "dateModified": "2026-12-04",
+  "version": "1.1",
+  "dateModified": "2026-12-06",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -14,7 +14,9 @@
     "affiliation": {
       "name": "University of El Oued, Algeria",
       "ror": "https://ror.org/05416s909"
-    }
+    },
+    "webOfScience": "https://www.webofscience.com/wos/author/record/ADW-0029-2022",
+    "researcherID": "ADW-0029-2022"
   },
   "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
   "publications": [
@@ -53,7 +55,27 @@
         "XGBoost regression",
         "Bayesian optimization"
       ],
-      "interpretation": "Research complexity, control of corruption and trade complexity form the leading group in a model of green productivity across 13 Arab economies. Figure 1 and the chapter text exchange the first two places."
+      "interpretation": "Research complexity, control of corruption and trade complexity form the leading group in a model of green productivity across 13 Arab economies. Figure 1 and the chapter text exchange the first two places.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/green-growth.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Young green plant and symbolic upward bars; editorial illustration, not study data.",
+          "ar": "نبتة خضراء وأعمدة تصاعدية رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/green-growth-arab-countries-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/green-growth-arab-countries-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/green-growth-arab-countries.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html#explorers"
+      }
     },
     {
       "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
@@ -89,7 +111,27 @@
         "FGLS",
         "Unconditional quantile regression"
       ],
-      "interpretation": "In 33 OECD countries, policy stringency is positively associated with R&D spending across five unconditional quantiles under all four inference methods. Quantile-level patent associations are more sensitive to the treatment of uncertainty."
+      "interpretation": "In 33 OECD countries, policy stringency is positively associated with R&D spending across five unconditional quantiles under all four inference methods. Quantile-level patent associations are more sensitive to the treatment of uncertainty.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Industrial research and a leaf on a microchip; editorial illustration, not study data.",
+          "ar": "بحث صناعي ورقاقة إلكترونية تتوسطها ورقة خضراء، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html#explorers"
+      }
     },
     {
       "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
@@ -116,7 +158,27 @@
       "methods": [
         "Generalized panel unconditional quantile regression"
       ],
-      "interpretation": "Associations vary across quantiles; inference depends on the method. Quantiles are not country groups or temporal stages."
+      "interpretation": "Associations vary across quantiles; inference depends on the method. Quantiles are not country groups or temporal stages.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Wind turbines and solar panels; editorial illustration, not study data.",
+          "ar": "توربينات الرياح والألواح الشمسية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
+        "ar": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/renewable-energy.html#evidence-explorer",
+        "ar": "https://okbabde-netizen.github.io/renewable-energy-ar.html#evidence-explorer"
+      }
     },
     {
       "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
@@ -145,7 +207,27 @@
         "Panel threshold estimation",
         "Dynamic panel models"
       ],
-      "interpretation": "The outcome is log real GDP per capita, not its annual growth rate. The reported model-2 stationary point 0.2228 and investment threshold 0.3028 are distinct; quadratic evidence is specification-sensitive. No causal inference."
+      "interpretation": "The outcome is log real GDP per capita, not its annual growth rate. The reported model-2 stationary point 0.2228 and investment threshold 0.3028 are distinct; quadratic evidence is specification-sensitive. No causal inference.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Public institution and balance scales; editorial illustration, not study data.",
+          "ar": "مؤسسة عامة وميزان يرمز للحوكمة، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/corruption-economic-growth.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html#explorers"
+      }
     },
     {
       "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
@@ -180,7 +262,27 @@
       "methods": [
         "Bai–Perron least squares with multiple structural breaks"
       ],
-      "interpretation": "Seven estimated structural breaks and eight regimes in the S&P 500 index level, 1 March 2020–14 April 2022. Health and monetary coefficients vary; no causal inference."
+      "interpretation": "Seven estimated structural breaks and eight regimes in the S&P 500 index level, 1 March 2020–14 April 2022. Health and monetary coefficients vary; no causal inference.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Stylized financial market screens; editorial illustration, not study data.",
+          "ar": "شاشات أسواق مالية برسوم رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/covid-financial-markets.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html#explorers"
+      }
     },
     {
       "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
@@ -231,7 +333,27 @@
           "name": "Lotfi Mekhzoumi",
           "orcid": "https://orcid.org/0000-0002-3752-7178"
         }
-      ]
+      ],
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/trade-logistics.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Container ship and port cranes; editorial illustration, not study data.",
+          "ar": "سفينة حاويات ورافعات مينائية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/trade-facilitation-human-development-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/trade-facilitation-human-development-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/trade-facilitation-human-development.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html#explorers"
+      }
     },
     {
       "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
@@ -280,7 +402,27 @@
         "Mixed-effects Tobit (outcome coding not established)"
       ],
       "interpretation": "Resource revenues are positive and marked significant in all 12 reported fits; investment is positive in all and significant in eight binary and two Tobit fits. Regulatory quality is significant in its three included fits. Binary and censored outcomes are not directly comparable.",
-      "sourceLicense": "https://creativecommons.org/licenses/by/4.0/"
+      "sourceLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Urban and industrial development skyline; editorial illustration, not study data.",
+          "ar": "مشهد عمراني وصناعي يرمز للتنمية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/growth-acceleration.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/growth-acceleration-ar.html#explorers"
+      }
     },
     {
       "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
@@ -335,7 +477,28 @@
         "Bootstrap inference"
       ],
       "interpretation": "Environmental policy stringency is positive and significant at 5% or better at all five marginal quantiles in both inference methods. Environmental tax revenue is positive at Q10 and Q25; renewable energy at Q75. Point estimates are unchanged across inference methods; nine significance categories change. No causal claim.",
-      "sourceLicenseNote": "Publisher page and PDF indicate CC BY-ND 4.0; publisher boilerplate also mentions CC BY-NC. No modified article or original figures redistributed."
+      "sourceLicenseNote": "Publisher page and PDF indicate CC BY-ND 4.0; publisher boilerplate also mentions CC BY-NC. No modified article or original figures redistributed.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Cargo shipping and an environmental symbol; editorial illustration, not study data.",
+          "ar": "شحن تجاري ورمز بيئي، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-trade.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html#explorers"
+      }
     }
-  ]
+  ],
+  "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
 }

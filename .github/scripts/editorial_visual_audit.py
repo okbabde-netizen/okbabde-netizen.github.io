@@ -1,0 +1,36 @@
+import json,re
+from pathlib import Path
+from urllib.parse import urlparse
+cat=json.loads(Path('research-catalogue.json').read_text())
+wos='https://www.webofscience.com/wos/author/record/ADW-0029-2022'
+def local(url):return Path(urlparse(url).path.lstrip('/'))
+def jpeg_dims(b):
+ assert b[:2]==bytes([255,216])
+ i=2
+ while i+4<len(b):
+  assert b[i]==255
+  while b[i]==255:i+=1
+  m=b[i];i+=1
+  n=int.from_bytes(b[i:i+2],'big')
+  if m in (192,193,194):return int.from_bytes(b[i+5:i+7],'big'),int.from_bytes(b[i+3:i+5],'big')
+  i+=n
+ raise AssertionError('missing JPEG dimensions')
+assert cat['researcher']['webOfScience']==wos
+assert cat['researcher']['researcherID']=='ADW-0029-2022'
+for p in cat['publications']:
+ e=p['editorialImage'];assert jpeg_dims(local(e['url']).read_bytes())==(1200,630)
+ for lang in ('en','ar'):
+  assert local(p['graphicalAbstract'][lang]).is_file()
+  v=p['interactiveEvidence'][lang]
+  s=local(v).read_text()
+  assert 'id="'+urlparse(v).fragment+'"' in s
+  assert 'property="og:image" content="'+e['url']+'"' in s
+  assert 'name="twitter:image" content="'+e['url']+'"' in s
+  assert wos in s
+  assert local(p['graphicalAbstract'][lang]).name in s
+for home in ('index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html'):
+ s=Path(home).read_text()
+ assert wos in s
+ if home in ('index.html','ar.html','publications.html','publications-ar.html'):
+  assert s.count('class="editorial-thumb"')==len(cat['publications'])
+print('Dual-layer visual identity verified:',len(cat['publications']),'editorial images,',2*len(cat['publications']),'bilingual abstracts, interactive links and social metadata.')

@@ -1,7 +1,7 @@
 name: Bilingual homepage release QA
 on:
   push:
-    branches: [academic-homepage-v3, homepage-v33-visual]
+    branches: [academic-homepage-v3, homepage-v33-visual, research-impact/dual-visual-identity]
   pull_request:
     branches: [main]
     paths:
@@ -10,6 +10,11 @@ on:
       - 'publications*.html'
       - 'research-resources*.html'
       - 'home-v3*.css'
+      - 'editorial-identity.css'
+      - 'assets/editorial/**'
+      - 'research-catalogue.json'
+      - 'editorial-visual-policy.md'
+      - '.github/scripts/editorial_visual_audit.py'
       - 'assets/hero-economics-v33.svg'
       - 'assets/portrait-mask-v33.png'
       - 'assets/academic-portrait-v33.webp'
@@ -36,6 +41,7 @@ jobs:
           mkdir -p release-qa
           set -o pipefail
           python3 .github/scripts/discovery_audit.py | tee release-qa/discovery.json
+          python3 .github/scripts/editorial_visual_audit.py
       - name: Install browser QA tools
         if: always()
         run: |
