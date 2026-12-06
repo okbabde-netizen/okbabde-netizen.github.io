@@ -1,0 +1,53 @@
+name: Research Impact 2030 - verified repository backup
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 0'
+  push:
+    branches: [main, research-impact/backup-continuity]
+permissions:
+  contents: read
+concurrency:
+  group: research-impact-backup-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Create and verify recovery package
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/ri2030-backup"
+          mkdir -p "$dest"
+          sha="$(git rev-parse HEAD)"
+          # Convert fetched remote branch references into local heads in this disposable clone.
+          while IFS= read -r ref; do
+            case "$ref" in refs/remotes/origin/HEAD|refs/remotes/origin/main) continue ;; esac
+            git update-ref "refs/heads/${ref#refs/remotes/origin/}" "$(git rev-parse "$ref")"
+          done < <(git for-each-ref --format='%(refname)' refs/remotes/origin)
+          git archive --format=zip --prefix=website/ "$sha" > "$dest/website-source.zip"
+          git bundle create "$dest/repository-history.bundle" --branches --tags
+          git bundle verify "$dest/repository-history.bundle"
+          git clone --quiet --branch main "$dest/repository-history.bundle" "$RUNNER_TEMP/restore-test"
+          test "$(git -C "$RUNNER_TEMP/restore-test" rev-parse HEAD)" = "$sha"
+          git -C "$RUNNER_TEMP/restore-test" fsck --full
+          git -C "$RUNNER_TEMP/restore-test" archive --format=zip --prefix=website/ HEAD > "$RUNNER_TEMP/restored.zip"
+          cmp "$dest/website-source.zip" "$RUNNER_TEMP/restored.zip"
+          git ls-tree -r --full-tree "$sha" > "$dest/file-inventory.txt"
+          git bundle list-heads "$dest/repository-history.bundle" > "$dest/bundle-refs.txt"
+          printf 'repository=%s\ncommit=%s\nutc=%s\nfiles=%s\nrestore_test=passed\n' "$GITHUB_REPOSITORY" "$sha" "$(date -u +%FT%TZ)" "$(git ls-tree -r --name-only "$sha" | wc -l)" > "$dest/backup-info.txt"
+          (cd "$dest" && sha256sum website-source.zip repository-history.bundle file-inventory.txt bundle-refs.txt backup-info.txt > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+          cat "$dest/backup-info.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ri2030-recovery-${{ github.run_id }}
+          path: ${{ runner.temp }}/ri2030-backup/
+          retention-days: 30
+          if-no-files-found: error
