@@ -19,6 +19,11 @@ assert cat['researcher']['webOfScience']==wos
 assert cat['researcher']['researcherID']=='ADW-0029-2022'
 for p in cat['publications']:
  e=p['editorialImage'];assert jpeg_dims(local(e['url']).read_bytes())==(1200,630)
+ if 'webImage' in e:
+  w=e['webImage']; b=local(w['url']).read_bytes()
+  assert b[:4]==b'RIFF' and b[8:12]==b'WEBP' and len(b)<100000
+  assert e['sourceDimensions']['width']>0 and e['sourceDimensions']['height']>0
+  assert e['socialImageResampled']==(e['sourceDimensions']['width']<1200)
  for lang in ('en','ar'):
   assert local(p['graphicalAbstract'][lang]).is_file()
   v=p['interactiveEvidence'][lang]
@@ -33,4 +38,6 @@ for home in ('index.html','ar.html','publications.html','publications-ar.html','
  assert wos in s
  if home in ('index.html','ar.html','publications.html','publications-ar.html'):
   assert s.count('class="editorial-thumb"')==len(cat['publications'])
+  for p in cat['publications']:
+   if 'webImage' in p['editorialImage']: assert str(local(p['editorialImage']['webImage']['url'])) in s
 print('Dual-layer visual identity verified:',len(cat['publications']),'editorial images,',2*len(cat['publications']),'bilingual abstracts, interactive links and social metadata.')

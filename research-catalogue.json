@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "dateModified": "2026-12-06",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -66,7 +66,19 @@
           "en": "Young green plant and symbolic upward bars; editorial illustration, not study data.",
           "ar": "نبتة خضراء وأعمدة تصاعدية رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated standalone editorial illustration, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/green-growth.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/green-growth-arab-countries-graphical-abstract.svg",
@@ -122,7 +134,19 @@
           "en": "Industrial research and a leaf on a microchip; editorial illustration, not study data.",
           "ar": "بحث صناعي ورقاقة إلكترونية تتوسطها ورقة خضراء، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
@@ -169,7 +193,19 @@
           "en": "Wind turbines and solar panels; editorial illustration, not study data.",
           "ar": "توربينات الرياح والألواح الشمسية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 420,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
@@ -218,7 +254,19 @@
           "en": "Public institution and balance scales; editorial illustration, not study data.",
           "ar": "مؤسسة عامة وميزان يرمز للحوكمة، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated standalone editorial illustration, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 1735,
+          "height": 907
+        },
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
@@ -273,7 +321,19 @@
           "en": "Stylized financial market screens; editorial illustration, not study data.",
           "ar": "شاشات أسواق مالية برسوم رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
@@ -344,7 +404,19 @@
           "en": "Container ship and port cranes; editorial illustration, not study data.",
           "ar": "سفينة حاويات ورافعات مينائية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated standalone editorial illustration, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 1734,
+          "height": 907
+        },
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/trade-logistics.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/trade-facilitation-human-development-graphical-abstract.svg",
@@ -413,7 +485,19 @@
           "en": "Urban and industrial development skyline; editorial illustration, not study data.",
           "ar": "مشهد عمراني وصناعي يرمز للتنمية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 420,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
@@ -488,7 +572,19 @@
           "en": "Cargo shipping and an environmental symbol; editorial illustration, not study data.",
           "ar": "شحن تجاري ورمز بيئي، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
         },
-        "provenance": "Original programmatically composed editorial illustration, 2026-12-06"
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
