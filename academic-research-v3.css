@@ -53,3 +53,33 @@
 .research-page .key-card strong{font-size:clamp(1.2rem,2.1vw,1.8rem)}
 .research-page .key-card:nth-child(2) strong{font-size:clamp(1.12rem,1.85vw,1.55rem)}
 .research-page .graphical-abstract img{background:#f3f7f6}
+
+/* Arabic academic editorial system — shared, RTL-scoped */
+html[lang="ar"] body.research-page{font-family:"Noto Sans Arabic",Tahoma,Arial,sans-serif;font-size:1.0625rem;line-height:1.85;background:var(--background,#f5f7f8);color:var(--text,#142d40)}
+html[lang="ar"] .research-page :is(h1,h2,h3,h4,summary,label,button,input,select){font-family:inherit;letter-spacing:normal}
+html[lang="ar"] .research-page h1{font-size:clamp(1.65rem,2.7vw,2.5rem);font-weight:700;line-height:1.5}
+html[lang="ar"] .research-page h2{font-size:clamp(1.3rem,1.8vw,1.65rem);font-weight:700;line-height:1.55;margin:0 0 .75rem}
+html[lang="ar"] .research-page h3{font-size:1.16rem;line-height:1.6;margin:1rem 0 .4rem}
+html[lang="ar"] .research-page main{padding-block:1rem 2rem}
+html[lang="ar"] .research-page .article-hero{padding:clamp(1rem,2.5vw,1.8rem);margin-block-end:1rem}
+html[lang="ar"] .research-page .article-body>section{padding:clamp(1rem,2.2vw,1.65rem);margin:0 0 1rem;background:var(--surface,#fff);border:1px solid var(--border,#dce5e7);border-radius:10px}
+html[lang="ar"] .research-page .article-body>section>h2{border-block-end:1px solid var(--rule);padding-block-end:.55rem}
+html[lang="ar"] .research-page .article-body p{margin:.45rem 0 .8rem;overflow-wrap:break-word}
+html[lang="ar"] .research-page .article-body li{margin-block:.25rem}
+html[lang="ar"] .research-page .article-body :is(ul,ol){padding-inline-start:1.5rem;margin-block:.5rem .8rem}
+html[lang="ar"] .research-page .article-body section section{padding:.8rem 0;margin-block:.8rem;border:0;background:transparent}
+html[lang="ar"] .research-page .article-toc{padding:.85rem}
+html[lang="ar"] .research-page .article-toc li{font-size:.87rem;line-height:1.65;margin:.3rem 0}
+html[lang="ar"] .research-page :is(details,.reading-detail){padding-block:.55rem}
+html[lang="ar"] .research-page .insight{border-radius:8px;padding:.85rem 1rem}
+html[lang="ar"] .research-page :is(.table-wrap,.table-wrapper,.scroll,.evidence-scroll){max-width:100%;overflow-x:auto;margin-block:.85rem}
+html[lang="ar"] .research-page table{font-size:.85rem;line-height:1.65}
+html[lang="ar"] .research-page :is(th,td){padding:.48rem .65rem}
+html[lang="ar"] .research-page td[dir="ltr"]{white-space:nowrap;text-align:center;font-family:Arial,sans-serif}
+html[lang="ar"] .research-page :is(.equation,.formula,.math,.research-equation){direction:ltr;unicode-bidi:isolate;text-align:center;font-family:"Cambria Math","STIX Two Math",Georgia,serif;line-height:1.65;background:#eef5f5;color:#142d40;border:1px solid #dce5e7;border-radius:8px;padding:.8rem;overflow-x:auto;max-width:100%;overflow-wrap:normal}
+html[lang="ar"] .research-page :is(svg,img){max-width:100%;height:auto}
+html[lang="ar"] .research-page .article-body :is(select,input,button){max-width:100%;font-size:.92rem}
+html[lang="ar"] .research-page .article-body label{margin-block:.6rem .25rem}
+html[lang="ar"] .research-page .article-body :is(a,button,summary,input,select):focus-visible{outline:3px solid #176b6b;outline-offset:3px}
+@media(max-width:700px){html[lang="ar"] body.research-page{font-size:1rem;line-height:1.8}html[lang="ar"] .research-page .article-body>section{padding:.9rem;margin-bottom:.75rem}html[lang="ar"] .research-page .article-hero{padding:1rem}html[lang="ar"] .research-page .article-layout{gap:.8rem}html[lang="ar"] .research-page :is(th,td){padding:.4rem .5rem}}
+@media print{html[lang="ar"] .research-page .article-body>section{padding:.5rem 0;border:0;margin:0 0 .5rem}}
