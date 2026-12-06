@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const base='http://127.0.0.1:8765/';
 const pages=['index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html'];
-const widths=[320,390,768,1024,1280,1440];
+const widths=[320,390,768,1024,1280,1440,1474];
 const key='academic_analytics_consent_v1';
 const results=[];
 const failures=[];
@@ -50,7 +50,11 @@ async function isolate(context,requests){
      assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(status,[]);
      assert.equal(requests.length,0,'GTM requested with consent denied');
      const row={file,width,...state};
-     if(width===390||width===1440){
+     if((file==='index.html'||file==='ar.html')&&width===1474){
+       const geometry=await p.evaluate(()=>{const h=document.querySelector('.hero'),n=document.querySelector('.navbar'),i=document.querySelector('.identity'),photo=document.querySelector('.portrait img'),texture=document.querySelector('.economic-texture');return {hero:h.getBoundingClientRect().height,nav:n.getBoundingClientRect().height,identityStart:document.documentElement.dir==='rtl'?innerWidth-i.getBoundingClientRect().right:i.getBoundingClientRect().left,photo:photo.getAttribute('src'),mask:getComputedStyle(photo).maskImage,texture:getComputedStyle(texture).backgroundImage};});
+       assert.ok(geometry.hero>=280&&geometry.hero<=320,'approved hero geometry');assert.ok(geometry.nav>=50&&geometry.nav<=70,'approved navigation geometry');assert.ok(Math.abs(geometry.identityStart-1474*.225)<18,'approved identity position');assert.ok(geometry.mask.includes('portrait-mask-v33.png'));assert.ok(geometry.texture.includes('hero-economics-v33.svg'));assert.ok(geometry.photo.includes('academic-portrait-v33.webp'));row.visualGeometry=geometry;console.log('Approved visual geometry',file,JSON.stringify(geometry));
+     }
+     if(width===390||width===1440||width===1474){
        const axe=await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
        row.axeViolations=axe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}));
        if(row.axeViolations.length)note(file+' '+width+' accessibility',JSON.stringify(row.axeViolations));

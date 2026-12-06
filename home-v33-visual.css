@@ -90,3 +90,8 @@ html[lang=ar] .brand span{padding-inline:18px 0;border-left:0;border-right:1px s
 .hero .identifiers a:focus-visible{outline-color:#f4d375}
 @media(min-width:1100px) and (max-width:1250px){.hero .identifiers{flex-wrap:wrap}}
 .pub-art img{display:block;max-width:100%}
+
+/* Accessibility: dark iD lettering retains the approved green mark and passes contrast. */
+.orcid{color:#14243a!important}
+/* Same composition with subpixel coastline detail removed for mobile rendering. */
+@media(max-width:1099px){.economic-texture{background-image:url("assets/hero-economics-v33-mobile.svg")}}
