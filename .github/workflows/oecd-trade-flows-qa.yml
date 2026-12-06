@@ -1,0 +1,66 @@
+name: OECD trade flows bilingual evidence QA
+on:
+  push:
+    branches: [research-impact/oecd-trade-flows]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: python3 .github/scripts/trade_flows_audit.py
+      - run: node --check environmental-regulation-trade-flows-explorer.js
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Verify both article languages, all explorer selections and responsive layout
+        run: |
+          python3 -m http.server 8765 >/tmp/flow-server.log 2>&1 &
+          mkdir -p flow-qa
+          node <<'JS'
+          const {chromium}=require('playwright');const {AxeBuilder}=require('@axe-core/playwright');const assert=require('node:assert/strict');const fs=require('fs');
+          const expected=JSON.parse(fs.readFileSync('environmental-regulation-trade-flows-evidence.json','utf8'));
+          (async()=>{const browser=await chromium.launch();try{
+            for(const lang of ['', '-ar'])for(const width of [320,390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:950}});
+              await context.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8765/')?r.continue():r.abort());
+              const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+              const res=await p.goto('http://127.0.0.1:8765/environmental-regulation-trade-flows'+lang+'.html');assert.equal(res.status(),200);
+              await p.locator('#trade-output table').waitFor();
+              for(const v of expected.variables.map(x=>x.id))for(const i of ['bootstrap','conventional']){
+                await p.selectOption('#trade-variable',v);await p.selectOption('#trade-inference',i);
+                assert.equal(await p.locator('#trade-output circle').count(),10);
+                const actual=await p.locator('#trade-output tbody tr').allTextContents();
+                assert.equal(actual.length,5);
+                for(const [j,q] of [10,25,50,75,90].entries()){
+                  const cells=await p.locator('#trade-output tbody tr').nth(j).locator('td').allTextContents();
+                  assert.deepEqual(cells,['Q'+q,...['imports','exports'].map(o=>expected.records.find(x=>x.variable===v&&x.quantile===q&&x.inference===i&&x.outcome===o).reported)]);
+                }
+              }
+              await p.selectOption('#trade-variable','EPS');await p.selectOption('#trade-inference','bootstrap');
+              await p.locator('#article-contents').evaluate(e=>e.open=true);
+              for(const a of await p.locator('.article-toc a').all())assert.equal(await p.locator(await a.getAttribute('href')).count(),1);
+              await p.locator('#expand-reading').click();assert.equal(await p.locator('main details:not(#article-contents):not([open])').count(),0);
+              await p.locator('#collapse-reading').click();
+              assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal overflow');
+              assert.ok(await p.locator('main img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+              assert.deepEqual(errors,[]);
+              const violations=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+              console.log(lang||'en',width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+              await p.screenshot({path:'flow-qa/brief'+lang+'-'+width+'.png',fullPage:true});
+              assert.equal(violations.length,0);await context.close();
+            }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oecd-trade-flows-qa
+          path: flow-qa
+          retention-days: 30
