@@ -1,0 +1,13 @@
+/* Dual-layer scientific visual identity: discovery art is separate from evidence. */
+.editorial-feature img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.editorial-feature small{font-size:.7rem}
+.library-item:has(.editorial-thumb){display:grid;grid-template-columns:minmax(0,144px) minmax(0,1fr);column-gap:16px;align-items:start}
+.library-item[hidden]{display:none!important}
+.library-item .editorial-thumb{grid-column:1;grid-row:1/5;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:6px;align-self:center}
+.library-item:has(.editorial-thumb)>:not(.editorial-thumb){grid-column:2;min-width:0}
+.library-item:has(.editorial-thumb) .links{overflow-wrap:anywhere}
+dialog .library-item:has(.editorial-thumb){grid-template-columns:100px minmax(0,1fr);column-gap:12px}
+.wos-profile .icon{width:19px;height:19px;flex-shrink:0}
+.hero .identifiers{flex-wrap:wrap;row-gap:4px}
+@media(min-width:1100px){.hero .identifiers a{padding-inline:6px;font-size:clamp(.64rem,.78vw,.75rem)}.hero .identifiers .icon{width:18px;height:18px}.hero .identifiers .orcid{width:22px;height:22px}.hero .identifiers a:first-child{padding-inline-start:0}.hero .identifiers a:last-child{padding-inline-end:0}}
+@media(max-width:480px){.library-item:has(.editorial-thumb),dialog .library-item:has(.editorial-thumb){grid-template-columns:minmax(0,80px) minmax(0,1fr);column-gap:10px}.library-item .editorial-thumb{aspect-ratio:1.1;object-fit:cover}.feature-actions{gap:8px}}
