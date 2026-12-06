@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "dateModified": "2026-12-06",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -593,6 +593,74 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/environmental-standards-trade.html#explorers",
         "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html#explorers"
+      }
+    },
+    {
+      "title": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "authors": [
+        "Okba Abdelaoui",
+        "Brahim Ben Moussa",
+        "Yacine Rehouma"
+      ],
+      "citation": "Abdelaoui, O., Ben Moussa, B., & Rehouma, Y. (2024). The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression. Journal of Alafak for Economic Studies, 9(1), 225–242.",
+      "doi": null,
+      "publicationIdentifier": "https://asjp.cerist.dz/en/article/255703",
+      "identifierType": "publisher URL (ASJP article 255703)",
+      "official": "https://asjp.cerist.dz/en/article/255703",
+      "brief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html",
+      "fullText": "https://asjp.cerist.dz/en/downArticle/311/9/1/255703",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.csv",
+        "source": "Annexes 1–4, pp.241–242",
+        "records": 200
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
+      "sample": {
+        "countries": null,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
+      },
+      "methods": [
+        "Generalized panel unconditional quantile regression",
+        "Conventional and bootstrap inference"
+      ],
+      "interpretation": "EPS changes sign between Q25 and Q50 for both trade outcomes; tax revenue is positive at Q10 and negative at Q50–Q90 under bootstrap. No causal threshold or elasticities established.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Illustrative container port and environmental context; not study data.",
+          "ar": "ميناء حاويات ومشهد بيئي توضيحي، لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated mockup crop, 2026-12-06; not a documentary photograph; standalone high-resolution master pending.",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 364,
+          "height": 191
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.webp",
+          "width": 364,
+          "height": 191,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html#explorers"
       }
     }
   ],
