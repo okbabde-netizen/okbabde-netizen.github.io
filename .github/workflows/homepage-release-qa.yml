@@ -1,7 +1,7 @@
 name: Bilingual homepage release QA
 on:
   push:
-    branches: [academic-homepage-v3, homepage-v33-visual, research-impact/dual-visual-identity, research-impact/photoreal-editorial]
+    branches: [academic-homepage-v3, homepage-v33-visual, research-impact/dual-visual-identity, research-impact/photoreal-editorial, research-impact/mobile-experience]
   pull_request:
     branches: [main]
     paths:
@@ -11,6 +11,8 @@ on:
       - 'research-resources*.html'
       - 'home-v3*.css'
       - 'editorial-identity.css'
+      - 'mobile-academic.css'
+      - 'mobile-academic.js'
       - 'assets/editorial/**'
       - 'research-catalogue.json'
       - 'editorial-visual-policy.md'
