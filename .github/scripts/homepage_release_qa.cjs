@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const base='http://127.0.0.1:8765/';
 const pages=['index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html'];
-const widths=[320,390,768,1024,1280,1440,1474];
+const widths=[320,360,390,430,540,768,1024,1280,1440,1474];
 const key='academic_analytics_consent_v1';
 const results=[];
 const failures=[];
@@ -50,6 +50,14 @@ async function isolate(context,requests){
      assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(status,[]);
      assert.equal(requests.length,0,'GTM requested with consent denied');
      const row={file,width,...state};
+     if((file==='index.html'||file==='ar.html')&&width<=600){
+       const m=await p.evaluate(()=>{const r=s=>document.querySelector(s).getBoundingClientRect();const h=r('.hero'),n=r('.navbar'),photo=r('.portrait'),title=r('.identity-title');const all=[...document.querySelectorAll('.hero .identity h1,.hero .intro,.hero .actions a,.hero .identifiers a')];return {nav:n.height,hero:h.height,sideBySide:photo.bottom>title.top&&title.bottom>photo.top&&(photo.right<=title.left+8||title.right<=photo.left+8),contained:all.every(e=>{const b=e.getBoundingClientRect();return b.width>0&&b.height>0&&b.left>=-1&&b.right<=innerWidth+1&&b.top>=h.top-1&&b.bottom<=h.bottom+1}),controls:document.querySelectorAll('.mobile-controls:not([hidden]) a,.mobile-controls:not([hidden]) button').length};});
+       assert.ok(m.nav<=76,'mobile navigation too tall: '+m.nav);assert.ok(m.hero<=480,'mobile hero too tall: '+m.hero);assert.ok(m.sideBySide,'mobile portrait/title overlap');assert.ok(m.contained,'mobile hero content clipped');assert.equal(m.controls,3);row.mobileGeometry=m;console.log('Mobile geometry',file,width,JSON.stringify(m));
+       assert.ok(!(await p.locator('#homepage-navigation').isVisible()));
+       await p.locator('.mobile-menu-toggle').click();assert.ok(await p.locator('#homepage-navigation').isVisible());assert.equal(await p.locator('.mobile-menu-toggle').getAttribute('aria-expanded'),'true');
+       await p.keyboard.press('Escape');assert.ok(!(await p.locator('#homepage-navigation').isVisible()));assert.equal(await p.locator('.mobile-menu-toggle').getAttribute('aria-expanded'),'false');
+       if(width===390)await p.screenshot({path:'release-qa/screenshots/mobile-first-screen-'+file+'.png'});
+     }
      if((file==='index.html'||file==='ar.html')&&width===1474){
        const geometry=await p.evaluate(()=>{const h=document.querySelector('.hero'),n=document.querySelector('.navbar'),i=document.querySelector('.identity'),photo=document.querySelector('.portrait img'),texture=document.querySelector('.economic-texture');return {hero:h.getBoundingClientRect().height,nav:n.getBoundingClientRect().height,identityStart:document.documentElement.dir==='rtl'?innerWidth-i.getBoundingClientRect().right:i.getBoundingClientRect().left,photo:photo.getAttribute('src'),mask:getComputedStyle(photo).maskImage,texture:getComputedStyle(texture).backgroundImage};});
        assert.ok(geometry.hero>=280&&geometry.hero<=320,'approved hero geometry');assert.ok(geometry.nav>=50&&geometry.nav<=70,'approved navigation geometry');assert.ok(Math.abs(geometry.identityStart-1474*.225)<18,'approved identity position');assert.ok(geometry.mask.includes('portrait-mask-v33.png'));assert.ok(geometry.texture.includes('hero-economics-v33.svg'));assert.ok(geometry.photo.includes('academic-portrait-v33.webp'));row.visualGeometry=geometry;console.log('Approved visual geometry',file,JSON.stringify(geometry));
@@ -73,7 +81,7 @@ async function isolate(context,requests){
     await p.goto(base+(ar?'ar.html':'index.html'));
     assert.ok(await p.locator('#privacy-banner').isVisible());assert.equal(requests.length,0);
     await p.locator('#reject-analytics').click();assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),'denied');assert.equal(requests.length,0);
-    await p.locator('[data-library]').first().click();
+    await p.locator('.mobile-controls [data-library]').click();
     assert.ok(await p.locator('#library-dialog').isVisible());
     await p.locator('#pub-search').fill('10.7250/eb-2026-0009');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill(ar?'النمو الأخضر':'Green Growth');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);

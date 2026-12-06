@@ -1,0 +1,66 @@
+/* Academic Mobile Experience 1.0 — exclusively <=600px; desktop V3.3 unchanged. */
+@media(max-width:600px){
+ .header .navbar{width:94%;min-height:60px;padding:7px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center}
+ .header .brand{min-width:0;flex-shrink:1}
+ .header .brand strong{font-size:clamp(1.05rem,4.8vw,1.45rem);white-space:normal;line-height:1.15}
+ .header .brand span{display:none}
+ .header .navlinks{grid-column:1/-1;gap:4px 12px}
+ .mobile-controls:not([hidden]){display:flex;align-items:center;gap:4px}
+ .mobile-controls>a,.mobile-menu-toggle{height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:0;color:#fff;padding:0 7px;border-radius:5px;font-size:.8rem;font-weight:700;line-height:1}
+ .mobile-controls .language{border:1px solid var(--gold);color:var(--gold)}
+ .mobile-menu-toggle .icon,.mobile-controls .icon{width:22px;height:22px}
+ .mobile-controls a:focus-visible,.mobile-menu-toggle:focus-visible{outline:2px solid #f4d375;outline-offset:1px}
+ .navbar.mobile-ready .navlinks{display:none}
+ .navbar.mobile-ready .navlinks.is-open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px;padding:6px 0 9px;border-top:1px solid #446674}
+ .navbar.mobile-ready .navlinks>a[data-library],.navbar.mobile-ready .navlinks>.language{display:none}
+ .navbar.mobile-ready .navlinks>a{min-height:44px;white-space:normal;padding:7px 8px;border-radius:4px}
+ .navbar.mobile-ready .navlinks>a.active{background:#153c4c;border-bottom:2px solid var(--gold)}
+ /* Portrait and identity share one compact row; all remaining information is retained. */
+ html .hero-grid,html[lang=ar] .hero-grid{display:block;min-height:0;width:100%;position:relative;padding:0}
+ html .hero .portrait,html[lang=ar] .hero .portrait{position:absolute;inset:8px auto auto 0;width:35%;height:146px;overflow:hidden;z-index:1;mask-image:none}
+ html[lang=ar] .hero .portrait{inset:8px 0 auto auto}
+ html .hero .portrait img,html[lang=ar] .hero .portrait img{position:absolute;inset:-5% auto auto -55%;width:210%;height:auto;max-width:none;object-fit:initial;mask-image:url("assets/portrait-mask-v33.png");mask-size:100% 100%;mask-repeat:no-repeat}
+ html .hero .portrait::after,html[lang=ar] .hero .portrait::after{background:linear-gradient(0deg,#083a4c 0%,transparent 28%);display:block}
+ html .hero .identity,html[lang=ar] .hero .identity{padding:12px 4% 12px;max-width:none;position:relative;z-index:2}
+ html .hero .identity-title,html[lang=ar] .hero .identity-title{margin-inline-start:35%;padding:6px 0 6px 10px;min-height:124px;display:flex;flex-direction:column;justify-content:center;border-width:3px}
+ html[lang=ar] .hero .identity-title{padding:6px 10px 6px 0}
+ html .hero .identity h1,html[lang=ar] .hero .identity h1{font-size:clamp(1.35rem,5.7vw,2rem);line-height:1.15;letter-spacing:0;overflow-wrap:normal}
+ html[lang=ar] .hero .identity h1{font-size:clamp(1.55rem,6.4vw,2.1rem);line-height:1.25}
+ html .hero .role,html[lang=ar] .hero .role{font-size:clamp(.96rem,3.8vw,1.22rem);line-height:1.25;margin:5px 0 2px}
+ html .hero .affiliation,html[lang=ar] .hero .affiliation{font-size:clamp(.78rem,3.2vw,.98rem);line-height:1.3}
+ html .hero .intro,html[lang=ar] .hero .intro{padding:0;margin:7px 0 10px;font-size:.85rem;line-height:1.52;max-width:none;color:#f1f7f6}
+ html[lang=ar] .hero .intro{font-size:.87rem;line-height:1.65}
+ html .hero .actions,html[lang=ar] .hero .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0;margin:0}
+ html .hero .actions .btn{min-height:44px;min-width:0;padding:7px 6px;font-size:.78rem;line-height:1.3;justify-content:center;gap:5px;white-space:normal;text-align:center}
+ html .hero .actions .icon{width:16px;height:16px}
+ html .hero .identifiers,html[lang=ar] .hero .identifiers{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:0 9px;padding:0;margin:8px 0 0;border-top:1px solid #557782}
+ html .hero .identifiers a,html[lang=ar] .hero .identifiers a{min-height:44px;display:inline-flex;align-items:center;gap:5px;padding:0;border:0;font-size:.73rem;white-space:nowrap}
+ html .hero .identifiers .icon{width:18px;height:18px}
+ html .hero .identifiers .orcid{width:21px;height:21px;font-size:12px}
+ html .hero .economic-texture,html[lang=ar] .hero .economic-texture{width:100%;opacity:.22;background-size:auto 54%;background-position:right bottom;mask-image:linear-gradient(0deg,#000,transparent 64%);pointer-events:none}
+ html[lang=ar] .hero .economic-texture{background-position:left bottom}
+ /* Denser below-the-fold cards, without deleting scientific information or reducing touch targets. */
+ .facts-grid{padding:6px 0;gap:3px 6px}
+ .fact{min-height:48px;padding:4px 3px;gap:7px}
+ .fact strong{font-size:.94rem}
+ .fact small{font-size:.72rem}
+ .fact:last-child{grid-column:1/-1;min-height:44px}
+ .main{padding-top:10px}
+ .feature-copy h3{font-size:clamp(1.3rem,5.5vw,1.65rem)}
+ .feature-copy p{font-size:.9rem;line-height:1.5}
+ .feature-actions a{min-height:44px;display:inline-flex;align-items:center}
+ .lab-title{padding:10px 14px}
+ .lab-intro{padding:10px 14px}
+ .lab-links a{min-height:56px}
+ .section-head h2{font-size:clamp(1.35rem,5vw,1.65rem)}
+ .section-head a{min-height:44px;display:inline-flex;align-items:center}
+ .foot-inner{gap:8px;padding-block:12px}
+ .foot-links{gap:0 12px}
+ .foot-links a,.foot-links button{min-height:44px}
+}
+@media(max-width:350px){
+ html .hero .portrait,html[lang=ar] .hero .portrait{height:137px}
+ html .hero .identity-title,html[lang=ar] .hero .identity-title{min-height:126px}
+ html .hero .actions .btn{font-size:.74rem}
+ .mobile-controls:not([hidden]){gap:2px}
+}
