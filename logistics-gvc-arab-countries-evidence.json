@@ -1,0 +1,268 @@
+{
+  "source": "https://asjp.cerist.dz/en/article/256953",
+  "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
+  "authors": [
+    "Ali Mostefaoui",
+    "Okba Abdellaoui",
+    "Issam Djouadi"
+  ],
+  "publication_year": 2024,
+  "published": "2024-07-19",
+  "journal": "Roa Iktissadia Review",
+  "volume": 14,
+  "issue": 1,
+  "pages": "97–107",
+  "license": "CC BY-NC 4.0 (as stated on p. 107)",
+  "sample": {
+    "countries": [
+      "Qatar",
+      "Kuwait",
+      "Oman",
+      "Algeria",
+      "Tunisia",
+      "Morocco"
+    ],
+    "period": [
+      1996,
+      2020
+    ],
+    "observations": null
+  },
+  "method": "Bias-corrected method of moments (BC-MM); Breitung, Kripfganz and Hayakawa (2022); Stata 17",
+  "source_note": "Appendices 1 and 2, printed p. 107. p=0.000 is rounded, not exactly zero. FVA and DVA are original model labels; narrative direction differs from UNCTAD-Eora definitions. No relabelling without original dataset. No covariance matrix or raw observations supplied.",
+  "terms": [
+    {
+      "id": "lag",
+      "en": "Lagged dependent variable",
+      "ar": "المتغير التابع المتأخر"
+    },
+    {
+      "id": "lair",
+      "en": "Air transport",
+      "ar": "النقل الجوي"
+    },
+    {
+      "id": "lship",
+      "en": "Container port traffic",
+      "ar": "حركة الحاويات في الموانئ"
+    },
+    {
+      "id": "lfdi",
+      "en": "Foreign direct investment",
+      "ar": "الاستثمار الأجنبي المباشر"
+    },
+    {
+      "id": "lgdppercapita",
+      "en": "GDP per capita",
+      "ar": "نصيب الفرد من الناتج المحلي الإجمالي"
+    },
+    {
+      "id": "leconomicfreedom",
+      "en": "Economic freedom",
+      "ar": "الحرية الاقتصادية"
+    },
+    {
+      "id": "_cons",
+      "en": "Constant",
+      "ar": "الثابت"
+    }
+  ],
+  "records": [
+    {
+      "model": "FVA",
+      "variable": "lag",
+      "published_variable": "L1.lfva",
+      "coefficient": 0.799931,
+      "robust_se": 0.048377,
+      "z": 16.54,
+      "p_reported": "0.000",
+      "ci95_lower": 0.7051138,
+      "ci95_upper": 0.8947481,
+      "printed": ".799931 .048377 16.54 0.000 .7051138 .8947481",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "lair",
+      "published_variable": "lair",
+      "coefficient": -0.0125631,
+      "robust_se": 0.019392,
+      "z": -0.65,
+      "p_reported": ".517",
+      "ci95_lower": -0.0505707,
+      "ci95_upper": 0.0254444,
+      "printed": "-.0125631 .019392 -.65 .517 -.0505707 .0254444",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "lship",
+      "published_variable": "lship",
+      "coefficient": 0.0474019,
+      "robust_se": 0.023212,
+      "z": 2.04,
+      "p_reported": ".041",
+      "ci95_lower": 0.0019073,
+      "ci95_upper": 0.0928965,
+      "printed": ".0474019 .023212 2.04 .041 .0019073 .0928965",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "lfdi",
+      "published_variable": "lfdi",
+      "coefficient": 0.0511926,
+      "robust_se": 0.0310554,
+      "z": 1.65,
+      "p_reported": ".099",
+      "ci95_lower": -0.0096749,
+      "ci95_upper": 0.11206,
+      "printed": ".0511926 .0310554 1.65 .099 -.0096749 .11206",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "lgdppercapita",
+      "published_variable": "lgdppercapita",
+      "coefficient": 0.2142782,
+      "robust_se": 0.0954258,
+      "z": 2.25,
+      "p_reported": ".025",
+      "ci95_lower": 0.0272471,
+      "ci95_upper": 0.4013093,
+      "printed": ".2142782 .0954258 2.25 .025 .0272471 .4013093",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "leconomicfreedom",
+      "published_variable": "leconomicfreedom",
+      "coefficient": 0.0317031,
+      "robust_se": 0.192032,
+      "z": 0.17,
+      "p_reported": ".869",
+      "ci95_lower": -0.3446727,
+      "ci95_upper": 0.4080788,
+      "printed": ".0317031 .192032 .17 .869 -.3446727 .4080788",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "FVA",
+      "variable": "_cons",
+      "published_variable": "_cons",
+      "coefficient": 0.1661631,
+      "robust_se": 0.8236379,
+      "z": 0.2,
+      "p_reported": ".840",
+      "ci95_lower": -1.448137,
+      "ci95_upper": 1.780464,
+      "printed": ".1661631 .8236379 .20 .840 -1.448137 1.780464",
+      "appendix": 1,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "lag",
+      "published_variable": "L1.ldva",
+      "coefficient": 0.7414227,
+      "robust_se": 0.0429724,
+      "z": 17.25,
+      "p_reported": "0.000",
+      "ci95_lower": 0.6571983,
+      "ci95_upper": 0.8256471,
+      "printed": ".7414227 .0429724 17.25 0.000 .6571983 .8256471",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "lair",
+      "published_variable": "lair",
+      "coefficient": 0.0095818,
+      "robust_se": 0.0173715,
+      "z": 0.55,
+      "p_reported": ".581",
+      "ci95_lower": -0.0244657,
+      "ci95_upper": 0.0436294,
+      "printed": ".0095818 .0173715 .55 .581 -.0244657 .0436294",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "lship",
+      "published_variable": "lship",
+      "coefficient": 0.0365615,
+      "robust_se": 0.0169372,
+      "z": 2.16,
+      "p_reported": ".031",
+      "ci95_lower": 0.0033651,
+      "ci95_upper": 0.0697579,
+      "printed": ".0365615 .0169372 2.16 .031 .0033651 .0697579",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "lfdi",
+      "published_variable": "lfdi",
+      "coefficient": 0.0167531,
+      "robust_se": 0.0338017,
+      "z": 0.5,
+      "p_reported": ".620",
+      "ci95_lower": -0.049497,
+      "ci95_upper": 0.0830033,
+      "printed": ".0167531 .0338017 .50 .620 -.049497 .0830033",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "lgdppercapita",
+      "published_variable": "lgdppercapita",
+      "coefficient": 0.2940136,
+      "robust_se": 0.0758196,
+      "z": 3.88,
+      "p_reported": "0.000",
+      "ci95_lower": 0.14541,
+      "ci95_upper": 0.4426172,
+      "printed": ".2940136 .0758196 3.88 0.000 .14541 .4426172",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "leconomicfreedom",
+      "published_variable": "leconomicfreedom",
+      "coefficient": -0.0269709,
+      "robust_se": 0.1506521,
+      "z": -0.18,
+      "p_reported": ".858",
+      "ci95_lower": -0.3222437,
+      "ci95_upper": 0.2683018,
+      "printed": "-.0269709 .1506521 -.18 .858 -.3222437 .2683018",
+      "appendix": 2,
+      "page": 107
+    },
+    {
+      "model": "DVA",
+      "variable": "_cons",
+      "published_variable": "_cons",
+      "coefficient": 1.232598,
+      "robust_se": 0.7395553,
+      "z": 1.67,
+      "p_reported": ".096",
+      "ci95_lower": -0.2169037,
+      "ci95_upper": 2.6821,
+      "printed": "1.232598 .7395553 1.67 .096 -.2169037 2.6821",
+      "appendix": 2,
+      "page": 107
+    }
+  ]
+}
