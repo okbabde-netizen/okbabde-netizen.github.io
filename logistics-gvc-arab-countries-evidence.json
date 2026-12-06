@@ -2,7 +2,7 @@
   "source": "https://asjp.cerist.dz/en/article/256953",
   "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
   "authors": [
-    "Ali Mostefaoui",
+    "Ali Moustefaoui",
     "Okba Abdellaoui",
     "Issam Djouadi"
   ],
@@ -264,5 +264,76 @@
       "appendix": 2,
       "page": 107
     }
-  ]
+  ],
+  "fullText": "https://asjp.cerist.dz/en/downArticle/126/14/1/256953",
+  "author_spelling_note": "ASJP and published citation box: Moustefaoui; title page: Mostefaoui.",
+  "derived": {
+    "description": "Point calculations conditional on inferred log AR(1); no confidence intervals available for derived values.",
+    "models": [
+      {
+        "model": "FVA",
+        "rho": 0.799931,
+        "half_life": 3.1050834831599317,
+        "multipliers": [
+          {
+            "variable": "lair",
+            "short_run": -0.0125631,
+            "long_run": -0.06279383612653633
+          },
+          {
+            "variable": "lship",
+            "short_run": 0.0474019,
+            "long_run": 0.23692775992282655
+          },
+          {
+            "variable": "lfdi",
+            "short_run": 0.0511926,
+            "long_run": 0.2558747232204889
+          },
+          {
+            "variable": "lgdppercapita",
+            "short_run": 0.2142782,
+            "long_run": 1.0710214975833334
+          },
+          {
+            "variable": "leconomicfreedom",
+            "short_run": 0.0317031,
+            "long_run": 0.15846083101330036
+          }
+        ]
+      },
+      {
+        "model": "DVA",
+        "rho": 0.7414227,
+        "half_life": 2.3167894040727663,
+        "multipliers": [
+          {
+            "variable": "lair",
+            "short_run": 0.0095818,
+            "long_run": 0.037055843649075146
+          },
+          {
+            "variable": "lship",
+            "short_run": 0.0365615,
+            "long_run": 0.1413948556195768
+          },
+          {
+            "variable": "lfdi",
+            "short_run": 0.0167531,
+            "long_run": 0.06478952328762037
+          },
+          {
+            "variable": "lgdppercapita",
+            "short_run": 0.2940136,
+            "long_run": 1.137043352220013
+          },
+          {
+            "variable": "leconomicfreedom",
+            "short_run": -0.0269709,
+            "long_run": -0.10430497959410977
+          }
+        ]
+      }
+    ]
+  }
 }
