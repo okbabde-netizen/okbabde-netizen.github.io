@@ -1,0 +1,67 @@
+name: Logistics GVC bilingual dynamic evidence QA
+on:
+  push:
+    branches: [research-impact/logistics-gvc]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: python3 .github/scripts/logistics_gvc_audit.py
+      - run: node --check logistics-gvc-arab-countries-explorer.js && node --check logistics-gvc-arab-countries-diagnostics.js
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Verify both languages and dynamic calculations
+        run: |
+          python3 -m http.server 8765 >/tmp/gvc-server.log 2>&1 &
+          mkdir -p gvc-qa
+          node <<'JS'
+          const {chromium}=require('playwright');const {AxeBuilder}=require('@axe-core/playwright');const assert=require('node:assert/strict');const fs=require('fs');
+          const d=JSON.parse(fs.readFileSync('logistics-gvc-arab-countries-evidence.json','utf8'));
+          (async()=>{const browser=await chromium.launch();try{
+            for(const lang of ['', '-ar'])for(const width of [320,390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:950}});
+              await context.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8765/')?r.continue():r.abort());
+              const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+              const res=await p.goto('http://127.0.0.1:8765/logistics-gvc-arab-countries'+lang+'.html');assert.equal(res.status(),200);
+              await p.locator('#gvc-output table').first().waitFor();await p.locator('#gvc-ci-output table').waitFor();
+              for(const v of d.terms.slice(1,6).map(x=>x.id))for(const mode of ['permanent','pulse'])for(const n of [-10,0,10]){
+                await p.selectOption('#gvc-variable',v);await p.selectOption('#gvc-mode',mode);await p.fill('#gvc-shock',String(n));
+                const rows=await p.locator('#gvc-output table').first().locator('tbody tr').all();
+                assert.equal(rows.length,2);
+                for(const [j,m] of ['FVA','DVA'].entries()){
+                  const beta=d.records.find(x=>x.model===m&&x.variable===v).coefficient,rho=d.records.find(x=>x.model===m&&x.variable==='lag').coefficient,dx=Math.log1p(n/100);
+                  const cells=await rows[j].locator('td').allTextContents();
+                  assert.equal(cells[6],(100*Math.expm1(beta*dx)).toFixed(4));
+                  assert.equal(cells[7],(mode==='pulse'?0:100*Math.expm1(beta/(1-rho)*dx)).toFixed(4));
+                }
+                assert.equal(await p.locator('#gvc-output details tbody tr').count(),16);
+              }
+              for(const v of d.terms.map(x=>x.id)){await p.selectOption('#gvc-ci-variable',v);assert.equal(await p.locator('#gvc-ci-output circle').count(),2);assert.equal(await p.locator('#gvc-ci-output tbody tr').count(),2);}
+              for(const v of ['FVA','DVA','DVX']){await p.selectOption('#gvc-concept',v);assert.ok((await p.locator('#gvc-concept-output').textContent()).length>10)}
+              await p.selectOption('#gvc-variable','lship');await p.selectOption('#gvc-mode','permanent');await p.fill('#gvc-shock','10');await p.selectOption('#gvc-ci-variable','lship');
+              for(const a of await p.locator('.article-toc a').all())assert.equal(await p.locator(await a.getAttribute('href')).count(),1);
+              await p.locator('#article-contents').evaluate(e=>e.open=true);
+              await p.locator('#expand-reading').click();assert.equal(await p.locator('main details:not(#article-contents):not([open])').count(),0);await p.locator('#collapse-reading').click();
+              assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal overflow');assert.deepEqual(errors,[]);
+              assert.ok(await p.locator('main img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+              const violations=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations;
+              console.log(lang||'en',width,JSON.stringify(violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+              await p.screenshot({path:'gvc-qa/brief'+lang+'-'+width+'.png',fullPage:true});assert.equal(violations.length,0);await context.close();
+            }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: logistics-gvc-qa
+          path: gvc-qa
+          retention-days: 30

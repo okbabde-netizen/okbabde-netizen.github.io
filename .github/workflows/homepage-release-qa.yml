@@ -1,7 +1,7 @@
 name: Bilingual homepage release QA
 on:
   push:
-    branches: [academic-homepage-v3, homepage-v33-visual, research-impact/dual-visual-identity, research-impact/photoreal-editorial, research-impact/mobile-experience, research-impact/oecd-trade-flows]
+    branches: [academic-homepage-v3, homepage-v33-visual, research-impact/dual-visual-identity, research-impact/photoreal-editorial, research-impact/mobile-experience, research-impact/oecd-trade-flows, research-impact/logistics-gvc]
   pull_request:
     branches: [main]
     paths:

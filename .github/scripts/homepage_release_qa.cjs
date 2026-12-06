@@ -87,6 +87,7 @@ async function isolate(context,requests){
     await p.locator('#pub-search').fill('10.7250/eb-2026-0009');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill(ar?'النمو الأخضر':'Green Growth');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('255703');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-search').fill('256953');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('');await p.locator('#pub-domain').selectOption('Islamic economics');assert.equal(await p.locator('.library-item:not([hidden])').count(),0);
     assert.ok(await p.locator('#pub-empty').isVisible());await p.keyboard.press('Escape');assert.ok(!(await p.locator('#library-dialog').isVisible()));
     await p.goto(base+(ar?'publications-ar.html':'publications.html')+'?domain=AI%20%26%20machine%20learning');
