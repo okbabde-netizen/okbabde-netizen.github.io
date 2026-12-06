@@ -19,7 +19,7 @@ assert cat['researcher']['webOfScience']==wos
 assert cat['researcher']['researcherID']=='ADW-0029-2022'
 for p in cat['publications']:
  e=p['editorialImage'];assert jpeg_dims(local(e['url']).read_bytes())==(1200,630)
-  if 'webImage' in e:
+ if 'webImage' in e:
   w=e['webImage']; b=local(w['url']).read_bytes()
   assert b[:4]==b'RIFF' and b[8:12]==b'WEBP' and len(b)<100000
   assert e['sourceDimensions']['width']>0 and e['sourceDimensions']['height']>0
