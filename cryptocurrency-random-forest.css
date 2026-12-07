@@ -1,0 +1,20 @@
+.research-page .crypto-hero{display:grid;gap:clamp(1rem,3vw,2.4rem);align-items:center}
+.crypto-hero img{width:100%;height:auto;border-radius:.55rem}
+@media(min-width:760px){.research-page .crypto-hero{grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr)}}
+.lab-controls{margin-block:1rem;padding:clamp(.8rem,2vw,1.4rem);background:#edf5f5;border-inline-start:4px solid #11686a;border-radius:.4rem;color:#193c49}
+.lab-controls h3{margin-block:0 .7rem}
+.lab-controls label{display:block;font-weight:650;margin-block:.65rem .25rem}
+.lab-controls select,.lab-controls input{font:inherit;max-width:100%;background:white;color:#173647;border:1px solid #65828a;border-radius:.3rem;padding:.4rem .6rem}
+.lab-bar{display:grid;grid-template-columns:minmax(4.4rem,auto) minmax(3rem,1fr) auto;align-items:center;gap:.45rem;margin-block:.65rem}
+.lab-track{height:.8rem;background:#d1e0e2;border-radius:.2rem;overflow:hidden}
+.lab-track>span{display:block;height:100%;background:#14676c}
+.lab-bar:nth-child(2) .lab-track>span{background:#365681}
+.rank-scale{display:grid;grid-template-columns:repeat(9,1fr);direction:ltr;text-align:center;gap:2px}
+.rank-scale span{font:500 .8rem/1.9 system-ui;background:#dae8e8;color:#294451;border-radius:.15rem}
+.rank-scale .current{color:white;background:#145a61;font-weight:750}
+#rank-view .lab-bar{grid-template-columns:minmax(4.4rem,auto) minmax(0,1fr)}
+#rank-table th{text-align:start}
+#rank-table td{text-align:center}
+#rank-table{width:100%;border-collapse:collapse}
+#rank-table :is(td,th){padding:.5rem;border-bottom:1px solid #cbdadb}
+@media print{.lab-controls{break-inside:avoid}.crypto-hero img{max-width:16rem}}

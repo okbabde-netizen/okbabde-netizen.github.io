@@ -751,7 +751,8 @@
         "json": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.json",
         "csv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.csv",
         "source": "Tables 1–2, pp. 9–10",
-        "records": 2
+        "records": 2,
+        "importanceCsv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-importance.csv"
       },
       "methods": [
         "Random Forest regression"
@@ -764,6 +765,23 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html#explorers",
         "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Illustration of Bitcoin and Ethereum tokens in front of a market screen.",
+          "ar": "مشهد تعبيري لرمزي بيتكوين وإيثريوم أمام شاشة للسوق."
+        },
+        "provenance": "AI-generated editorial illustration",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
       }
     }
   ],
