@@ -1,0 +1,10 @@
+predictor,bitcoin_rank,ethereum_rank
+NASDAQ Composite,1,2
+S&P 500,2,1
+Treasury maturity,3,7
+Effective federal funds rate,4,6
+Brent crude,5,3
+Long-term Treasury rate,6,5
+Swiss franc / US dollar,7,4
+US dollar / euro,8,8
+Volatility index,9,9

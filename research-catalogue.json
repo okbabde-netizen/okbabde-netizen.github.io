@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-07",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -729,6 +729,41 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html#explorers",
         "ar": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html#explorers"
+      }
+    },
+    {
+      "title": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
+      "authors": [
+        "Mohammed Lassoued",
+        "Nadjla Hezla",
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Khadidja Selim"
+      ],
+      "doi": "10.34140/bjbv7n2-032",
+      "citation": "Lassoued, M., Hezla, N., Abdellaoui, O., Djouadi, I., & Selim, K. (2025). Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum. Brazilian Journal of Business, 7(2), e79930.",
+      "official": "https://doi.org/10.34140/bjbv7n2-032",
+      "publisher": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930",
+      "brief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html",
+      "fullText": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930/55110",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.csv",
+        "source": "Tables 1–2, pp. 9–10",
+        "records": 2
+      },
+      "methods": [
+        "Random Forest regression"
+      ],
+      "visual": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html#explorers"
       }
     }
   ],

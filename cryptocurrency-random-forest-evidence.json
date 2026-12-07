@@ -1,0 +1,77 @@
+{
+  "doi": "10.34140/bjbv7n2-032",
+  "source": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930/55110",
+  "metric_scale": "The error scale and time ordering of evaluation are unspecified.",
+  "models": [
+    {
+      "asset": "Bitcoin",
+      "rmse": 0.066,
+      "mae": 0.0466,
+      "r_squared": 0.999,
+      "iterations": 500,
+      "features": 9,
+      "observations": 2606,
+      "source_table": 1,
+      "pdf_page": 9
+    },
+    {
+      "asset": "Ethereum",
+      "rmse": 0.0847,
+      "mae": 0.0586,
+      "r_squared": 0.995,
+      "iterations": 500,
+      "features": 9,
+      "observations": 2606,
+      "source_table": 2,
+      "pdf_page": 10
+    }
+  ],
+  "importance_ranks": [
+    {
+      "predictor": "NASDAQ Composite",
+      "bitcoin_rank": 1,
+      "ethereum_rank": 2
+    },
+    {
+      "predictor": "S&P 500",
+      "bitcoin_rank": 2,
+      "ethereum_rank": 1
+    },
+    {
+      "predictor": "Treasury maturity",
+      "bitcoin_rank": 3,
+      "ethereum_rank": 7
+    },
+    {
+      "predictor": "Effective federal funds rate",
+      "bitcoin_rank": 4,
+      "ethereum_rank": 6
+    },
+    {
+      "predictor": "Brent crude",
+      "bitcoin_rank": 5,
+      "ethereum_rank": 3
+    },
+    {
+      "predictor": "Long-term Treasury rate",
+      "bitcoin_rank": 6,
+      "ethereum_rank": 5
+    },
+    {
+      "predictor": "Swiss franc / US dollar",
+      "bitcoin_rank": 7,
+      "ethereum_rank": 4
+    },
+    {
+      "predictor": "US dollar / euro",
+      "bitcoin_rank": 8,
+      "ethereum_rank": 8
+    },
+    {
+      "predictor": "Volatility index",
+      "bitcoin_rank": 9,
+      "ethereum_rank": 9
+    }
+  ],
+  "importance_source": "Figures 1 and 3, PDF pp. 9 and 11. Ordinal positions read top to bottom."
+}
