@@ -1440,6 +1440,101 @@
     "Stars transcribed as printed: *** 1%, ** 5%, * 10%.",
     "Normal-approximation intervals, when computed, are derived from printed coefficients and SE; not exact replication.",
     "No Wald pairwise test rejects at 10%, 5% or 1%.",
-    "TRE unit is not specified in Table 1. No causal identification or sector-specific innovation allocation is established."
-  ]
+    "TRE unit is not specified in Table 1. No causal identification or sector-specific innovation allocation is established.",
+    "Table 1 does not identify exact units or indicator codes for all variables. The negative OR minimum is retained as printed; verify series definition before replication.",
+    "The full conditional quantile expression follows equation (9) with X′β retained; equation (10) is clarified algebraically. No re-estimation.",
+    "Published abstract is preserved; interpretation is bounded by Table 7 and the 10% significance of GII and GE."
+  ],
+  "correlation_matrix": {
+    "codes": [
+      "TRE",
+      "GII",
+      "PT",
+      "GDPPC",
+      "EU",
+      "HDI",
+      "OR",
+      "DC",
+      "FDI",
+      "GE"
+    ],
+    "lower_triangle": [
+      [
+        "1.00"
+      ],
+      [
+        "-0.310",
+        "1.00"
+      ],
+      [
+        "0.553",
+        "-0.130",
+        "1.00"
+      ],
+      [
+        "-0.342",
+        "0.618",
+        "-0.124",
+        "1.00"
+      ],
+      [
+        "-0.432",
+        "0.578",
+        "-0.197",
+        "0.942",
+        "1.00"
+      ],
+      [
+        "-0.375",
+        "0.457",
+        "0.004",
+        "0.729",
+        "0.789",
+        "1.00"
+      ],
+      [
+        "-0.394",
+        "0.328",
+        "-0.111",
+        "0.466",
+        "0.533",
+        "0.507",
+        "1.00"
+      ],
+      [
+        "-0.193",
+        "0.289",
+        "-0.193",
+        "0.316",
+        "0.319",
+        "0.287",
+        "-0.184",
+        "1.00"
+      ],
+      [
+        "0.360",
+        "0.171",
+        "0.662",
+        "0.115",
+        "0.023",
+        "0.280",
+        "0.112",
+        "-0.101",
+        "1.00"
+      ],
+      [
+        "-0.257",
+        "0.665",
+        "0.0202",
+        "0.761",
+        "0.683",
+        "0.694",
+        "0.173",
+        "0.488",
+        "0.350",
+        "1.00"
+      ]
+    ],
+    "source": "Table 3, p. 142; GE diagonal is the implied self-correlation, not printed in the truncated table."
+  }
 }
