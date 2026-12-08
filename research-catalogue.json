@@ -63,23 +63,30 @@
       ],
       "interpretation": "Negative GII estimates attain significance at 10% in Q30–Q90. HDI is positive at 1% across all five quantiles; oil rents and domestic credit have opposing signs. None of the 80 Wald comparisons rejects equality at 10%.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.png",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.jpg",
         "width": 1200,
         "height": 630,
-        "mimeType": "image/png",
+        "mimeType": "image/jpeg",
         "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
         "alt": {
-          "en": "Editorial illustration of a desert solar farm, wind turbines, an oil installation and a symbolic innovation network; not study data.",
-          "ar": "مشهد تحريري لمحطة شمسية وتوربينات رياح ومنشأة نفطية في بيئة صحراوية، مع شبكة رمزية للابتكار. لا يمثل بيانات الدراسة."
+          "en": "Noor I and II solar power complex, Ouarzazate, Morocco, photographed in 2019; contextual editorial photograph, not study data.",
+          "ar": "مجمع نور 1 و2 للطاقة الشمسية في ورزازات بالمغرب، 2019. صورة تحريرية سياقية لا تمثل بيانات الدراسة."
         },
-        "provenance": "Original digitally composed vector and raster editorial illustration; not a documentary photograph.",
+        "provenance": "Richard Allaway, Noor 1 and 2 – Ouarzazate Solar Power Station (17 October 2019), Wikimedia Commons, CC BY 2.0; cropped and resized for editorial use.",
         "sourceDimensions": {
-          "width": 1200,
-          "height": 630
+          "width": 6855,
+          "height": 3192
         },
-        "style": "Geometric scientific editorial illustration",
+        "style": "Licensed documentary photography used as contextual scientific editorial imagery",
         "socialImageResampled": false,
-        "formatRationale": "PNG, 90,565 bytes, 1200 × 630; locally stored compatible raster for social previews and catalogue cards."
+        "source": "https://commons.wikimedia.org/wiki/File:Noor_1_and_2_-_Ouarzazate_Solar_Power_Station_(48962353822).jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-graphical-abstract.svg",
