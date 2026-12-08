@@ -1,0 +1,85 @@
+name: ESI bilingual research quality verification
+on:
+  push:
+    branches: [research/imposter-ai-entrepreneurial-intentions]
+    paths: ['imposter-ai-entrepreneurial-intentions*', '.github/workflows/esi-research-qa.yml', 'assets/editorial/imposter-ai-entrepreneurial-intentions*']
+  pull_request:
+    branches: [main]
+    paths: ['imposter-ai-entrepreneurial-intentions*', 'assets/editorial/imposter-ai-entrepreneurial-intentions*']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check imposter-ai-entrepreneurial-intentions.js
+      - run: npm install --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - name: Render and test both languages
+        run: |
+          mkdir -p esi-qa
+          python3 -m http.server 8765 >/tmp/esi-server.log 2>&1 &
+          for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8765/imposter-ai-entrepreneurial-intentions.html -o /dev/null && break; sleep 1; done
+          node <<'JS'
+          const {chromium}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright'),assert=require('node:assert/strict'),fs=require('fs');
+          const slug='imposter-ai-entrepreneurial-intentions',root='http://127.0.0.1:8765/',d=JSON.parse(fs.readFileSync(slug+'-evidence.json','utf8'));
+          (async()=>{const browser=await chromium.launch();let fail=[];try{
+          for(const lang of ['en','ar'])for(const width of [390,768,1440]){
+            const context=await browser.newContext({viewport:{width,height:950}});
+            await context.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+            const p=await context.newPage(),errors=[],bad=[],issues=[];
+            p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)bad.push(r.url())});
+            await p.goto(root+slug+(lang==='ar'?'-ar':'')+'.html');
+            await p.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('details').forEach(x=>x.open=true)});
+            for(let i=0;i<d.records.length;i++){await p.selectOption('#sem-path',String(i));if(!(await p.locator('#sem-path-result').textContent()).includes(d.records[i].beta))issues.push('path '+i)}
+            for(let i=0;i<d.mediation.length;i++){await p.selectOption('#sem-med',String(i));if(!(await p.locator('#sem-med-result').textContent()).includes(d.mediation[i].beta))issues.push('med '+i)}
+            for(let i=0;i<5;i++)for(const a of ['.6','.7','.708'])for(const b of ['5','3']){
+              await p.selectOption('#sem-construct',String(i));await p.selectOption('#sem-loading',a);await p.selectOption('#sem-vif',b);
+              const x=d.indicators.filter(r=>r.construct===d.discriminantValidity.codes[i]);
+              if(await p.locator('#sem-measure-result tbody tr').count()!==x.length)issues.push('measurement');
+              const t=await p.locator('#sem-measure-result p').textContent();
+              if(!t.includes(x.filter(r=>Number(r.loading)<Number(a)).length+'/'+x.length)||!t.includes(x.filter(r=>Number(r.vif)>Number(b)).length+'/'+x.length))issues.push('threshold');
+            }
+            for(const x of ['.85','.9','.8']){await p.selectOption('#sem-htmt',x);if(await p.locator('#sem-htmt-result tbody tr').count()!==10)issues.push('HTMT')}
+            for(const x of [-1,0,1]){await p.locator('#sem-z').evaluate((e,v)=>{e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))},x);if(!(await p.locator('#sem-z-result').textContent()).includes((.689-.147*x).toFixed(3)))issues.push('slope')}
+            const geo=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth,dir:document.documentElement.dir,fonts:[...document.fonts].map(f=>[f.family,f.status])}));
+            if(geo.s>width+1)issues.push('overflow');if(!(await p.locator('main img').first().evaluate(async i=>{await i.decode();return i.naturalWidth>0})))issues.push('image');
+            const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)}));
+            await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'esi-qa/'+lang+'-'+width+'-hero.png'});
+            for(const id of ['graphical-abstract','explorers'])await p.locator('#'+id).screenshot({path:'esi-qa/'+lang+'-'+width+'-'+id+'.png'});
+            const row={lang,width,geo,issues,axe,errors,bad};console.log(JSON.stringify(row));if(issues.length||axe.length||errors.length||bad.length)fail.push(row);
+            await context.close();
+          }}finally{await browser.close()}assert.equal(fail.length,0,JSON.stringify(fail))})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esi-bilingual-browser-qa
+          path: esi-qa
+          retention-days: 30
+  photo:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Prepare licensed contextual photograph
+        run: |
+          python -m pip install Pillow
+          curl --fail --location --retry 2 --max-time 60 -A 'AcademicResearchWebsite/1.0 (editorial image preparation; okbabde-netizen.github.io)' 'https://upload.wikimedia.org/wikipedia/commons/c/cd/Writing_notes_while_using_a_laptop_at_a_desk.jpg' -o /tmp/esi-photo.jpg
+          python <<'PY'
+          from PIL import Image,ImageOps
+          import base64,io
+          im=ImageOps.exif_transpose(Image.open('/tmp/esi-photo.jpg')).convert('RGB')
+          print('SOURCE_DIMENSIONS', im.size)
+          assert im.width>=1200 and im.height>=630
+          for label,size,fmt,q in [('PHOTO_JPEG',(1200,630),'JPEG',82),('PHOTO_WEBP',(640,336),'WEBP',82),('PHOTO_PREVIEW',(600,315),'JPEG',70)]:
+              image=ImageOps.fit(im,size,Image.Resampling.LANCZOS)
+              b=io.BytesIO(); image.save(b,format=fmt,quality=q,optimize=True)
+              data=base64.b64encode(b.getvalue()).decode()
+              print(label+'_SIZE',len(b.getvalue()))
+              for i in range(0,len(data),3000): print(label+'_PART:'+data[i:i+3000])
+          PY
