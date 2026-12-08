@@ -1,0 +1,104 @@
+name: MMQR bilingual research release QA
+on:
+  push:
+    branches: [research/innovation-renewable-energy-mmqr]
+    paths:
+      - 'innovation-renewable-energy-mmqr*'
+      - 'assets/editorial/innovation-renewable-energy-mmqr*'
+      - '.github/workflows/innovation-mmqr-qa.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'innovation-renewable-energy-mmqr*'
+      - 'assets/editorial/innovation-renewable-energy-mmqr*'
+permissions:
+  contents: read
+jobs:
+  mmqr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Check scripts
+        run: node --check innovation-renewable-energy-mmqr.js && node --check innovation-renewable-energy-mmqr-advanced.js
+      - name: Install browser QA
+        run: |
+          npm install --no-save playwright@1 @axe-core/playwright@4
+          npx playwright install --with-deps chromium
+      - name: Bilingual browser tests and screenshots
+        run: |
+          mkdir -p mmqr-qa
+          python3 -m http.server 8765 >/tmp/mmqr-server.log 2>&1 &
+          for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8765/innovation-renewable-energy-mmqr.html -o /dev/null && break; sleep 1; done
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict'),fs=require('fs');
+          const slug='innovation-renewable-energy-mmqr', root='http://127.0.0.1:8765/';
+          const evidence=JSON.parse(fs.readFileSync(slug+'-evidence.json','utf8'));
+          const vars=['GII','PT','GDPPC','HDI','OR','DC','FDI','GE'],qs=['Q10','Q30','Q50','Q70','Q90'];
+          (async()=>{const browser=await chromium.launch();let failures=[];try{
+          for(const lang of ['en','ar'])for(const width of [390,768,1440]){
+            const context=await browser.newContext({viewport:{width,height:950}});
+            await context.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+            const p=await context.newPage(),errors=[],bad=[];
+            p.on('pageerror',e=>errors.push(e.message));
+            p.on('response',r=>{if(r.status()>=400)bad.push([r.status(),r.url()])});
+            const suffix=lang==='ar'?'-ar':'';
+            await p.goto(root+slug+suffix+'.html');
+            await p.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('details').forEach(x=>x.open=true)});
+            await p.locator('#mmqr-decomp table').waitFor();
+            await p.locator('#mmqr-chart svg').waitFor();
+            const issues=[];
+            for(const v of vars){
+              await p.selectOption('#mmqr-variable',v);
+              if(await p.locator('#mmqr-chart circle').count()!==5)issues.push('chart '+v);
+            }
+            const pairs=Array.from(new Set(evidence.wald_tests.map(x=>x.quantile_pair)));
+            for(const pair of pairs)for(const a of ['.01','.05','.1']){
+              await p.selectOption('#wald-pair',pair);
+              await p.selectOption('#wald-alpha',a);
+              if(!(await p.locator('#wald-readout').textContent()).endsWith('0/8'))issues.push('Wald '+pair+' '+a);
+            }
+            for(const v of vars)for(const q of qs){
+              await p.selectOption('#mmqr-scenario-var',v);
+              await p.selectOption('#mmqr-scenario-q',q);
+              await p.fill('#mmqr-delta','1');
+              const b=Number(evidence.coefficients.find(r=>r.variable===v&&r.component===q).coefficient);
+              if(Number(await p.locator('#mmqr-decomp tbody tr').last().locator('td').textContent())!==Number(b.toPrecision(8)))issues.push('sensitivity '+v+' '+q);
+            }
+            await p.selectOption('#mmqr-scenario-var','HDI');await p.selectOption('#mmqr-scenario-q','Q50');await p.fill('#mmqr-delta','0.01');
+            if(Number(await p.locator('#mmqr-decomp tbody tr').last().locator('td').textContent())!==203.405)issues.push('HDI reference');
+            for(const a of ['1','2','3']){await p.selectOption('#mmqr-sig-alpha',a);if(await p.locator('#mmqr-significance tbody td').count()!==40)issues.push('significance matrix')}
+            for(const a of ['5','10']){await p.selectOption('#mmqr-vif-cutoff',a);if(await p.locator('#mmqr-vif tbody tr').count()!==9)issues.push('VIF')}
+            if(await p.locator('#mmqr-wald-matrix tbody td').count()!==80)issues.push('Wald matrix');
+            for(const a of await p.locator('.article-toc a').all())if(await p.locator(await a.getAttribute('href')).count()!==1)issues.push('anchor');
+            const missing=await p.locator('main img').evaluateAll(async imgs=>{for(const im of imgs)try{await im.decode()}catch{}return imgs.filter(im=>!im.naturalWidth).map(im=>im.src)});
+            const geo=await p.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,dir:document.documentElement.dir,headingFont:getComputedStyle(document.querySelector('h1')).fontFamily,fonts:[...document.fonts].map(f=>({family:f.family,status:f.status}))}));
+            if(geo.scroll>width+1)issues.push('horizontal overflow');
+            if(missing.length||bad.length||errors.length)issues.push('resources or JavaScript errors');
+            const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)}));
+            await p.evaluate(()=>scrollTo(0,0));
+            await p.screenshot({path:'mmqr-qa/'+lang+'-'+width+'-hero.png'});
+            for(const id of ['graphical-abstract','explorers'])await p.locator('#'+id).screenshot({path:'mmqr-qa/'+lang+'-'+width+'-'+id+'.png'});
+            const report={lang,width,geo,issues,missing,bad,errors,axe};console.log(JSON.stringify(report));
+            fs.writeFileSync('mmqr-qa/'+lang+'-'+width+'.json',JSON.stringify(report,null,2));
+            if(issues.length||axe.length)failures.push(report);
+            await context.close();
+          }
+          }finally{await browser.close()}assert.equal(failures.length,0,JSON.stringify(failures))})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Site-wide visual and discovery checks
+        if: always()
+        run: |
+          python3 .github/scripts/editorial_visual_audit.py
+          python3 .github/scripts/discovery_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mmqr-bilingual-browser-qa
+          path: mmqr-qa
+          retention-days: 30
