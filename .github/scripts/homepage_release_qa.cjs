@@ -88,10 +88,11 @@ async function isolate(context,requests){
     await p.locator('#pub-search').fill(ar?'النمو الأخضر':'Green Growth');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('255703');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('256953');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-search').fill('10.2991/978-94-6239-743-9_8');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);assert.equal(await p.locator('.library-item:not([hidden]) h2 a').getAttribute('href'),ar?'innovation-renewable-energy-mmqr-ar.html':'innovation-renewable-energy-mmqr.html');
     await p.locator('#pub-search').fill('');await p.locator('#pub-domain').selectOption('Islamic economics');assert.equal(await p.locator('.library-item:not([hidden])').count(),0);
     assert.ok(await p.locator('#pub-empty').isVisible());await p.keyboard.press('Escape');assert.ok(!(await p.locator('#library-dialog').isVisible()));
     await p.goto(base+(ar?'publications-ar.html':'publications.html')+'?domain=AI%20%26%20machine%20learning');
-    assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    assert.deepEqual((await p.locator('.library-item:not([hidden]) h2 a').evaluateAll(a=>a.map(x=>x.getAttribute('href')))).sort(),[ar?'cryptocurrency-random-forest-ar.html':'cryptocurrency-random-forest.html',ar?'green-growth-arab-countries-ar.html':'green-growth-arab-countries.html'].sort());
     await p.locator('#pub-domain').selectOption('');assert.equal(await p.locator('.library-item:not([hidden])').count(),expectedPublications);
     await p.locator('#privacy-settings').click();await p.locator('#accept-analytics').click();
     await p.waitForFunction(()=>!!document.querySelector('script[src*="googletagmanager.com/gtm.js"]'));

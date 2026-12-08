@@ -1,0 +1,29 @@
+name: Licensed editorial photo preparation
+on:
+  push:
+    branches: [research/innovation-renewable-energy-mmqr]
+    paths: ['.github/workflows/mmqr-editorial-photo.yml']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download and optimize verified licensed photograph
+        run: |
+          python -m pip install Pillow
+          curl --fail --location --retry 2 --max-time 60 -A 'AcademicResearchWebsite/1.0 (editorial image preparation; okbabde-netizen.github.io)' 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Noor_1_and_2_-_Ouarzazate_Solar_Power_Station_%2848962353822%29.jpg' -o /tmp/noor.jpg
+          python <<'PY'
+          from PIL import Image,ImageOps
+          import base64,io
+          im=ImageOps.exif_transpose(Image.open('/tmp/noor.jpg')).convert('RGB')
+          print('SOURCE_DIMENSIONS',im.size)
+          assert im.width>=1200 and im.height>=630
+          for label,size,fmt,q in [('PHOTO_JPEG',(1200,630),'JPEG',82),('PHOTO_WEBP',(640,336),'WEBP',82),('PHOTO_PREVIEW',(600,315),'JPEG',70)]:
+              image=ImageOps.fit(im,size,Image.Resampling.LANCZOS)
+              b=io.BytesIO(); image.save(b,format=fmt,quality=q,optimize=True)
+              data=base64.b64encode(b.getvalue()).decode()
+              print(label+'_SIZE',len(b.getvalue()))
+              for i in range(0,len(data),3000): print(label+'_PART:'+data[i:i+3000])
+          PY

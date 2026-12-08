@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "dateModified": "2026-12-07",
+  "version": "1.5",
+  "dateModified": "2026-12-08",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -20,6 +20,83 @@
   },
   "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
   "publications": [
+    {
+      "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
+      "titleAr": "هل يحفز الابتكار الطاقات المتجددة في الدول العربية؟ أدلة من الانحدار الكمي بطريقة العزوم",
+      "citation": "Mekhzoumi, L., Abdellaoui, O., & Djouadi, I. (2026). Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression. In B. Laabas & W. Abdmoulah (Eds.), Proceedings of API Conference 2025: Empowering the future: Energy Transition and Economic Diversification in Arab Countries (Atlantis Highlights in Sustainable Development, Vol. 10, pp. 133–156). Atlantis Press.",
+      "doi": "10.2991/978-94-6239-743-9_8",
+      "authors": [
+        "Lotfi Mekhzoumi",
+        "Okba Abdellaoui",
+        "Issam Djouadi"
+      ],
+      "publicationType": "conferenceChapter",
+      "official": "https://doi.org/10.2991/978-94-6239-743-9_8",
+      "publisher": "https://www.atlantis-press.com/proceedings/apiconf-25/126026525",
+      "brief": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html",
+      "fullText": "https://www.atlantis-press.com/article/126026525.pdf",
+      "visual": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-graphical-abstract.svg",
+      "publicationDate": "2026-08-11",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-evidence.csv",
+        "waldCsv": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-wald.csv",
+        "records": 63,
+        "waldRecords": 80,
+        "source": "Tables 1–7, pp. 138–146; figure 1, p. 145"
+      },
+      "sample": {
+        "countries": 11,
+        "period": [
+          2007,
+          2023
+        ],
+        "observationsReported": 187
+      },
+      "methods": [
+        "Method of Moments Quantile Regression",
+        "Location-scale model",
+        "Wald pairwise coefficient equality tests",
+        "Variance inflation factor"
+      ],
+      "interpretation": "Negative GII estimates attain significance at 10% in Q30–Q90. HDI is positive at 1% across all five quantiles; oil rents and domestic credit have opposing signs. None of the 80 Wald comparisons rejects equality at 10%.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
+        "alt": {
+          "en": "Noor I and II solar power complex, Ouarzazate, Morocco, photographed in 2019; contextual editorial photograph, not study data.",
+          "ar": "مجمع نور 1 و2 للطاقة الشمسية في ورزازات بالمغرب، 2019. صورة تحريرية سياقية لا تمثل بيانات الدراسة."
+        },
+        "provenance": "Richard Allaway, Noor 1 and 2 – Ouarzazate Solar Power Station (17 October 2019), Wikimedia Commons, CC BY 2.0; cropped and resized for editorial use.",
+        "sourceDimensions": {
+          "width": 6855,
+          "height": 3192
+        },
+        "style": "Licensed documentary photography used as contextual scientific editorial imagery",
+        "socialImageResampled": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Noor_1_and_2_-_Ouarzazate_Solar_Power_Station_(48962353822).jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html#explorers"
+      }
+    },
     {
       "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
       "citation": "Abdellaoui, O., Djouadi, I., Mekhzoumi, L., & Hezla, M. (2026). Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm. In B. Laabas & W. Abdmoulah (Eds.), Proceedings of API Conference 2025: Empowering the future: Energy Transition and Economic Diversification in Arab Countries (Atlantis Highlights in Sustainable Development, vol. 10, pp. 157–180). Atlantis Press.",
@@ -736,7 +813,7 @@
       "authors": [
         "Mohammed Lassoued",
         "Nadjla Hezla",
-        "Okba Abdellaoui",
+        "Okba Abdelaoui",
         "Issam Djouadi",
         "Khadidja Selim"
       ],
@@ -781,8 +858,19 @@
           "width": 640,
           "height": 336,
           "mimeType": "image/webp"
-        }
-      }
+        },
+        "sourceDimensions": null,
+        "socialImageResampled": null,
+        "sourceDimensionStatus": "Original master dimensions not recorded; existing JPEG and WebP derivative dimensions are verified separately. No native-resolution claim."
+      },
+      "publishedAuthors": [
+        "Mohammed Lassoued",
+        "Nadjla Hezla",
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Khadidja Selim"
+      ],
+      "articleNumber": "e79930"
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
