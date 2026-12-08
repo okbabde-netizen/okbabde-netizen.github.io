@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "dateModified": "2026-12-08",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -871,6 +871,94 @@
         "Khadidja Selim"
       ],
       "articleNumber": "e79930"
+    },
+    {
+      "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
+      "titleAr": "متلازمة المحتال والنوايا الريادية: دور الذكاء الاصطناعي لدى طالبات جامعة تيزي وزو، الجزائر",
+      "citation": "Mekhzoumi, L., Chikh-Amnache, S., & Abdellaoui, O. (2024, November). Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
+      "doi": null,
+      "publicationIdentifier": "https://www.researchgate.net/publication/386140858_Imposter_Syndrome_and_Entrepreneurial_Intentions_The_Influence_of_AI_Among_Female_Students_in_Tizi_Ouzou_Algeria",
+      "publicationType": "conferencePaper",
+      "authors": [
+        "Lotfi Mekhzoumi",
+        "Sabrina Chikh-Amnache",
+        "Okba Abdellaoui"
+      ],
+      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=44",
+      "publisher": "https://qu.edu.qa/en-us/conference/esi2024/",
+      "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=44",
+      "conferenceAbstractPage": 43,
+      "brief": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html",
+      "fullText": "https://www.researchgate.net/publication/386140858_Imposter_Syndrome_and_Entrepreneurial_Intentions_The_Influence_of_AI_Among_Female_Students_in_Tizi_Ouzou_Algeria",
+      "fullTextKind": "landingPage",
+      "publicationDate": "2024-11",
+      "conferenceDates": [
+        "2024-11-23",
+        "2024-11-26"
+      ],
+      "fullPaperPages": 28,
+      "licenseStatus": "No open license verified for full paper; no PDF redistribution",
+      "visual": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-graphical-abstract.svg",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-evidence.csv",
+        "mediationCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-mediation.csv",
+        "measurementCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-measurement.csv",
+        "reliabilityCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-reliability.csv",
+        "r2Csv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-r2.csv",
+        "records": 11,
+        "mediationRecords": 7,
+        "indicatorRecords": 43,
+        "source": "Author-distributed full paper, Tables 1–10, pp. 10–16; Figure 3, p. 17"
+      },
+      "sample": {
+        "n": 262,
+        "population": "female university students",
+        "institution": "University of Tizi Ouzou, Algeria"
+      },
+      "methods": [
+        "Partial Least Squares Structural Equation Modeling",
+        "Reflective measurement",
+        "Bootstrapping",
+        "Specific and sequential mediation",
+        "Moderation analysis"
+      ],
+      "interpretation": "AI usage is positively associated with entrepreneurial self-efficacy (0.530), while imposter syndrome is negatively associated (−0.246). Motivation and self-efficacy are key indirect pathways; direct AI–intention and AI–imposter paths are not significant.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/imposter-ai-entrepreneurial-intentions.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual editorial photograph; not a study participant or data",
+        "alt": {
+          "en": "Contextual editorial photograph of note-taking beside a laptop; not a participant or data from the study.",
+          "ar": "صورة تحريرية سياقية لتدوين الملاحظات بجانب حاسوب محمول، لا تمثل مشاركة في الدراسة أو بياناتها."
+        },
+        "provenance": "Nenad Stojković (Shixart1985), Writing notes while using a laptop at a desk (2026), Wikimedia Commons, CC BY 2.0; cropped and resized.",
+        "sourceDimensions": {
+          "width": 6048,
+          "height": 4032
+        },
+        "style": "Licensed contextual photography",
+        "socialImageResampled": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Writing_notes_while_using_a_laptop_at_a_desk.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/imposter-ai-entrepreneurial-intentions.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html#explorers"
+      }
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
