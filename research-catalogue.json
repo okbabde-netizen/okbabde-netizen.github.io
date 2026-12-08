@@ -813,7 +813,7 @@
       "authors": [
         "Mohammed Lassoued",
         "Nadjla Hezla",
-        "Okba Abdellaoui",
+        "Okba Abdelaoui",
         "Issam Djouadi",
         "Khadidja Selim"
       ],
@@ -862,7 +862,14 @@
         "sourceDimensions": null,
         "socialImageResampled": null,
         "sourceDimensionStatus": "Original master dimensions not recorded; existing JPEG and WebP derivative dimensions are verified separately. No native-resolution claim."
-      }
+      },
+      "publishedAuthors": [
+        "Mohammed Lassoued",
+        "Nadjla Hezla",
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Khadidja Selim"
+      ]
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
