@@ -1,0 +1,885 @@
+{
+  "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
+  "source": {
+    "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=44",
+    "fullPaper": "https://www.researchgate.net/publication/386140858_Imposter_Syndrome_and_Entrepreneurial_Intentions_The_Influence_of_AI_Among_Female_Students_in_Tizi_Ouzou_Algeria",
+    "version": "Author-distributed 28-page conference paper (November 2024); table/page locators refer to this version.",
+    "rights": "No open redistribution license verified for the full paper. Aggregate reported results only; no participant records."
+  },
+  "sample": {
+    "n": 262,
+    "population": "Female students, University of Tizi Ouzou, Algeria",
+    "design": "Cross-sectional survey; stratified sampling as reported",
+    "demographics": [
+      [
+        "Age",
+        "≤20",
+        "28",
+        "10.687"
+      ],
+      [
+        "Age",
+        "20–25",
+        "92",
+        "35.114"
+      ],
+      [
+        "Age",
+        ">25",
+        "142",
+        "54.198"
+      ],
+      [
+        "Marital",
+        "Single",
+        "176",
+        "67.175"
+      ],
+      [
+        "Marital",
+        "Married",
+        "79",
+        "30.152"
+      ],
+      [
+        "Marital",
+        "Divorced",
+        "6",
+        "2.290"
+      ],
+      [
+        "Marital",
+        "Widow",
+        "1",
+        "0.381"
+      ],
+      [
+        "Field",
+        "Computer Science",
+        "35",
+        "13.359"
+      ],
+      [
+        "Field",
+        "Science and Technology",
+        "54",
+        "20.610"
+      ],
+      [
+        "Field",
+        "Social and human sciences",
+        "173",
+        "66.030"
+      ]
+    ]
+  },
+  "constructs": {
+    "IS": [
+      "Imposter syndrome",
+      "متلازمة المحتال"
+    ],
+    "AI": [
+      "AI usage",
+      "استخدام الذكاء الاصطناعي"
+    ],
+    "MT": [
+      "Motivation",
+      "الدافعية"
+    ],
+    "ESE": [
+      "Entrepreneurial self-efficacy",
+      "الكفاءة الذاتية الريادية"
+    ],
+    "EI": [
+      "Entrepreneurial intention",
+      "النية الريادية"
+    ]
+  },
+  "records": [
+    {
+      "hypothesis": "H3",
+      "path": "IS → ESE",
+      "beta": "-0.246",
+      "bootstrap_mean": "-0.250",
+      "t": "-5.228",
+      "stars": "***",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H2",
+      "path": "IS → EI",
+      "beta": "0.015",
+      "bootstrap_mean": "0.014",
+      "t": "0.382",
+      "stars": "",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H7",
+      "path": "AI → IS",
+      "beta": "0.055",
+      "bootstrap_mean": "0.051",
+      "t": "0.670",
+      "stars": "",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H5",
+      "path": "AI → ESE",
+      "beta": "0.530",
+      "bootstrap_mean": "0.535",
+      "t": "10.094",
+      "stars": "***",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H6",
+      "path": "AI → EI",
+      "beta": "0.020",
+      "bootstrap_mean": "0.022",
+      "t": "0.510",
+      "stars": "",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H8",
+      "path": "ESE → MT",
+      "beta": "0.527",
+      "bootstrap_mean": "0.533",
+      "t": "11.524",
+      "stars": "***",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H4",
+      "path": "ESE → EI",
+      "beta": "0.171",
+      "bootstrap_mean": "0.174",
+      "t": "2.734",
+      "stars": "**",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H1",
+      "path": "MT → EI",
+      "beta": "0.689",
+      "bootstrap_mean": "0.677",
+      "t": "12.618",
+      "stars": "***",
+      "table": 7,
+      "page": 14
+    },
+    {
+      "hypothesis": "H9",
+      "path": "ESE × Age → EI",
+      "beta": "-0.057",
+      "bootstrap_mean": "-0.049",
+      "t": "-0.651",
+      "stars": "",
+      "table": 10,
+      "page": 16
+    },
+    {
+      "hypothesis": "H10",
+      "path": "IS × Marital → EI",
+      "beta": "-0.039",
+      "bootstrap_mean": "-0.031",
+      "t": "-0.916",
+      "stars": "",
+      "table": 10,
+      "page": 16
+    },
+    {
+      "hypothesis": "H11",
+      "path": "MT × Field → EI",
+      "beta": "-0.147",
+      "bootstrap_mean": "-0.151",
+      "t": "-3.817",
+      "stars": "***",
+      "table": 10,
+      "page": 16
+    }
+  ],
+  "mediation": [
+    {
+      "path": "ESE → MT → EI",
+      "beta": "0.3627344",
+      "bootstrap_mean": "0.360789",
+      "t": "8.55978",
+      "stars": "***",
+      "sign": "0.062166",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "IS → ESE → EI",
+      "beta": "-0.0420801",
+      "bootstrap_mean": "-0.043059",
+      "t": "-2.429997",
+      "stars": "**",
+      "sign": "-0.000637",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "AI → ESE → EI",
+      "beta": "0.0909130",
+      "bootstrap_mean": "0.092683",
+      "t": "2.647281",
+      "stars": "***",
+      "sign": "0.001851",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "AI → IS → EI",
+      "beta": "0.00082545",
+      "bootstrap_mean": "0.00138006",
+      "t": "0.1946727",
+      "stars": "",
+      "sign": "1.6807e-05",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "AI → IS → ESE → EI",
+      "beta": "-0.00229421",
+      "bootstrap_mean": "-0.0019822",
+      "t": "-0.666412",
+      "stars": "",
+      "sign": "-4.6712e-05",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "AI → ESE → MT → EI",
+      "beta": "0.1924203",
+      "bootstrap_mean": "0.193234",
+      "t": "6.204863",
+      "stars": "***",
+      "sign": "0.0039178",
+      "table": 9,
+      "page": 16
+    },
+    {
+      "path": "IS → ESE → MT → EI",
+      "beta": "-0.0890638",
+      "bootstrap_mean": "-0.090185",
+      "t": "-4.38728",
+      "stars": "***",
+      "sign": "-0.001348",
+      "table": 9,
+      "page": 16
+    }
+  ],
+  "indicators": [
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome3",
+      "loading": "0.688",
+      "vif": "1.926",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome6",
+      "loading": "0.692",
+      "vif": "1.973",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome8",
+      "loading": "0.718",
+      "vif": "1.945",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome9",
+      "loading": "0.849",
+      "vif": "2.506",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome10",
+      "loading": "0.772",
+      "vif": "1.942",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome11",
+      "loading": "0.739",
+      "vif": "1.874",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "IS",
+      "item": "Imposter_Syndrome12",
+      "loading": "0.821",
+      "vif": "2.223",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI1",
+      "loading": "0.737",
+      "vif": "2.715",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI2",
+      "loading": "0.766",
+      "vif": "3.255",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI3",
+      "loading": "0.779",
+      "vif": "3.026",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI7",
+      "loading": "0.703",
+      "vif": "2.029",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI8",
+      "loading": "0.797",
+      "vif": "2.859",
+      "loading_table": 2,
+      "loading_page": 10,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI9",
+      "loading": "0.770",
+      "vif": "2.521",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI10",
+      "loading": "0.841",
+      "vif": "3.300",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI11",
+      "loading": "0.709",
+      "vif": "2.211",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI12",
+      "loading": "0.813",
+      "vif": "2.381",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "AI",
+      "item": "AI13",
+      "loading": "0.596",
+      "vif": "1.437",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation1",
+      "loading": "0.784",
+      "vif": "1.953",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation2",
+      "loading": "0.805",
+      "vif": "2.519",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation3",
+      "loading": "0.779",
+      "vif": "2.308",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation4",
+      "loading": "0.750",
+      "vif": "1.791",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation6",
+      "loading": "0.888",
+      "vif": "3.474",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation7",
+      "loading": "0.853",
+      "vif": "2.864",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "MT",
+      "item": "Motivation8",
+      "loading": "0.770",
+      "vif": "1.927",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy1",
+      "loading": "0.754",
+      "vif": "2.594",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy2",
+      "loading": "0.737",
+      "vif": "2.732",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy3",
+      "loading": "0.813",
+      "vif": "4.441",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy4",
+      "loading": "0.801",
+      "vif": "4.024",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy5",
+      "loading": "0.749",
+      "vif": "2.859",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy7",
+      "loading": "0.713",
+      "vif": "2.477",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy8",
+      "loading": "0.795",
+      "vif": "2.888",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy9",
+      "loading": "0.805",
+      "vif": "2.909",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy10",
+      "loading": "0.739",
+      "vif": "2.532",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy11",
+      "loading": "0.636",
+      "vif": "1.816",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy12",
+      "loading": "0.824",
+      "vif": "4.634",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy13",
+      "loading": "0.807",
+      "vif": "4.349",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "ESE",
+      "item": "Self_efficacy14",
+      "loading": "0.830",
+      "vif": "4.211",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent1",
+      "loading": "0.644",
+      "vif": "1.648",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent2",
+      "loading": "0.896",
+      "vif": "3.993",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent3",
+      "loading": "0.921",
+      "vif": "4.318",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent4",
+      "loading": "0.914",
+      "vif": "4.665",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent5",
+      "loading": "0.905",
+      "vif": "4.090",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    },
+    {
+      "construct": "EI",
+      "item": "Entrepr_Intent6",
+      "loading": "0.885",
+      "vif": "3.170",
+      "loading_table": 2,
+      "loading_page": 11,
+      "vif_table": 6,
+      "vif_page": 14
+    }
+  ],
+  "reliability": [
+    {
+      "construct": "IS",
+      "alpha": "0.878",
+      "rhoA": "0.905",
+      "CR": "0.903",
+      "AVE": "0.572",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "AI",
+      "alpha": "0.915",
+      "rhoA": "0.920",
+      "CR": "0.929",
+      "AVE": "0.569",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "MT",
+      "alpha": "0.909",
+      "rhoA": "0.914",
+      "CR": "0.928",
+      "AVE": "0.649",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "ESE",
+      "alpha": "0.943",
+      "rhoA": "0.946",
+      "CR": "0.950",
+      "AVE": "0.595",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "EI",
+      "alpha": "0.931",
+      "rhoA": "0.947",
+      "CR": "0.947",
+      "AVE": "0.750",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "ESE × Age",
+      "alpha": "0.955",
+      "rhoA": "1.000",
+      "CR": "0.946",
+      "AVE": "0.575",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "IS × Marital",
+      "alpha": "0.913",
+      "rhoA": "1.000",
+      "CR": "0.948",
+      "AVE": "0.721",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "construct": "MT × Field",
+      "alpha": "0.904",
+      "rhoA": "1.000",
+      "CR": "0.900",
+      "AVE": "0.563",
+      "table": 3,
+      "page": 12
+    }
+  ],
+  "discriminantValidity": {
+    "codes": [
+      "IS",
+      "AI",
+      "MT",
+      "ESE",
+      "EI"
+    ],
+    "fornellLarcker": [
+      [
+        "0.756"
+      ],
+      [
+        "0.055",
+        "0.754"
+      ],
+      [
+        "-0.043",
+        "0.407",
+        "0.805"
+      ],
+      [
+        "-0.217",
+        "0.517",
+        "0.527",
+        "0.771"
+      ],
+      [
+        "-0.065",
+        "0.367",
+        "0.780",
+        "0.550",
+        "0.866"
+      ]
+    ],
+    "HTMT": [
+      [],
+      [
+        "0.109"
+      ],
+      [
+        "0.100",
+        "0.443"
+      ],
+      [
+        "0.219",
+        "0.544",
+        "0.561"
+      ],
+      [
+        "0.080",
+        "0.394",
+        "0.832",
+        "0.579"
+      ]
+    ],
+    "table": 4,
+    "htmt_table": 5,
+    "page": 13
+  },
+  "r2": [
+    {
+      "construct": "EI",
+      "R2": "0.666",
+      "adjusted_R2": "0.652",
+      "table": 8,
+      "page": 15
+    },
+    {
+      "construct": "ESE",
+      "R2": "0.327",
+      "adjusted_R2": "0.322",
+      "table": 8,
+      "page": 15
+    },
+    {
+      "construct": "IS",
+      "R2": "0.003",
+      "adjusted_R2": "0.001",
+      "table": 8,
+      "page": 15
+    },
+    {
+      "construct": "MT",
+      "R2": "0.277",
+      "adjusted_R2": "0.275",
+      "table": 8,
+      "page": 15
+    }
+  ],
+  "notes": [
+    "Reported stars preserved; exact bootstrap p-values and CIs unavailable.",
+    "AI13 loading 0.596 retained; VIF values are item-level.",
+    "Selected significant AI paths via ESE sum to 0.2833333, IS paths to -0.1311439; derived sums, not tested total effects.",
+    "Cross-sectional association not causal mediation; R2 in sample not out-of-sample validation.",
+    "Field coded 1/2/3; exact group slopes require categorical contrasts and full model."
+  ]
+}
