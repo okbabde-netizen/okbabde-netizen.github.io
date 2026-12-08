@@ -1,0 +1,80 @@
+name: Verify deployed MMQR research pages
+on:
+  push:
+    branches: [research/innovation-renewable-energy-mmqr]
+    paths: ['.github/workflows/mmqr-live-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: '7fd791d95135cb13e2651d9f776b9186f4bbabc6'
+      - name: Verify HTTP and deployed bytes
+        run: |
+          python3 - <<'PY'
+          import urllib.request, pathlib, hashlib, time
+          root='https://okbabde-netizen.github.io/'
+          slug='innovation-renewable-energy-mmqr'
+          files=[slug+'.html',slug+'-ar.html',slug+'.js',slug+'-advanced.js',slug+'-evidence.json',slug+'-evidence.csv',slug+'-wald.csv',slug+'.bib',slug+'-graphical-abstract.svg',slug+'-graphical-abstract-ar.svg','assets/editorial/'+slug+'.jpg','assets/editorial/'+slug+'.webp','index.html','ar.html','publications.html','publications-ar.html','research-catalogue.json','research-feed.xml','sitemap.xml']
+          for f in files:
+              req=urllib.request.Request(root+f,headers={'User-Agent':'AcademicWebsiteLiveQA/1.0','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  data=r.read()
+                  assert r.status==200,(f,r.status)
+                  assert data==pathlib.Path(f).read_bytes(),(f,'deployed bytes differ')
+                  print('HTTP',r.status,f,len(data),hashlib.sha256(data).hexdigest()[:16])
+          PY
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - name: Verify live interaction, navigation and layout
+        run: |
+          mkdir -p live-mmqr
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const assert=require('node:assert/strict');
+          const root='https://okbabde-netizen.github.io/', slug='innovation-renewable-energy-mmqr';
+          (async()=>{const browser=await chromium.launch();try{
+          for(const lang of ['en','ar'])for(const width of [390,768,1440]){
+            const context=await browser.newContext({viewport:{width,height:950}});
+            await context.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+            const p=await context.newPage(),errors=[],bad=[];
+            p.on('pageerror',e=>errors.push(e.message));
+            p.on('response',r=>{if(r.url().startsWith(root)&&r.status()>=400)bad.push(r.url())});
+            const suffix=lang==='ar'?'-ar':'';
+            assert.equal((await p.goto(root+slug+suffix+'.html')).status(),200);
+            await p.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('details').forEach(x=>x.open=true)});
+            await p.locator('#mmqr-chart svg').waitFor();
+            await p.selectOption('#mmqr-variable','GII');
+            assert.equal(await p.locator('#mmqr-chart circle').count(),5);
+            await p.selectOption('#mmqr-scenario-var','HDI');
+            await p.selectOption('#mmqr-scenario-q','Q50');
+            await p.fill('#mmqr-delta','0.01');
+            assert.equal(Number(await p.locator('#mmqr-decomp tbody tr').last().locator('td').textContent()),203.405);
+            await p.selectOption('#wald-alpha','.1');
+            assert.ok((await p.locator('#wald-readout').textContent()).endsWith('0/8'));
+            assert.equal(await p.locator('#mmqr-wald-matrix tbody td').count(),80);
+            const geo=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth,dir:document.documentElement.dir,fonts:[...document.fonts].map(f=>[f.family,f.status])}));
+            assert.ok(geo.s<=width+1);assert.equal(geo.dir,lang==='ar'?'rtl':'ltr');
+            assert.ok(await p.locator('main img').first().evaluate(async i=>{await i.decode();return i.naturalWidth>0}));
+            assert.equal(await p.locator('a[href="'+slug+(lang==='ar'?'':'-ar')+'.html"]').count()>0,true);
+            assert.equal(await p.locator('a[href="https://www.atlantis-press.com/proceedings/apiconf-25/126026525"]').count()>0,true);
+            const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations;
+            assert.deepEqual(errors,[]);assert.deepEqual(bad,[]);assert.equal(axe.length,0);
+            await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'live-mmqr/'+lang+'-'+width+'.png'});
+            console.log('LIVE PASS',JSON.stringify({lang,width,geo,axe:axe.length,errors,bad}));
+            await context.close();
+          }}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-mmqr-verification
+          path: live-mmqr
+          retention-days: 30
