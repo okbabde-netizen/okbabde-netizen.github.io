@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "dateModified": "2026-12-08",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -963,6 +963,92 @@
       "citationProvenance": "Author-preferred reference, 8 December 2026; pp. 1–10 not independently verified. Official conference abstract on printed p. 43; full paper 28 pages.",
       "authorReportedPagination": "1-10",
       "paginationVerification": "unverified"
+    },
+    {
+      "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
+      "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
+      "citation": "Abdellaoui, O., Djouadi, I., & Mekhzoumi, L. (2024, November). Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
+      "doi": null,
+      "publicationIdentifier": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
+      "publicationType": "conferencePaper",
+      "authors": [
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Lotfi Mekhzoumi"
+      ],
+      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+      "publisher": "https://qu.edu.qa/en-us/conference/esi2024/",
+      "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+      "conferenceAbstractPage": 49,
+      "brief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html",
+      "fullText": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
+      "fullTextKind": "landingPage",
+      "publicationDate": "2024-11",
+      "conferenceDates": [
+        "2024-11-23",
+        "2024-11-26"
+      ],
+      "fullPaperPages": 25,
+      "licenseStatus": "No open license verified for full paper; no PDF redistribution",
+      "visual": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.csv",
+        "modelsCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-models.csv",
+        "variablesCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-variables.csv",
+        "records": 78,
+        "models": 3,
+        "source": "Author-distributed full paper, Tables 1–6, pp. 9–18; Figures 2, 4, 6, pp. 14, 17, 20"
+      },
+      "sample": {
+        "observationsReported": 391,
+        "start": "2023-01-03",
+        "end": "2024-07-05",
+        "featuresPerModel": 26,
+        "aiFeatures": 20
+      },
+      "methods": [
+        "Random Forest Regression",
+        "Feature importance",
+        "Out-of-bag error",
+        "80/20 partition"
+      ],
+      "interpretation": "Asset selection ranks first among the 20 AI-related features in all three forests, with overall ranks 3, 3 and 1. Reported errors and importance scores are model-relative; historical ChatGPT-series provenance and prospective validation remain necessary.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual archival photograph; not observations from study",
+        "alt": {
+          "en": "Archival photograph of the New York Stock Exchange trading floor, 1980–2006; contextual image, not observations from the study.",
+          "ar": "صورة أرشيفية لقاعة التداول في بورصة نيويورك، 1980–2006، لا تمثل مشاهدات الدراسة."
+        },
+        "provenance": "Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division; New York Stock Exchange trading floor, 1980–2006; public domain; cropped and resized.",
+        "sourceDimensions": {
+          "width": 2388,
+          "height": 1598
+        },
+        "style": "Archival documentary photography",
+        "socialImageResampled": false,
+        "source": "https://www.loc.gov/pictures/item/2011634218/",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html#explorers"
+      }
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
