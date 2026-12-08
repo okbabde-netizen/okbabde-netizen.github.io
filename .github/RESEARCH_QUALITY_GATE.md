@@ -1,4 +1,4 @@
-# Pre-publication Quality Gate (PPQG) — v1.1
+# Pre-publication Quality Gate (PPQG) — v1.2
 Effective: 2026-12-08. Applies to every new research page, translation and substantive update of the academic website.
 
 ## Binding release rule
@@ -24,6 +24,8 @@ No public publication or substantive public update until every applicable gate b
 
 - Authorial clarification protocol: express substantive corrections, methodological clarifications, additions and scholarly enrichment as the authors' own responsible scientific clarification, not as an external reviewer report. State what is corrected or extended, its logical or empirical basis and whether the published estimates change. Never imply a publisher-issued correction, new estimation, or endorsement by all co-authors without evidence. Preserve the original source, evidence and attribution; use owner approval for authorial additions.
 - Public-facing copy must read as a finished academic publication. Remove all draft, revision-workflow, prompt, assistant/chat, AI-dialogue, internal QA, production or review-process language. Keep internal logs and gate reports outside the public research page. This does not override legally or ethically required disclosure or scientific transparency. A substantive correction must not be hidden.
+
+- Mandatory authorial voice check in both languages: every clarification, caveat, criticism, correction and extension must be framed as a substantive scholarly argument (its scientific rationale, interpretation and implication), not as a report on the editing or verification process. Avoid public formulations such as “the author preferred”, “we preserved the printed value”, or “the page was prepared”; retain necessary provenance and uncertainty in publication-ready disciplinary language. Distinguish author-supplied claims from independently established facts without implying co-author or publisher approval. Keep administrative verification logs internal. Review all such passages for conceptual depth, precision, bilingual parity and finished-publication tone before release.
 
 ### G4 — Editorial design and dual visual identity
 - Reuse the accepted shared academic page template, layout, navigation, palette, spacing, CSS tokens and footer. Do not invent a separate hero layout for an individual study.
