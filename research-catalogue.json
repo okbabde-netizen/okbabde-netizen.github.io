@@ -851,7 +851,10 @@
           "width": 640,
           "height": 336,
           "mimeType": "image/webp"
-        }
+        },
+        "sourceDimensions": null,
+        "socialImageResampled": null,
+        "sourceDimensionStatus": "Original master dimensions not recorded; existing JPEG and WebP derivative dimensions are verified separately. No native-resolution claim."
       }
     }
   ],
