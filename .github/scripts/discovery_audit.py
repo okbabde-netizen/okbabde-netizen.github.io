@@ -61,7 +61,12 @@ def main():
         if doi:
             assert p.meta["citation_doi"]==[doi],u
         else:
-            assert article_id and article_id==pub["official"] and article_id.startswith("https://"),u
+            assert article_id and article_id.startswith("https://"),u
+            if pub.get("publicationType")=="conferencePaper":
+                assert article_id==pub["fullText"] and pub.get("conferenceAbstract")==pub["official"] and pub["official"]!=article_id,u
+                assert pub.get("fullTextKind")=="landingPage" and pub.get("conferenceAbstractPage"),u
+            else:
+                assert article_id==pub["official"],u
             assert not p.meta.get("citation_doi"),(u,"unverified DOI must not be fabricated")
         venue_fields = ["citation_journal_title"]
         if pub.get("publicationType") == "conferenceChapter":
@@ -70,7 +75,12 @@ def main():
         if pub.get("articleNumber"):
             assert p.meta.get("citation_article_number")==[pub["articleNumber"]],u
             pagination_fields = ["citation_article_number"]
-        for field in ["citation_title","citation_author","citation_publication_date","citation_volume", *pagination_fields, *venue_fields]:
+        if pub.get("publicationType")=="conferencePaper":
+            required_fields=["citation_title","citation_author","citation_publication_date","citation_conference_title"]
+            assert not any(p.meta.get(k) for k in ["citation_doi","citation_volume","citation_firstpage","citation_lastpage","citation_isbn"]),u
+        else:
+            required_fields=["citation_title","citation_author","citation_publication_date","citation_volume", *pagination_fields, *venue_fields]
+        for field in required_fields:
             assert p.meta.get(field) and all(p.meta[field]),(u,field)
         assert p.meta["citation_title"]==[pub["title"]],u
         article=next(n for n in nodes(p) if n.get("@id")==article_id and "ScholarlyArticle" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", [])))
@@ -85,7 +95,10 @@ def main():
             assert targets & {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
         for key in ["json","csv"]:
             assert pub["evidence"][key] in {urllib.parse.urljoin(u,a).split("#")[0] for a in p.anchors},(u,key,"missing evidence link")
-        assert p.meta["citation_pdf_url"]==[pub["fullText"]],u
+        if pub.get("fullTextKind")=="landingPage":
+            assert not p.meta.get("citation_pdf_url") and pub["fullText"] in p.anchors and pub["official"] in p.anchors,u
+        else:
+            assert p.meta["citation_pdf_url"]==[pub["fullText"]],u
         assert any(n.get("@id")==article_id and "ScholarlyArticle" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", [])) for n in nodes(p)),u
         assert any(n.get("@id")==BASE+"#person" for n in nodes(p)),u
         assert any(n.get("@type")=="Dataset" for n in nodes(p)),u
