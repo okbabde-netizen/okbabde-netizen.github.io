@@ -15,10 +15,20 @@ def jpeg_dims(b):
   if m in (192,193,194):return int.from_bytes(b[i+5:i+7],'big'),int.from_bytes(b[i+3:i+5],'big')
   i+=n
  raise AssertionError('missing JPEG dimensions')
+def raster_dims(b, mime):
+ if mime=='image/png':
+  assert b[:8]==b'\x89PNG\r\n\x1a\n' and b[12:16]==b'IHDR'
+  return int.from_bytes(b[16:20],'big'),int.from_bytes(b[20:24],'big')
+ assert mime=='image/jpeg'
+ return jpeg_dims(b)
 assert cat['researcher']['webOfScience']==wos
 assert cat['researcher']['researcherID']=='ADW-0029-2022'
 for p in cat['publications']:
- e=p['editorialImage'];assert jpeg_dims(local(e['url']).read_bytes())==(1200,630)
+ e=p['editorialImage']; b=local(e['url']).read_bytes()
+ mime=e.get('mimeType','image/jpeg')
+ if mime=='image/png':
+  assert e.get('formatRationale') and len(b)<100000,(p['title'],'PNG must be justified and optimized')
+ assert raster_dims(b,mime)==(1200,630)
  if 'webImage' in e:
   w=e['webImage']; b=local(w['url']).read_bytes()
   assert b[:4]==b'RIFF' and b[8:12]==b'WEBP' and len(b)<100000
@@ -39,5 +49,7 @@ for home in ('index.html','ar.html','publications.html','publications-ar.html','
  if home in ('index.html','ar.html','publications.html','publications-ar.html'):
   assert s.count('class="editorial-thumb"')==len(cat['publications'])
   for p in cat['publications']:
-   if 'webImage' in p['editorialImage']: assert str(local(p['editorialImage']['webImage']['url'])) in s
+   e=p['editorialImage']
+   if 'webImage' in e: assert str(local(e['webImage']['url'])) in s
+   elif e.get('mimeType')=='image/png': assert str(local(e['url'])) in s
 print('Dual-layer visual identity verified:',len(cat['publications']),'editorial images,',2*len(cat['publications']),'bilingual abstracts, interactive links and social metadata.')
