@@ -1,4 +1,4 @@
-# Pre-publication Quality Gate (PPQG) — v1.0
+# Pre-publication Quality Gate (PPQG) — v1.1
 Effective: 2026-12-08. Applies to every new research page, translation and substantive update of the academic website.
 
 ## Binding release rule
@@ -21,6 +21,9 @@ No public publication or substantive public update until every applicable gate b
 - Use the author's scholarly voice, not an external review or draft-production voice. Separate complete abstract, research brief, methodological clarification and new educational content. Keep correction and attribution transparent without draft labels or process chatter.
 - Arabic text uses precise scientific language, avoids unnecessary tanween and semicolons, and provides English technical terms in parentheses when useful.
 - Verify full Arabic and English content parity: same scientific scope, equations, tables, key results, limitations, FAQs, interactive controls and source references. No shortened or partial translation in place of the approved content.
+
+- Authorial clarification protocol: express substantive corrections, methodological clarifications, additions and scholarly enrichment as the authors' own responsible scientific clarification, not as an external reviewer report. State what is corrected or extended, its logical or empirical basis and whether the published estimates change. Never imply a publisher-issued correction, new estimation, or endorsement by all co-authors without evidence. Preserve the original source, evidence and attribution; use owner approval for authorial additions.
+- Public-facing copy must read as a finished academic publication. Remove all draft, revision-workflow, prompt, assistant/chat, AI-dialogue, internal QA, production or review-process language. Keep internal logs and gate reports outside the public research page. This does not override legally or ethically required disclosure or scientific transparency. A substantive correction must not be hidden.
 
 ### G4 — Editorial design and dual visual identity
 - Reuse the accepted shared academic page template, layout, navigation, palette, spacing, CSS tokens and footer. Do not invent a separate hero layout for an individual study.
