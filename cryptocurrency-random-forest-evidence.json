@@ -73,5 +73,30 @@
       "ethereum_rank": 9
     }
   ],
-  "importance_source": "Figures 1 and 3, PDF pp. 9 and 11. Ordinal positions read top to bottom."
+  "importance_source": "Figures 1 and 3, PDF pp. 9 and 11. Ordinal positions read top to bottom.",
+  "records": [
+    {
+      "asset": "Bitcoin",
+      "rmse": 0.066,
+      "mae": 0.0466,
+      "r_squared": 0.999,
+      "iterations": 500,
+      "features": 9,
+      "observations": 2606,
+      "source_table": 1,
+      "pdf_page": 9
+    },
+    {
+      "asset": "Ethereum",
+      "rmse": 0.0847,
+      "mae": 0.0586,
+      "r_squared": 0.995,
+      "iterations": 500,
+      "features": 9,
+      "observations": 2606,
+      "source_table": 2,
+      "pdf_page": 10
+    }
+  ],
+  "recordSchema": "Two published model-performance records, one for each cryptocurrency."
 }

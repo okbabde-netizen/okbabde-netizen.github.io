@@ -66,7 +66,11 @@ def main():
         venue_fields = ["citation_journal_title"]
         if pub.get("publicationType") == "conferenceChapter":
             venue_fields = ["citation_conference_title", "citation_inbook_title", "citation_isbn"]
-        for field in ["citation_title","citation_author","citation_publication_date","citation_volume","citation_firstpage","citation_lastpage", *venue_fields]:
+        pagination_fields = ["citation_firstpage", "citation_lastpage"]
+        if pub.get("articleNumber"):
+            assert p.meta.get("citation_article_number")==[pub["articleNumber"]],u
+            pagination_fields = ["citation_article_number"]
+        for field in ["citation_title","citation_author","citation_publication_date","citation_volume", *pagination_fields, *venue_fields]:
             assert p.meta.get(field) and all(p.meta[field]),(u,field)
         assert p.meta["citation_title"]==[pub["title"]],u
         article=next(n for n in nodes(p) if n.get("@id")==article_id and "ScholarlyArticle" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", [])))
