@@ -1536,5 +1536,575 @@
       ]
     ],
     "source": "Table 3, p. 142; GE diagonal is the implied self-correlation, not printed in the truncated table."
-  }
+  },
+  "records": [
+    {
+      "variable": "GII",
+      "component": "Location",
+      "coefficient": "-23.9145",
+      "standard_error": "12.62453",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Scale",
+      "coefficient": "-11.7175",
+      "standard_error": "8.74915",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Q10",
+      "coefficient": "-10.1439",
+      "standard_error": "8.350769",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Q30",
+      "coefficient": "-14.8646",
+      "standard_error": "8.774404",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Q50",
+      "coefficient": "-22.4074",
+      "standard_error": "11.95343",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Q70",
+      "coefficient": "-32.9288",
+      "standard_error": "18.1963",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GII",
+      "component": "Q90",
+      "coefficient": "-46.9521",
+      "standard_error": "27.63633",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Location",
+      "coefficient": "-0.07905",
+      "standard_error": "0.160607",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Scale",
+      "coefficient": "-0.003211",
+      "standard_error": "0.111305",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Q10",
+      "coefficient": "-0.07528",
+      "standard_error": "0.10716",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Q30",
+      "coefficient": "-0.076574",
+      "standard_error": "0.111957",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Q50",
+      "coefficient": "-0.078641",
+      "standard_error": "0.150203",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Q70",
+      "coefficient": "-0.081525",
+      "standard_error": "0.23172",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "PT",
+      "component": "Q90",
+      "coefficient": "-0.085369",
+      "standard_error": "0.355312",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Location",
+      "coefficient": "-0.03238",
+      "standard_error": "0.01546",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Scale",
+      "coefficient": "-0.006757",
+      "standard_error": "0.010715",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Q10",
+      "coefficient": "-0.02444",
+      "standard_error": "0.01028",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Q30",
+      "coefficient": "-0.02717",
+      "standard_error": "0.010766",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Q50",
+      "coefficient": "-0.03152",
+      "standard_error": "0.014505",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Q70",
+      "coefficient": "-0.037587",
+      "standard_error": "0.022294",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GDPPC",
+      "component": "Q90",
+      "coefficient": "-0.045674",
+      "standard_error": "0.034092",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Location",
+      "coefficient": "20592.6",
+      "standard_error": "3138.66",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Scale",
+      "coefficient": "1959.59",
+      "standard_error": "2175.185",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Q10",
+      "coefficient": "18289.7",
+      "standard_error": "2083.98",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Q30",
+      "coefficient": "19079.1",
+      "standard_error": "2184.161",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Q50",
+      "coefficient": "20340.5",
+      "standard_error": "2953.115",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Q70",
+      "coefficient": "22100.1",
+      "standard_error": "4524.718",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "HDI",
+      "component": "Q90",
+      "coefficient": "24445.3",
+      "standard_error": "6903.604",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Location",
+      "coefficient": "20.7749",
+      "standard_error": "7.004531",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Scale",
+      "coefficient": "4.18057",
+      "standard_error": "4.854337",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Q10",
+      "coefficient": "15.8618",
+      "standard_error": "4.662909",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Q30",
+      "coefficient": "17.546",
+      "standard_error": "4.879296",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Q50",
+      "coefficient": "20.237",
+      "standard_error": "6.581024",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Q70",
+      "coefficient": "23.991",
+      "standard_error": "10.10669",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "OR",
+      "component": "Q90",
+      "coefficient": "28.9942",
+      "standard_error": "15.45014",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Location",
+      "coefficient": "-14.159",
+      "standard_error": "4.208451",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Scale",
+      "coefficient": "-4.2777",
+      "standard_error": "2.916575",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Q10",
+      "coefficient": "-9.1327",
+      "standard_error": "2.774901",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Q30",
+      "coefficient": "-10.856",
+      "standard_error": "2.9216",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Q50",
+      "coefficient": "-13.609",
+      "standard_error": "3.996753",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Q70",
+      "coefficient": "-17.45",
+      "standard_error": "6.061383",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "DC",
+      "component": "Q90",
+      "coefficient": "-22.5702",
+      "standard_error": "9.178923",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Location",
+      "coefficient": "2.70e-08",
+      "standard_error": "2.14e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Scale",
+      "coefficient": "1.14e-08",
+      "standard_error": "1.49e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Q10",
+      "coefficient": "1.36e-08",
+      "standard_error": "1.42e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Q30",
+      "coefficient": "1.82e-08",
+      "standard_error": "1.49e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Q50",
+      "coefficient": "2.55e-08",
+      "standard_error": "2.02e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Q70",
+      "coefficient": "3.57e-08",
+      "standard_error": "3.09e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "FDI",
+      "component": "Q90",
+      "coefficient": "4.72e-08",
+      "standard_error": "4.44e-08",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Location",
+      "coefficient": "473.798",
+      "standard_error": "303.6979",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Scale",
+      "coefficient": "324.393",
+      "standard_error": "210.4711",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Q10",
+      "coefficient": "92.5682",
+      "standard_error": "200.8042",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Q30",
+      "coefficient": "223.256",
+      "standard_error": "211.0755",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Q50",
+      "coefficient": "432.074",
+      "standard_error": "288.4069",
+      "stars": "",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Q70",
+      "coefficient": "723.354",
+      "standard_error": "437.9827",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "GE",
+      "component": "Q90",
+      "coefficient": "1111.58",
+      "standard_error": "664.2374",
+      "stars": "*",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Location",
+      "coefficient": "-13364",
+      "standard_error": "2280.525",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Scale",
+      "coefficient": "-3502.5",
+      "standard_error": "1708.721",
+      "stars": "**",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Q10",
+      "coefficient": "-12765",
+      "standard_error": "1520.03",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Q30",
+      "coefficient": "-12970",
+      "standard_error": "1589.12",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Q50",
+      "coefficient": "-13299",
+      "standard_error": "2134.825",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Q70",
+      "coefficient": "-13756",
+      "standard_error": "3289.449",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    },
+    {
+      "variable": "Cons",
+      "component": "Q90",
+      "coefficient": "-14367",
+      "standard_error": "5039.271",
+      "stars": "***",
+      "table": 6,
+      "page": 144
+    }
+  ],
+  "recordSchema": "Published table 6 estimates; see wald_tests for table 7 and correlation_matrix for table 3."
 }
