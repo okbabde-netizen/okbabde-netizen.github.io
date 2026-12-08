@@ -875,7 +875,7 @@
     {
       "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
       "titleAr": "متلازمة المحتال والنوايا الريادية: دور الذكاء الاصطناعي لدى طالبات جامعة تيزي وزو، الجزائر",
-      "citation": "Mekhzoumi, L., Chikh-Amnache, S., & Abdellaoui, O. (2024, November). Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
+      "citation": "Mekhzoumi, L., Chikh-Amnache, S., & Abdellaoui, O. (2024). Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria. In Proceedings of the Entrepreneurship for Sustainability & Impact (ESI) Conference. Qatar University (pp. 1-10).",
       "doi": null,
       "publicationIdentifier": "https://www.researchgate.net/publication/386140858_Imposter_Syndrome_and_Entrepreneurial_Intentions_The_Influence_of_AI_Among_Female_Students_in_Tizi_Ouzou_Algeria",
       "publicationType": "conferencePaper",
@@ -958,7 +958,11 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html#explorers",
         "ar": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html#explorers"
-      }
+      },
+      "verifiedCitation": "Mekhzoumi, L., Chikh-Amnache, S., & Abdellaoui, O. (2024, November). Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
+      "citationProvenance": "Author-preferred reference, 8 December 2026; pp. 1–10 not independently verified. Official conference abstract on printed p. 43; full paper 28 pages.",
+      "authorReportedPagination": "1-10",
+      "paginationVerification": "unverified"
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
