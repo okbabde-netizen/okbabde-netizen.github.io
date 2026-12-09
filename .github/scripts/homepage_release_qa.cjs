@@ -96,6 +96,14 @@ async function isolate(context,requests){
     await p.goto(base+(ar?'publications-ar.html':'publications.html')+'?domain=AI%20%26%20machine%20learning');
     assert.deepEqual((await p.locator('.library-item:not([hidden]) h2 a').evaluateAll(a=>a.map(x=>x.getAttribute('href')))).sort(),[ar?'cryptocurrency-random-forest-ar.html':'cryptocurrency-random-forest.html',ar?'green-growth-arab-countries-ar.html':'green-growth-arab-countries.html',ar?'imposter-ai-entrepreneurial-intentions-ar.html':'imposter-ai-entrepreneurial-intentions.html',ar?'ai-us-financial-markets-random-forest-ar.html':'ai-us-financial-markets-random-forest.html'].sort());
     await p.locator('#pub-domain').selectOption('');assert.equal(await p.locator('.library-item:not([hidden])').count(),expectedPublications);
+    const readCards=()=>p.locator('.library-item:not([hidden])').evaluateAll(a=>a.map(x=>({date:x.dataset.sortDate,rank:Number(x.dataset.libraryRank),year:x.dataset.publicationDate.slice(0,4),type:x.dataset.publicationType,title:x.querySelector('h2 a').textContent.trim()})));
+    const all=await readCards();assert.equal(all.length,expectedPublications);assert.ok(all.every((x,i)=>i===0||all[i-1].date>=x.date));
+    await p.locator('#pub-year').selectOption('2026');assert.equal((await readCards()).length,3);assert.ok((await readCards()).every(x=>x.year==='2026'));
+    await p.locator('#pub-year').selectOption('2024');await p.locator('#pub-type').selectOption('conference-paper');assert.equal((await readCards()).length,2);
+    await p.locator('#pub-year').selectOption('');await p.locator('#pub-type').selectOption('');
+    await p.locator('#pub-sort').selectOption('oldest');const old=await readCards();assert.ok(old.every((x,i)=>i===0||old[i-1].date<=x.date));
+    await p.locator('#pub-sort').selectOption('title');const alpha=await readCards();assert.ok(alpha.every((x,i)=>i===0||alpha[i-1].title.localeCompare(x.title,ar?'ar':'en')<=0));
+    await p.locator('#pub-sort').selectOption('newest');assert.deepEqual(await readCards(),all);
     await p.locator('#privacy-settings').click();await p.locator('#accept-analytics').click();
     await p.waitForFunction(()=>!!document.querySelector('script[src*="googletagmanager.com/gtm.js"]'));
     assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),'granted');

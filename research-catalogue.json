@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "dateModified": "2026-12-08",
+  "version": "1.8",
+  "dateModified": "2026-12-09",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -20,6 +20,80 @@
   },
   "scope": "Selected research briefs and transcriptions of published evidence. Not a complete publication list, original datasets, independent replications or causal estimates.",
   "publications": [
+    {
+      "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
+      "citation": "Abdelaoui, O., Djouadi, I., & Rahmane, A. (2026). Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries. Economics and Business, 40, 140–155.",
+      "doi": "10.7250/eb-2026-0009",
+      "authors": [
+        "Okba Abdelaoui",
+        "Issam Djouadi",
+        "Amal Rahmane"
+      ],
+      "datePublished": "2026-12-04",
+      "official": "https://doi.org/10.7250/eb-2026-0009",
+      "publisher": "https://eb-journals.rtu.lv/eb/article/view/eb-2026-0009",
+      "brief": "https://okbabde-netizen.github.io/environmental-standards-innovation.html",
+      "fullText": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.csv",
+        "source": "Tables 1–5, pp. 146–150",
+        "records": 196
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
+      "sample": {
+        "countries": 33,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
+      },
+      "methods": [
+        "FGLS",
+        "Unconditional quantile regression"
+      ],
+      "interpretation": "In 33 OECD countries, policy stringency is positively associated with R&D spending across five unconditional quantiles under all four inference methods. Quantile-level patent associations are more sensitive to the treatment of uncertainty.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Industrial research and a leaf on a microchip; editorial illustration, not study data.",
+          "ar": "بحث صناعي ورقاقة إلكترونية تتوسطها ورقة خضراء، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html#explorers"
+      },
+      "publicationDate": "2026-12-04",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2026-12-04",
+      "librarySortDateBasis": "recorded publication date"
+    },
     {
       "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
       "titleAr": "هل يحفز الابتكار الطاقات المتجددة في الدول العربية؟ أدلة من الانحدار الكمي بطريقة العزوم",
@@ -95,7 +169,12 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html#explorers",
         "ar": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html#explorers"
-      }
+      },
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "proceedings-chapter",
+      "librarySortDate": "2026-08-11",
+      "librarySortDateBasis": "recorded publication date"
     },
     {
       "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
@@ -164,262 +243,83 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/green-growth-arab-countries.html#explorers",
         "ar": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html#explorers"
-      }
+      },
+      "publicationDate": "2026-08-11",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "proceedings-chapter",
+      "librarySortDate": "2026-08-11",
+      "librarySortDateBasis": "recorded publication date"
     },
     {
-      "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
-      "citation": "Abdelaoui, O., Djouadi, I., & Rahmane, A. (2026). Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries. Economics and Business, 40, 140–155.",
-      "doi": "10.7250/eb-2026-0009",
+      "title": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
       "authors": [
+        "Mohammed Lassoued",
+        "Nadjla Hezla",
         "Okba Abdelaoui",
         "Issam Djouadi",
-        "Amal Rahmane"
+        "Khadidja Selim"
       ],
-      "datePublished": "2026-12-04",
-      "official": "https://doi.org/10.7250/eb-2026-0009",
-      "publisher": "https://eb-journals.rtu.lv/eb/article/view/eb-2026-0009",
-      "brief": "https://okbabde-netizen.github.io/environmental-standards-innovation.html",
-      "fullText": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "doi": "10.34140/bjbv7n2-032",
+      "citation": "Lassoued, M., Hezla, N., Abdellaoui, O., Djouadi, I., & Selim, K. (2025). Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum. Brazilian Journal of Business, 7(2), e79930.",
+      "official": "https://doi.org/10.34140/bjbv7n2-032",
+      "publisher": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930",
+      "brief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html",
+      "fullText": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930/55110",
       "evidence": {
-        "json": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.csv",
-        "source": "Tables 1–5, pp. 146–150",
-        "records": 196
-      },
-      "visual": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
-      "sample": {
-        "countries": 33,
-        "period": [
-          1990,
-          2021
-        ],
-        "observations": 1056
+        "json": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.csv",
+        "source": "Tables 1–2, pp. 9–10",
+        "records": 2,
+        "importanceCsv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-importance.csv"
       },
       "methods": [
-        "FGLS",
-        "Unconditional quantile regression"
+        "Random Forest regression"
       ],
-      "interpretation": "In 33 OECD countries, policy stringency is positively associated with R&D spending across five unconditional quantiles under all four inference methods. Quantile-level patent associations are more sensitive to the treatment of uncertainty.",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Industrial research and a leaf on a microchip; editorial illustration, not study data.",
-          "ar": "بحث صناعي ورقاقة إلكترونية تتوسطها ورقة خضراء، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 419,
-          "height": 440
-        },
-        "socialImageResampled": true,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/green-innovation.webp",
-          "width": 420,
-          "height": 220,
-          "mimeType": "image/webp"
-        }
-      },
+      "visual": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
       "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-graphical-abstract-ar.svg"
+        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract-ar.svg"
       },
       "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/environmental-standards-innovation.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html#explorers"
-      }
-    },
-    {
-      "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
-      "citation": "Rahmane, A., Abdelaoui, O., & Djouadi, I. (2024). Central European Economic Journal, 11(58), 252–268.",
-      "doi": "10.2478/ceej-2024-0017",
-      "official": "https://doi.org/10.2478/ceej-2024-0017",
-      "brief": "https://okbabde-netizen.github.io/renewable-energy.html",
-      "fullText": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/renewable-energy-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/renewable-energy-evidence.csv",
-        "source": "Tables 3–7, pp.259–261",
-        "records": 192
+        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html#explorers"
       },
-      "visual": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
-      "sample": {
-        "countries": 33,
-        "period": [
-          1990,
-          2021
-        ],
-        "observations": 1056
-      },
-      "methods": [
-        "Generalized panel unconditional quantile regression"
-      ],
-      "interpretation": "Associations vary across quantiles; inference depends on the method. Quantiles are not country groups or temporal stages.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.jpg",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.jpg",
         "width": 1200,
         "height": 630,
         "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
         "alt": {
-          "en": "Wind turbines and solar panels; editorial illustration, not study data.",
-          "ar": "توربينات الرياح والألواح الشمسية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+          "en": "Illustration of Bitcoin and Ethereum tokens in front of a market screen.",
+          "ar": "مشهد تعبيري لرمزي بيتكوين وإيثريوم أمام شاشة للسوق."
         },
-        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 420,
-          "height": 440
-        },
-        "socialImageResampled": true,
+        "provenance": "AI-generated editorial illustration",
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.webp",
-          "width": 420,
-          "height": 220,
-          "mimeType": "image/webp"
-        }
-      },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
-        "ar": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/renewable-energy.html#evidence-explorer",
-        "ar": "https://okbabde-netizen.github.io/renewable-energy-ar.html#evidence-explorer"
-      }
-    },
-    {
-      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
-      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). Business Ethics and Leadership, 8(2), 49–62.",
-      "doi": "10.61093/bel.8(2).49-62.2024",
-      "official": "https://doi.org/10.61093/bel.8(2).49-62.2024",
-      "brief": "https://okbabde-netizen.github.io/corruption-economic-growth.html",
-      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/corruption-growth-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/corruption-growth-regression-diagnostics.csv",
-        "source": "Tables 1–7, pp.54–58; CSV contains Tables 6–7",
-        "regressionDiagnosticRecords": 118
-      },
-      "visual": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
-      "sample": {
-        "countries": 23,
-        "period": [
-          1996,
-          2019
-        ],
-        "descriptiveObservations": 552,
-        "observationsPerModel": 529
-      },
-      "methods": [
-        "Panel threshold estimation",
-        "Dynamic panel models"
-      ],
-      "interpretation": "The outcome is log real GDP per capita, not its annual growth rate. The reported model-2 stationary point 0.2228 and investment threshold 0.3028 are distinct; quadratic evidence is specification-sensitive. No causal inference.",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Public institution and balance scales; editorial illustration, not study data.",
-          "ar": "مؤسسة عامة وميزان يرمز للحوكمة، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated standalone editorial illustration, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 1735,
-          "height": 907
-        },
-        "socialImageResampled": false,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.webp",
+          "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.webp",
           "width": 640,
           "height": 336,
           "mimeType": "image/webp"
-        }
+        },
+        "sourceDimensions": null,
+        "socialImageResampled": null,
+        "sourceDimensionStatus": "Original master dimensions not recorded; existing JPEG and WebP derivative dimensions are verified separately. No native-resolution claim."
       },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/corruption-economic-growth.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html#explorers"
-      }
-    },
-    {
-      "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
-      "citation": "Djouadi, I., Abdellaoui, O., Madani, A., & Debbab, I. (2024). Financial Markets, Institutions and Risks, 8(2), 37–49.",
-      "doi": "10.61093/fmir.8(2).37-49.2024",
-      "authors": [
-        "Issam Djouadi",
+      "publishedAuthors": [
+        "Mohammed Lassoued",
+        "Nadjla Hezla",
         "Okba Abdellaoui",
-        "AbdelRahim Madani",
-        "Ibrahim Debbab"
+        "Issam Djouadi",
+        "Khadidja Selim"
       ],
-      "official": "https://doi.org/10.61093/fmir.8(2).37-49.2024",
-      "brief": "https://okbabde-netizen.github.io/covid-financial-markets.html",
-      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.csv",
-        "source": "Tables 1–4, pp.40–42; 33 coefficient, 8 test and 7 date records",
-        "records": 48
-      },
-      "visual": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
-      "sample": {
-        "market": "United States S&P 500",
-        "period": [
-          "2020-03-01",
-          "2022-04-14"
-        ],
-        "breaks": 7,
-        "regimes": 8,
-        "observations": null
-      },
-      "methods": [
-        "Bai–Perron least squares with multiple structural breaks"
-      ],
-      "interpretation": "Seven estimated structural breaks and eight regimes in the S&P 500 index level, 1 March 2020–14 April 2022. Health and monetary coefficients vary; no causal inference.",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Stylized financial market screens; editorial illustration, not study data.",
-          "ar": "شاشات أسواق مالية برسوم رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 419,
-          "height": 440
-        },
-        "socialImageResampled": true,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.webp",
-          "width": 420,
-          "height": 220,
-          "mimeType": "image/webp"
-        }
-      },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/covid-financial-markets.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html#explorers"
-      }
+      "articleNumber": "e79930",
+      "publicationDate": "2025-05-23",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2025-05-23",
+      "librarySortDateBasis": "recorded publication date"
     },
     {
       "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
@@ -502,375 +402,104 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/trade-facilitation-human-development.html#explorers",
         "ar": "https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html#explorers"
-      }
+      },
+      "publicationDate": "2024-12-05",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-12-05",
+      "librarySortDateBasis": "recorded publication date"
     },
     {
-      "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
-      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). SocioEconomic Challenges, 8(1), 208–218.",
-      "doi": "10.61093/sec.8(1).208-218.2024",
-      "authors": [
-        "Issam Djouadi",
-        "Ahmed Zakane",
-        "Okba Abdellaoui"
-      ],
-      "authorIdentifiers": [
-        {
-          "name": "Issam Djouadi",
-          "orcid": "https://orcid.org/0000-0001-9460-1330"
-        },
-        {
-          "name": "Ahmed Zakane",
-          "orcid": "https://orcid.org/0000-0002-0349-4259"
-        },
-        {
-          "name": "Okba Abdellaoui",
-          "orcid": "https://orcid.org/0000-0001-5367-4912"
-        }
-      ],
-      "official": "https://doi.org/10.61093/sec.8(1).208-218.2024",
-      "brief": "https://okbabde-netizen.github.io/growth-acceleration.html",
-      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/growth-acceleration-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/growth-acceleration-evidence.csv",
-        "source": "Tables 2–3, pp.214–215; 72 coefficients and 24 test statistics",
-        "records": 96
-      },
-      "visual": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
-      "sample": {
-        "countries": 23,
-        "period": [
-          1996,
-          2019
-        ],
-        "observations": null
-      },
-      "methods": [
-        "Mixed-effects Logit",
-        "Mixed-effects Probit",
-        "Mixed-effects Tobit (outcome coding not established)"
-      ],
-      "interpretation": "Resource revenues are positive and marked significant in all 12 reported fits; investment is positive in all and significant in eight binary and two Tobit fits. Regulatory quality is significant in its three included fits. Binary and censored outcomes are not directly comparable.",
-      "sourceLicense": "https://creativecommons.org/licenses/by/4.0/",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Urban and industrial development skyline; editorial illustration, not study data.",
-          "ar": "مشهد عمراني وصناعي يرمز للتنمية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 420,
-          "height": 440
-        },
-        "socialImageResampled": true,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.webp",
-          "width": 420,
-          "height": 220,
-          "mimeType": "image/webp"
-        }
-      },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/growth-acceleration.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/growth-acceleration-ar.html#explorers"
-      }
-    },
-    {
-      "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
-      "citation": "Djouadi, I., Rahmane, A., Abdelaoui, O., & Touati, H. (2024). International Journal of Professional Business Review, 9(11), e05116.",
-      "doi": "10.26668/businessreview/2024.v9i11.5116",
-      "authors": [
-        "Issam Djouadi",
-        "Amal Rahmane",
-        "Okba Abdelaoui",
-        "Hichem Touati"
-      ],
-      "authorIdentifiers": [
-        {
-          "name": "Issam Djouadi",
-          "orcid": "https://orcid.org/0000-0001-9460-1330"
-        },
-        {
-          "name": "Amal Rahmane",
-          "orcid": "https://orcid.org/0000-0003-4581-7033"
-        },
-        {
-          "name": "Okba Abdelaoui",
-          "orcid": "https://orcid.org/0000-0001-5367-4912"
-        },
-        {
-          "name": "Hichem Touati",
-          "orcid": null
-        }
-      ],
-      "official": "https://doi.org/10.26668/businessreview/2024.v9i11.5116",
-      "brief": "https://okbabde-netizen.github.io/environmental-standards-trade.html",
-      "fullText": "https://dialnet.unirioja.es/descarga/articulo/9869621.pdf",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.csv",
-        "source": "Tables 1–2, pp.9–10; 100 coefficient entries and 10 observation counts",
-        "records": 110
-      },
-      "visual": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
-      "sample": {
-        "population": "OECD",
-        "countries": null,
-        "period": [
-          1990,
-          2021
-        ],
-        "observationsPerQuantile": 1024
-      },
-      "methods": [
-        "Unconditional quantile regression",
-        "Non-robust inference",
-        "Bootstrap inference"
-      ],
-      "interpretation": "Environmental policy stringency is positive and significant at 5% or better at all five marginal quantiles in both inference methods. Environmental tax revenue is positive at Q10 and Q25; renewable energy at Q75. Point estimates are unchanged across inference methods; nine significance categories change. No causal claim.",
-      "sourceLicenseNote": "Publisher page and PDF indicate CC BY-ND 4.0; publisher boilerplate also mentions CC BY-NC. No modified article or original figures redistributed.",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Cargo shipping and an environmental symbol; editorial illustration, not study data.",
-          "ar": "شحن تجاري ورمز بيئي، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 419,
-          "height": 440
-        },
-        "socialImageResampled": true,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.webp",
-          "width": 420,
-          "height": 220,
-          "mimeType": "image/webp"
-        }
-      },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/environmental-standards-trade.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html#explorers"
-      }
-    },
-    {
-      "title": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
-      "authors": [
-        "Okba Abdelaoui",
-        "Brahim Ben Moussa",
-        "Yacine Rehouma"
-      ],
-      "citation": "Abdelaoui, O., Ben Moussa, B., & Rehouma, Y. (2024). The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression. Journal of Alafak for Economic Studies, 9(1), 225–242.",
+      "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
+      "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
+      "citation": "Abdellaoui, O., Djouadi, I., & Mekhzoumi, L. (2024, November). Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
       "doi": null,
-      "publicationIdentifier": "https://asjp.cerist.dz/en/article/255703",
-      "identifierType": "publisher URL (ASJP article 255703)",
-      "official": "https://asjp.cerist.dz/en/article/255703",
-      "brief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html",
-      "arabicBrief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html",
-      "fullText": "https://asjp.cerist.dz/en/downArticle/311/9/1/255703",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.csv",
-        "source": "Annexes 1–4, pp.241–242",
-        "records": 200
-      },
-      "visual": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
-      "sample": {
-        "countries": null,
-        "period": [
-          1990,
-          2021
-        ],
-        "observations": 1056
-      },
-      "methods": [
-        "Generalized panel unconditional quantile regression",
-        "Conventional and bootstrap inference"
-      ],
-      "interpretation": "EPS changes sign between Q25 and Q50 for both trade outcomes; tax revenue is positive at Q10 and negative at Q50–Q90 under bootstrap. No causal threshold or elasticities established.",
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
-        "alt": {
-          "en": "Illustrative container port and environmental context; not study data.",
-          "ar": "ميناء حاويات ومشهد بيئي توضيحي، لا يمثل بيانات الدراسة."
-        },
-        "provenance": "AI-generated mockup crop, 2026-12-06; not a documentary photograph; standalone high-resolution master pending.",
-        "style": "Photorealistic scientific editorial imagery",
-        "sourceDimensions": {
-          "width": 364,
-          "height": 191
-        },
-        "socialImageResampled": true,
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.webp",
-          "width": 364,
-          "height": 191,
-          "mimeType": "image/webp"
-        }
-      },
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html#explorers"
-      }
-    },
-    {
-      "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
+      "publicationIdentifier": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
+      "publicationType": "conferencePaper",
       "authors": [
-        "Ali Moustefaoui",
         "Okba Abdellaoui",
-        "Issam Djouadi"
+        "Issam Djouadi",
+        "Lotfi Mekhzoumi"
       ],
-      "citation": "Moustefaoui, A., Abdellaoui, O., & Djouadi, I. (2024). The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries. Roa Iktissadia Review, 14(1), 97–107.",
-      "doi": null,
-      "publicationIdentifier": "https://asjp.cerist.dz/en/article/256953",
-      "identifierType": "publisher URL (ASJP article 256953)",
-      "official": "https://asjp.cerist.dz/en/article/256953",
-      "brief": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html",
-      "arabicBrief": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html",
-      "fullText": "https://asjp.cerist.dz/en/downArticle/126/14/1/256953",
+      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+      "publisher": "https://qu.edu.qa/en-us/conference/esi2024/",
+      "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+      "conferenceAbstractPage": 49,
+      "brief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html",
+      "fullText": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
+      "fullTextKind": "landingPage",
+      "publicationDate": "2024-11",
+      "conferenceDates": [
+        "2024-11-23",
+        "2024-11-26"
+      ],
+      "fullPaperPages": 25,
+      "licenseStatus": "No open license verified for full paper; no PDF redistribution",
+      "visual": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
       "evidence": {
-        "json": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.csv",
-        "source": "Appendices 1–2, p.107",
-        "records": 14
+        "json": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.csv",
+        "modelsCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-models.csv",
+        "variablesCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-variables.csv",
+        "records": 78,
+        "models": 3,
+        "source": "Author-distributed full paper, Tables 1–6, pp. 9–18; Figures 2, 4, 6, pp. 14, 17, 20"
       },
-      "visual": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract.svg",
       "sample": {
-        "countries": 6,
-        "period": [
-          1996,
-          2020
-        ],
-        "observations": null
+        "observationsReported": 391,
+        "start": "2023-01-03",
+        "end": "2024-07-05",
+        "featuresPerModel": 26,
+        "aiFeatures": 20
       },
       "methods": [
-        "Bias-corrected method of moments (BC-MM)",
-        "Dynamic panel model"
+        "Random Forest Regression",
+        "Feature importance",
+        "Out-of-bag error",
+        "80/20 partition"
       ],
-      "interpretation": "Both reported dynamic models associate container traffic and GDP per capita positively with the outcome at 5%; FDI is significant only in FVA at 10%. Model labels require source-data reconciliation. Dynamic multipliers are conditional calculations, not forecasts.",
+      "interpretation": "Asset selection ranks first among the 20 AI-related features in all three forests, with overall ranks 3, 3 and 1. Reported errors and importance scores are model-relative; historical ChatGPT-series provenance and prospective validation remain necessary.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/logistics-gvc-arab-countries.jpg",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.jpg",
         "width": 1200,
         "height": 630,
         "mimeType": "image/jpeg",
-        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "purpose": "Contextual archival photograph; not observations from study",
         "alt": {
-          "en": "Illustrative container terminal and commercial ships, not study data.",
-          "ar": "مشهد تحريري توضيحي لميناء حاويات وسفن تجارية، لا يمثل بيانات الدراسة."
+          "en": "Archival photograph of the New York Stock Exchange trading floor, 1980–2006; contextual image, not observations from the study.",
+          "ar": "صورة أرشيفية لقاعة التداول في بورصة نيويورك، 1980–2006، لا تمثل مشاهدات الدراسة."
         },
-        "provenance": "AI-generated editorial contact-sheet crop; not documentary photography; standalone master pending.",
-        "style": "Photorealistic scientific editorial imagery",
+        "provenance": "Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division; New York Stock Exchange trading floor, 1980–2006; public domain; cropped and resized.",
         "sourceDimensions": {
-          "width": 848,
-          "height": 211
+          "width": 2388,
+          "height": 1598
         },
-        "socialImageResampled": true,
+        "style": "Archival documentary photography",
+        "socialImageResampled": false,
+        "source": "https://www.loc.gov/pictures/item/2011634218/",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/logistics-gvc-arab-countries.webp",
+          "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.webp",
           "width": 640,
           "height": 336,
           "mimeType": "image/webp"
         }
       },
       "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract-ar.svg"
+        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract-ar.svg"
       },
       "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html#explorers"
-      }
-    },
-    {
-      "title": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
-      "authors": [
-        "Mohammed Lassoued",
-        "Nadjla Hezla",
-        "Okba Abdelaoui",
-        "Issam Djouadi",
-        "Khadidja Selim"
-      ],
-      "doi": "10.34140/bjbv7n2-032",
-      "citation": "Lassoued, M., Hezla, N., Abdellaoui, O., Djouadi, I., & Selim, K. (2025). Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum. Brazilian Journal of Business, 7(2), e79930.",
-      "official": "https://doi.org/10.34140/bjbv7n2-032",
-      "publisher": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930",
-      "brief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html",
-      "arabicBrief": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html",
-      "fullText": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJB/article/view/79930/55110",
-      "evidence": {
-        "json": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.csv",
-        "source": "Tables 1–2, pp. 9–10",
-        "records": 2,
-        "importanceCsv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-importance.csv"
+        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html#explorers"
       },
-      "methods": [
-        "Random Forest regression"
-      ],
-      "visual": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
-      "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-graphical-abstract-ar.svg"
-      },
-      "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html#explorers"
-      },
-      "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
-        "alt": {
-          "en": "Illustration of Bitcoin and Ethereum tokens in front of a market screen.",
-          "ar": "مشهد تعبيري لرمزي بيتكوين وإيثريوم أمام شاشة للسوق."
-        },
-        "provenance": "AI-generated editorial illustration",
-        "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/cryptocurrency-random-forest.webp",
-          "width": 640,
-          "height": 336,
-          "mimeType": "image/webp"
-        },
-        "sourceDimensions": null,
-        "socialImageResampled": null,
-        "sourceDimensionStatus": "Original master dimensions not recorded; existing JPEG and WebP derivative dimensions are verified separately. No native-resolution claim."
-      },
-      "publishedAuthors": [
-        "Mohammed Lassoued",
-        "Nadjla Hezla",
-        "Okba Abdellaoui",
-        "Issam Djouadi",
-        "Khadidja Selim"
-      ],
-      "articleNumber": "e79930"
+      "publicationDatePrecision": "month",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "conference-paper",
+      "librarySortDate": "2024-11-23",
+      "librarySortDateBasis": "conference start date; publication day not established"
     },
     {
       "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
@@ -962,94 +591,573 @@
       "verifiedCitation": "Mekhzoumi, L., Chikh-Amnache, S., & Abdellaoui, O. (2024, November). Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
       "citationProvenance": "Author-preferred reference, 8 December 2026; pp. 1–10 not independently verified. Official conference abstract on printed p. 43; full paper 28 pages.",
       "authorReportedPagination": "1-10",
-      "paginationVerification": "unverified"
+      "paginationVerification": "unverified",
+      "publicationDatePrecision": "month",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "conference-paper",
+      "librarySortDate": "2024-11-23",
+      "librarySortDateBasis": "conference start date; publication day not established"
     },
     {
-      "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
-      "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
-      "citation": "Abdellaoui, O., Djouadi, I., & Mekhzoumi, L. (2024, November). Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms. Paper presented at the 7th International Conference on Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha, Qatar, 23–26 November 2024.",
-      "doi": null,
-      "publicationIdentifier": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
-      "publicationType": "conferencePaper",
+      "title": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
       "authors": [
-        "Okba Abdellaoui",
-        "Issam Djouadi",
-        "Lotfi Mekhzoumi"
+        "Okba Abdelaoui",
+        "Brahim Ben Moussa",
+        "Yacine Rehouma"
       ],
-      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
-      "publisher": "https://qu.edu.qa/en-us/conference/esi2024/",
-      "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
-      "conferenceAbstractPage": 49,
-      "brief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html",
-      "arabicBrief": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html",
-      "fullText": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
-      "fullTextKind": "landingPage",
-      "publicationDate": "2024-11",
-      "conferenceDates": [
-        "2024-11-23",
-        "2024-11-26"
-      ],
-      "fullPaperPages": 25,
-      "licenseStatus": "No open license verified for full paper; no PDF redistribution",
-      "visual": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
+      "citation": "Abdelaoui, O., Ben Moussa, B., & Rehouma, Y. (2024). The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression. Journal of Alafak for Economic Studies, 9(1), 225–242.",
+      "doi": null,
+      "publicationIdentifier": "https://asjp.cerist.dz/en/article/255703",
+      "identifierType": "publisher URL (ASJP article 255703)",
+      "official": "https://asjp.cerist.dz/en/article/255703",
+      "brief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html",
+      "fullText": "https://asjp.cerist.dz/en/downArticle/311/9/1/255703",
       "evidence": {
-        "json": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.csv",
-        "modelsCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-models.csv",
-        "variablesCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-variables.csv",
-        "records": 78,
-        "models": 3,
-        "source": "Author-distributed full paper, Tables 1–6, pp. 9–18; Figures 2, 4, 6, pp. 14, 17, 20"
+        "json": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.csv",
+        "source": "Annexes 1–4, pp.241–242",
+        "records": 200
       },
+      "visual": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
       "sample": {
-        "observationsReported": 391,
-        "start": "2023-01-03",
-        "end": "2024-07-05",
-        "featuresPerModel": 26,
-        "aiFeatures": 20
+        "countries": null,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
       },
       "methods": [
-        "Random Forest Regression",
-        "Feature importance",
-        "Out-of-bag error",
-        "80/20 partition"
+        "Generalized panel unconditional quantile regression",
+        "Conventional and bootstrap inference"
       ],
-      "interpretation": "Asset selection ranks first among the 20 AI-related features in all three forests, with overall ranks 3, 3 and 1. Reported errors and importance scores are model-relative; historical ChatGPT-series provenance and prospective validation remain necessary.",
+      "interpretation": "EPS changes sign between Q25 and Q50 for both trade outcomes; tax revenue is positive at Q10 and negative at Q50–Q90 under bootstrap. No causal threshold or elasticities established.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.jpg",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.jpg",
         "width": 1200,
         "height": 630,
         "mimeType": "image/jpeg",
-        "purpose": "Contextual archival photograph; not observations from study",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
         "alt": {
-          "en": "Archival photograph of the New York Stock Exchange trading floor, 1980–2006; contextual image, not observations from the study.",
-          "ar": "صورة أرشيفية لقاعة التداول في بورصة نيويورك، 1980–2006، لا تمثل مشاهدات الدراسة."
+          "en": "Illustrative container port and environmental context; not study data.",
+          "ar": "ميناء حاويات ومشهد بيئي توضيحي، لا يمثل بيانات الدراسة."
         },
-        "provenance": "Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division; New York Stock Exchange trading floor, 1980–2006; public domain; cropped and resized.",
+        "provenance": "AI-generated mockup crop, 2026-12-06; not a documentary photograph; standalone high-resolution master pending.",
+        "style": "Photorealistic scientific editorial imagery",
         "sourceDimensions": {
-          "width": 2388,
-          "height": 1598
+          "width": 364,
+          "height": 191
         },
-        "style": "Archival documentary photography",
-        "socialImageResampled": false,
-        "source": "https://www.loc.gov/pictures/item/2011634218/",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "socialImageResampled": true,
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/ai-us-financial-markets-random-forest.webp",
+          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-regulation-trade-flows.webp",
+          "width": 364,
+          "height": 191,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html#explorers"
+      },
+      "publicationDate": "2024-11-20",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-11-20",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
+      "citation": "Djouadi, I., Rahmane, A., Abdelaoui, O., & Touati, H. (2024). International Journal of Professional Business Review, 9(11), e05116.",
+      "doi": "10.26668/businessreview/2024.v9i11.5116",
+      "authors": [
+        "Issam Djouadi",
+        "Amal Rahmane",
+        "Okba Abdelaoui",
+        "Hichem Touati"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Issam Djouadi",
+          "orcid": "https://orcid.org/0000-0001-9460-1330"
+        },
+        {
+          "name": "Amal Rahmane",
+          "orcid": "https://orcid.org/0000-0003-4581-7033"
+        },
+        {
+          "name": "Okba Abdelaoui",
+          "orcid": "https://orcid.org/0000-0001-5367-4912"
+        },
+        {
+          "name": "Hichem Touati",
+          "orcid": null
+        }
+      ],
+      "official": "https://doi.org/10.26668/businessreview/2024.v9i11.5116",
+      "brief": "https://okbabde-netizen.github.io/environmental-standards-trade.html",
+      "fullText": "https://dialnet.unirioja.es/descarga/articulo/9869621.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.csv",
+        "source": "Tables 1–2, pp.9–10; 100 coefficient entries and 10 observation counts",
+        "records": 110
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
+      "sample": {
+        "population": "OECD",
+        "countries": null,
+        "period": [
+          1990,
+          2021
+        ],
+        "observationsPerQuantile": 1024
+      },
+      "methods": [
+        "Unconditional quantile regression",
+        "Non-robust inference",
+        "Bootstrap inference"
+      ],
+      "interpretation": "Environmental policy stringency is positive and significant at 5% or better at all five marginal quantiles in both inference methods. Environmental tax revenue is positive at Q10 and Q25; renewable energy at Q75. Point estimates are unchanged across inference methods; nine significance categories change. No causal claim.",
+      "sourceLicenseNote": "Publisher page and PDF indicate CC BY-ND 4.0; publisher boilerplate also mentions CC BY-NC. No modified article or original figures redistributed.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Cargo shipping and an environmental symbol; editorial illustration, not study data.",
+          "ar": "شحن تجاري ورمز بيئي، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-trade.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-standards-trade.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html#explorers"
+      },
+      "publicationDate": "2024-11-18",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-11-18",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
+      "authors": [
+        "Ali Moustefaoui",
+        "Okba Abdellaoui",
+        "Issam Djouadi"
+      ],
+      "citation": "Moustefaoui, A., Abdellaoui, O., & Djouadi, I. (2024). The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries. Roa Iktissadia Review, 14(1), 97–107.",
+      "doi": null,
+      "publicationIdentifier": "https://asjp.cerist.dz/en/article/256953",
+      "identifierType": "publisher URL (ASJP article 256953)",
+      "official": "https://asjp.cerist.dz/en/article/256953",
+      "brief": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html",
+      "fullText": "https://asjp.cerist.dz/en/downArticle/126/14/1/256953",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.csv",
+        "source": "Appendices 1–2, p.107",
+        "records": 14
+      },
+      "visual": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract.svg",
+      "sample": {
+        "countries": 6,
+        "period": [
+          1996,
+          2020
+        ],
+        "observations": null
+      },
+      "methods": [
+        "Bias-corrected method of moments (BC-MM)",
+        "Dynamic panel model"
+      ],
+      "interpretation": "Both reported dynamic models associate container traffic and GDP per capita positively with the outcome at 5%; FDI is significant only in FVA at 10%. Model labels require source-data reconciliation. Dynamic multipliers are conditional calculations, not forecasts.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/logistics-gvc-arab-countries.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Illustrative container terminal and commercial ships, not study data.",
+          "ar": "مشهد تحريري توضيحي لميناء حاويات وسفن تجارية، لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated editorial contact-sheet crop; not documentary photography; standalone master pending.",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 848,
+          "height": 211
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/logistics-gvc-arab-countries.webp",
           "width": 640,
           "height": 336,
           "mimeType": "image/webp"
         }
       },
       "graphicalAbstract": {
-        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract.svg",
-        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-graphical-abstract-ar.svg"
+        "en": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-graphical-abstract-ar.svg"
       },
       "interactiveEvidence": {
-        "en": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html#explorers",
-        "ar": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html#explorers"
-      }
+        "en": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html#explorers"
+      },
+      "publicationDate": "2024-07-19",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-07-19",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
+      "citation": "Djouadi, I., Abdellaoui, O., Madani, A., & Debbab, I. (2024). Financial Markets, Institutions and Risks, 8(2), 37–49.",
+      "doi": "10.61093/fmir.8(2).37-49.2024",
+      "authors": [
+        "Issam Djouadi",
+        "Okba Abdellaoui",
+        "AbdelRahim Madani",
+        "Ibrahim Debbab"
+      ],
+      "official": "https://doi.org/10.61093/fmir.8(2).37-49.2024",
+      "brief": "https://okbabde-netizen.github.io/covid-financial-markets.html",
+      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.csv",
+        "source": "Tables 1–4, pp.40–42; 33 coefficient, 8 test and 7 date records",
+        "records": 48
+      },
+      "visual": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
+      "sample": {
+        "market": "United States S&P 500",
+        "period": [
+          "2020-03-01",
+          "2022-04-14"
+        ],
+        "breaks": 7,
+        "regimes": 8,
+        "observations": null
+      },
+      "methods": [
+        "Bai–Perron least squares with multiple structural breaks"
+      ],
+      "interpretation": "Seven estimated structural breaks and eight regimes in the S&P 500 index level, 1 March 2020–14 April 2022. Health and monetary coefficients vary; no causal inference.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Stylized financial market screens; editorial illustration, not study data.",
+          "ar": "شاشات أسواق مالية برسوم رمزية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 419,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/financial-markets.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/covid-financial-markets.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html#explorers"
+      },
+      "publicationDate": "2024-07-05",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-07-05",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). Business Ethics and Leadership, 8(2), 49–62.",
+      "doi": "10.61093/bel.8(2).49-62.2024",
+      "official": "https://doi.org/10.61093/bel.8(2).49-62.2024",
+      "brief": "https://okbabde-netizen.github.io/corruption-economic-growth.html",
+      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/corruption-growth-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/corruption-growth-regression-diagnostics.csv",
+        "source": "Tables 1–7, pp.54–58; CSV contains Tables 6–7",
+        "regressionDiagnosticRecords": 118
+      },
+      "visual": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
+      "sample": {
+        "countries": 23,
+        "period": [
+          1996,
+          2019
+        ],
+        "descriptiveObservations": 552,
+        "observationsPerModel": 529
+      },
+      "methods": [
+        "Panel threshold estimation",
+        "Dynamic panel models"
+      ],
+      "interpretation": "The outcome is log real GDP per capita, not its annual growth rate. The reported model-2 stationary point 0.2228 and investment threshold 0.3028 are distinct; quadratic evidence is specification-sensitive. No causal inference.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Public institution and balance scales; editorial illustration, not study data.",
+          "ar": "مؤسسة عامة وميزان يرمز للحوكمة، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated standalone editorial illustration, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 1735,
+          "height": 907
+        },
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/corruption-growth.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/corruption-growth-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/corruption-economic-growth.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html#explorers"
+      },
+      "publicationDate": "2024-07-03",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-07-03",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "citation": "Rahmane, A., Abdelaoui, O., & Djouadi, I. (2024). Central European Economic Journal, 11(58), 252–268.",
+      "doi": "10.2478/ceej-2024-0017",
+      "official": "https://doi.org/10.2478/ceej-2024-0017",
+      "brief": "https://okbabde-netizen.github.io/renewable-energy.html",
+      "fullText": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/renewable-energy-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/renewable-energy-evidence.csv",
+        "source": "Tables 3–7, pp.259–261",
+        "records": 192
+      },
+      "visual": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
+      "sample": {
+        "countries": 33,
+        "period": [
+          1990,
+          2021
+        ],
+        "observations": 1056
+      },
+      "methods": [
+        "Generalized panel unconditional quantile regression"
+      ],
+      "interpretation": "Associations vary across quantiles; inference depends on the method. Quantiles are not country groups or temporal stages.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Wind turbines and solar panels; editorial illustration, not study data.",
+          "ar": "توربينات الرياح والألواح الشمسية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 420,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/renewable-energy.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-v3.svg",
+        "ar": "https://okbabde-netizen.github.io/renewable-energy-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/renewable-energy.html#evidence-explorer",
+        "ar": "https://okbabde-netizen.github.io/renewable-energy-ar.html#evidence-explorer"
+      },
+      "publicationDate": "2024-06-20",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-06-20",
+      "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
+      "citation": "Djouadi, I., Zakane, A., & Abdellaoui, O. (2024). SocioEconomic Challenges, 8(1), 208–218.",
+      "doi": "10.61093/sec.8(1).208-218.2024",
+      "authors": [
+        "Issam Djouadi",
+        "Ahmed Zakane",
+        "Okba Abdellaoui"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Issam Djouadi",
+          "orcid": "https://orcid.org/0000-0001-9460-1330"
+        },
+        {
+          "name": "Ahmed Zakane",
+          "orcid": "https://orcid.org/0000-0002-0349-4259"
+        },
+        {
+          "name": "Okba Abdellaoui",
+          "orcid": "https://orcid.org/0000-0001-5367-4912"
+        }
+      ],
+      "official": "https://doi.org/10.61093/sec.8(1).208-218.2024",
+      "brief": "https://okbabde-netizen.github.io/growth-acceleration.html",
+      "fullText": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/growth-acceleration-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/growth-acceleration-evidence.csv",
+        "source": "Tables 2–3, pp.214–215; 72 coefficients and 24 test statistics",
+        "records": 96
+      },
+      "visual": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
+      "sample": {
+        "countries": 23,
+        "period": [
+          1996,
+          2019
+        ],
+        "observations": null
+      },
+      "methods": [
+        "Mixed-effects Logit",
+        "Mixed-effects Probit",
+        "Mixed-effects Tobit (outcome coding not established)"
+      ],
+      "interpretation": "Resource revenues are positive and marked significant in all 12 reported fits; investment is positive in all and significant in eight binary and two Tobit fits. Regulatory quality is significant in its three included fits. Binary and censored outcomes are not directly comparable.",
+      "sourceLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Editorial discovery and social sharing; illustrative, not empirical data",
+        "alt": {
+          "en": "Urban and industrial development skyline; editorial illustration, not study data.",
+          "ar": "مشهد عمراني وصناعي يرمز للتنمية، رسم تحريري توضيحي لا يمثل بيانات الدراسة."
+        },
+        "provenance": "AI-generated contact-sheet crop, 2026-12-06; not a documentary photograph",
+        "style": "Photorealistic scientific editorial imagery",
+        "sourceDimensions": {
+          "width": 420,
+          "height": 440
+        },
+        "socialImageResampled": true,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/growth-acceleration.webp",
+          "width": 420,
+          "height": 220,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/growth-acceleration-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/growth-acceleration.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/growth-acceleration-ar.html#explorers"
+      },
+      "publicationDate": "2024-04-02",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing research-page citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2024-04-02",
+      "librarySortDateBasis": "recorded publication date"
     }
   ],
-  "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md"
+  "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",
+  "libraryPresentationPolicy": {
+    "defaultOrder": "reverse chronological by original publication date; conference date as explicitly labelled fallback for conference papers with month-level publication dates",
+    "ties": "English title ascending for identical date keys, shared across language versions",
+    "filters": [
+      "research domain",
+      "publication year",
+      "publication type"
+    ],
+    "sortOptions": [
+      "newest",
+      "oldest",
+      "title"
+    ],
+    "featuredHomepage": {
+      "mode": "editorial selection, independent of library chronology",
+      "current": "green-growth-arab-countries.html",
+      "criteria": [
+        "scientific importance",
+        "topical relevance and period",
+        "indexing/classification where verified",
+        "owner's dissemination priorities"
+      ],
+      "changeAuthority": "site owner",
+      "automaticRotation": false
+    },
+    "dateCaveat": "Dates are taken from existing citation metadata; conference start dates are ordering proxies, not asserted publication days."
+  }
 }
