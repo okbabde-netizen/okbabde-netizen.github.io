@@ -4,7 +4,7 @@ code,en,ar,source,unit
 "GVC","Overall participation","المشاركة الكلية","UNCTAD–Eora (Appendix 1)","study linkage; denominator and actual extraction require original series"
 "ECI","Economic complexity","التعقيد الاقتصادي","OEC / Harvard Atlas / OWID (Appendix 1)","index; series version not specified"
 "GDP","GDP per capita","نصيب الفرد من الناتج المحلي الإجمالي","Source not specified in Appendix 1","per capita GDP; price basis and currency unspecified"
-"GS","Government spending","الإنفاق الحكومي","Heritage Foundation (Appendix 1)","government expenditure as share of GDP (Appendix 1)"
+"GS","Government spending","الإنفاق الحكومي","Heritage Foundation (Appendix 1)","Expenditure/GDP per Appendix 1; distinguish from Heritage spending score; actual series requires confirmation"
 "TF","Trade freedom","حرية التجارة","Heritage Foundation (Appendix 1)","index 0–100 (Appendix 1)"
 "FF","Financial freedom","الحرية المالية","Heritage Foundation (Appendix 1)","index 0–100 (Appendix 1)"
 "EF","Economic freedom","الحرية الاقتصادية","Heritage Foundation (Appendix 1)","index 0–100 (Appendix 1)"

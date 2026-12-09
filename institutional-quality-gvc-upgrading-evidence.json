@@ -162,7 +162,7 @@
       "en": "Government spending",
       "ar": "الإنفاق الحكومي",
       "source": "Heritage Foundation (Appendix 1)",
-      "unit": "government expenditure as share of GDP (Appendix 1)"
+      "unit": "Expenditure/GDP per Appendix 1; distinguish from Heritage spending score; actual series requires confirmation"
     },
     {
       "code": "TF",
@@ -878,6 +878,7 @@
     "DVA and FVA are study labels; standard UNCTAD–Eora definitions: backward FVA, forward DVX. Actual series mapping is not established without estimation data.",
     "GVC regulatory quality coefficient 0.4250779, not 0.336 as in paragraph 4.3. GDP per capita ECI p=0.794; public spending p=0.009. Rule of law significant at 5% only in forward model.",
     "A 3.5 shift before logarithms for negative-valued variables is described on p.173; exact series-level transformations must be confirmed for replication. Shifted-log elasticities are not ordinary elasticities of original indices.",
-    "Dynamic responses are derived conditional point estimates, not new empirical estimates or forecasts. Covariance of rho and beta unavailable; no long-run CI or joint tests."
+    "Dynamic responses are derived conditional point estimates, not new empirical estimates or forecasts. Covariance of rho and beta unavailable; no long-run CI or joint tests.",
+    "Higher WGI estimates indicate better governance. Appendix 1 defines government spending as expenditure/GDP; Heritage also publishes a nonlinear spending score, so confirm the actual extracted series before interpreting spending-level effects. Conventional trade ECI differs from technology/research or multidimensional complexity; the exact vintage is unspecified."
   ]
 }
