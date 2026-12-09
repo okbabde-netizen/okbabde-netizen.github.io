@@ -88,6 +88,7 @@ async function isolate(context,requests){
     await p.locator('#pub-search').fill(ar?'النمو الأخضر':'Green Growth');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('255703');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
     await p.locator('#pub-search').fill('256953');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);
+    await p.locator('#pub-search').fill('305150');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);assert.equal(await p.locator('.library-item:not([hidden]) h2 a').getAttribute('href'),ar?'institutional-quality-gvc-upgrading-ar.html':'institutional-quality-gvc-upgrading.html');
     await p.locator('#pub-search').fill('386091464');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);assert.equal(await p.locator('.library-item:not([hidden]) h2 a').getAttribute('href'),ar?'ai-us-financial-markets-random-forest-ar.html':'ai-us-financial-markets-random-forest.html');
     await p.locator('#pub-search').fill('386140858');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);assert.equal(await p.locator('.library-item:not([hidden]) h2 a').getAttribute('href'),ar?'imposter-ai-entrepreneurial-intentions-ar.html':'imposter-ai-entrepreneurial-intentions.html');
     await p.locator('#pub-search').fill('10.2991/978-94-6239-743-9_8');assert.equal(await p.locator('.library-item:not([hidden])').count(),1);assert.equal(await p.locator('.library-item:not([hidden]) h2 a').getAttribute('href'),ar?'innovation-renewable-energy-mmqr-ar.html':'innovation-renewable-energy-mmqr.html');
@@ -98,7 +99,7 @@ async function isolate(context,requests){
     await p.locator('#pub-domain').selectOption('');assert.equal(await p.locator('.library-item:not([hidden])').count(),expectedPublications);
     const readCards=()=>p.locator('.library-item:not([hidden])').evaluateAll(a=>a.map(x=>({date:x.dataset.sortDate,rank:Number(x.dataset.libraryRank),year:x.dataset.publicationDate.slice(0,4),type:x.dataset.publicationType,title:x.querySelector('h2 a').textContent.trim()})));
     const all=await readCards();assert.equal(all.length,expectedPublications);assert.ok(all.every((x,i)=>i===0||all[i-1].date>=x.date));
-    await p.locator('#pub-year').selectOption('2026');assert.equal((await readCards()).length,3);assert.ok((await readCards()).every(x=>x.year==='2026'));
+    await p.locator('#pub-year').selectOption('2026');assert.equal((await readCards()).length,JSON.parse(fs.readFileSync('research-catalogue.json','utf8')).publications.filter(x=>x.publicationDate.startsWith('2026')).length);assert.ok((await readCards()).every(x=>x.year==='2026'));
     await p.locator('#pub-year').selectOption('2024');await p.locator('#pub-type').selectOption('conference-paper');assert.equal((await readCards()).length,2);
     await p.locator('#pub-year').selectOption('');await p.locator('#pub-type').selectOption('');
     await p.locator('#pub-sort').selectOption('oldest');const old=await readCards();assert.ok(old.every((x,i)=>i===0||old[i-1].date<=x.date));
