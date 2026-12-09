@@ -1,0 +1,79 @@
+name: Verify deployed financial markets research
+on:
+  push:
+    branches: [research/ai-us-financial-markets-random-forest]
+    paths: ['.github/workflows/rf-live-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: '3b2cde526a9822b1c791acb06a5dbc0357f49356'
+      - name: Verify public HTTP and released bytes
+        run: |
+          python3 - <<'PY'
+          import urllib.request,pathlib,hashlib,time
+          root='https://okbabde-netizen.github.io/'
+          slug='ai-us-financial-markets-random-forest'
+          files=[slug+'.html',slug+'-ar.html',slug+'.js',slug+'-evidence.json',slug+'-evidence.csv',slug+'-models.csv',slug+'-variables.csv',slug+'.bib',slug+'-graphical-abstract.svg',slug+'-graphical-abstract-ar.svg','assets/editorial/'+slug+'.jpg','assets/editorial/'+slug+'.webp','index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html','research-catalogue.json','research-feed.xml','sitemap.xml']
+          for f in files:
+              expected=pathlib.Path(f).read_bytes()
+              req=urllib.request.Request(root+f,headers={'User-Agent':'AcademicWebsiteLiveQA/1.0','Cache-Control':'no-cache'})
+              for attempt in range(12):
+                  try:
+                      with urllib.request.urlopen(req,timeout=20) as r:
+                          data=r.read()
+                          assert r.status==200 and data==expected,(f,r.status,'deployment mismatch')
+                      break
+                  except Exception:
+                      if attempt==11: raise
+                      time.sleep(5)
+              print('HTTP 200',f,len(data),hashlib.sha256(data).hexdigest()[:16])
+          PY
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - name: Live browser verification
+        run: |
+          mkdir -p live-rf
+          node <<'JS'
+          const {chromium}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright'),assert=require('node:assert/strict'),fs=require('fs');
+          const root='https://okbabde-netizen.github.io/',slug='ai-us-financial-markets-random-forest',d=JSON.parse(fs.readFileSync(slug+'-evidence.json','utf8'));
+          (async()=>{const browser=await chromium.launch();try{
+          for(const lang of ['en','ar'])for(const width of [390,768,1440]){
+            const context=await browser.newContext({viewport:{width,height:950}});
+            await context.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+            const p=await context.newPage(),errors=[],bad=[];
+            p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.url().startsWith(root)&&r.status()>=400)bad.push(r.url())});
+            const suffix=lang==='ar'?'-ar':'';
+            assert.equal((await p.goto(root+slug+suffix+'.html')).status(),200);
+            await p.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('details').forEach(x=>x.open=true)});
+            await p.selectOption('#rf-market','NASDAQ');await p.selectOption('#rf-group','ai');await p.selectOption('#rf-top','26');
+            assert.equal(await p.locator('#rf-ranking tbody tr').count(),20);
+            assert.ok((await p.locator('#rf-ranking tbody tr').first().textContent()).includes('LAS'));
+            await p.selectOption('#rf-feature','LAS');const c=await p.locator('#rf-comparison').textContent();assert.ok(c.includes('0.8594921')&&c.includes('0.8702279'));
+            await p.selectOption('#rf-metric','RMSE');const e=await p.locator('#rf-errors').textContent();assert.ok(d.models.every(m=>e.includes(m.RMSE)));
+            await p.selectOption('#rf-share-market','NASDAQ');const s=await p.locator('#rf-share').textContent();assert.ok(d.derivedGroupShares.filter(r=>r.market==='NASDAQ').every(r=>s.includes((r.share*100).toFixed(2)+'%')));
+            const geo=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth,dir:document.documentElement.dir,fonts:[...document.fonts].map(f=>[f.family,f.status])}));
+            assert.ok(geo.s<=width+1);assert.equal(geo.dir,lang==='ar'?'rtl':'ltr');
+            if(lang==='ar')assert.ok(geo.fonts.filter(f=>f[1]==='loaded').length>=2);
+            assert.ok(await p.locator('main img').first().evaluate(async i=>{await i.decode();return i.naturalWidth>0}));
+            assert.ok(await p.locator('a[href="'+slug+(lang==='ar'?'':'-ar')+'.html"]').count()>0);
+            const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations;
+            assert.deepEqual(errors,[]);assert.deepEqual(bad,[]);assert.equal(axe.length,0);
+            await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'live-rf/'+lang+'-'+width+'.png'});
+            console.log('LIVE PASS',JSON.stringify({lang,width,geo,axe:axe.length,errors,bad}));
+            await context.close();
+          }}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-rf-verification
+          path: live-rf
+          retention-days: 30
