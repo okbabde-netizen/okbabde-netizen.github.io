@@ -1,0 +1,83 @@
+name: Verify published institutional quality GVC research
+on:
+  push:
+    branches: [research/institutional-quality-gvc-upgrading]
+    paths: ['.github/workflows/iq-live-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 'b6c1d49ce1da17a83ec2739bc8cd3957cadcc963'
+      - name: Verify public resources and released bytes
+        run: |
+          python3 - <<'PY'
+          import urllib.request,pathlib,time,hashlib
+          root='https://okbabde-netizen.github.io/'
+          slug='institutional-quality-gvc-upgrading'
+          files=[slug+'.html',slug+'-ar.html',slug+'.js',slug+'-evidence.json',slug+'-evidence.csv',slug+'-variables.csv',slug+'-dynamics.csv',slug+'.bib',slug+'-graphical-abstract.svg',slug+'-graphical-abstract-ar.svg','assets/editorial/'+slug+'.jpg','assets/editorial/'+slug+'.webp','index.html','ar.html','publications.html','publications-ar.html','research-resources.html','research-resources-ar.html','research-catalogue.json','research-feed.xml','sitemap.xml']
+          for f in files:
+              req=urllib.request.Request(root+f,headers={'Cache-Control':'no-cache','User-Agent':'AcademicWebsiteLiveQA/1.0'})
+              for attempt in range(12):
+                  try:
+                      with urllib.request.urlopen(req,timeout=20) as r:
+                          data=r.read()
+                          assert r.status==200 and data==pathlib.Path(f).read_bytes(),f
+                      break
+                  except Exception:
+                      if attempt==11: raise
+                      time.sleep(5)
+              print('HTTP 200 exact match',f,hashlib.sha256(data).hexdigest()[:16])
+          PY
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - name: Live bilingual browser and library verification
+        run: |
+          mkdir -p live-iq
+          node <<'JS'
+          const {chromium}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright'),assert=require('node:assert/strict'),fs=require('fs');
+          const root='https://okbabde-netizen.github.io/',slug='institutional-quality-gvc-upgrading',d=JSON.parse(fs.readFileSync(slug+'-evidence.json','utf8')),cat=JSON.parse(fs.readFileSync('research-catalogue.json','utf8')),r=(m,v)=>d.records.find(x=>x.model===m&&x.variable===v);
+          (async()=>{const browser=await chromium.launch();try{
+          for(const lang of ['en','ar'])for(const width of [390,768,1440]){
+            const ar=lang==='ar',suffix=ar?'-ar':'',context=await browser.newContext({viewport:{width,height:950}});
+            await context.route('**/*',x=>x.request().url().startsWith(root)?x.continue():x.abort());
+            const p=await context.newPage(),errors=[],bad=[];
+            p.on('pageerror',e=>errors.push(e.message));p.on('response',x=>{if(x.url().startsWith(root)&&x.status()>=400)bad.push(x.url())});
+            assert.equal((await p.goto(root+slug+suffix+'.html')).status(),200);
+            await p.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('details').forEach(x=>x.open=true)});
+            await p.selectOption('#iq-model','GVC');await p.selectOption('#iq-alpha','.05');
+            assert.equal(await p.locator('#iq-coeff tbody tr').count(),12);
+            assert.ok((await p.locator('#iq-coeff').textContent()).includes('0.4250779'));
+            await p.selectOption('#iq-variable','RQ');assert.ok(d.models.every(m=>true));const cross=await p.locator('#iq-cross').textContent();assert.ok(d.models.every(m=>cross.includes(r(m.code,'RQ').beta)));
+            await p.selectOption('#iq-dmodel','GVC');await p.selectOption('#iq-dvar','RQ');await p.selectOption('#iq-shock','permanent');await p.selectOption('#iq-horizon','20');
+            const b=+r('GVC','RQ').beta,rho=+r('GVC','L1').beta,expected=b*(1-rho**21)/(1-rho);
+            assert.ok((await p.locator('#iq-response tbody tr').last().textContent()).includes(expected.toFixed(6)));assert.equal(await p.locator('#iq-response svg').count(),1);
+            await p.selectOption('#iq-smodel','ECI');await p.selectOption('#iq-svar','RQ');await p.locator('#iq-level').evaluate(e=>{e.value='0';e.dispatchEvent(new Event('input',{bubbles:true}))});
+            assert.ok((await p.locator('#iq-shift').textContent()).includes((+r('ECI','RQ').beta/3.5).toFixed(6)));
+            const geo=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth,dir:document.documentElement.dir,fonts:[...document.fonts].map(f=>[f.family,f.status])}));
+            assert.ok(geo.s<=width+1);assert.equal(geo.dir,ar?'rtl':'ltr');if(ar)assert.ok(geo.fonts.filter(f=>f[1]==='loaded').length>=2);
+            assert.ok(await p.locator('main img').first().evaluate(async i=>{await i.decode();return i.naturalWidth>0}));
+            assert.ok(await p.locator('a[href="https://asjp.cerist.dz/en/downArticle/462/10/2/305150"]').count()>0);
+            const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations;assert.equal(axe.length,0);
+            await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'live-iq/'+lang+'-'+width+'.png'});
+            await p.goto(root+'publications'+suffix+'.html');const links=await p.locator('.library-item h2 a').evaluateAll(a=>a.map(x=>x.getAttribute('href')));assert.equal(links.length,15);assert.equal(links[1],slug+suffix+'.html');
+            const dates=await p.locator('.library-item').evaluateAll(a=>a.map(x=>x.dataset.sortDate));assert.ok(dates.every((x,i)=>!i||dates[i-1]>=x));
+            await p.selectOption('#pub-year','2026');assert.equal(await p.locator('.library-item:not([hidden])').count(),4);
+            await p.goto(root+(ar?'ar.html':'index.html'));assert.ok((await p.locator('#publications .feature-copy h3 a').getAttribute('href')).startsWith('green-growth-arab-countries'));
+            assert.deepEqual(errors,[]);assert.deepEqual(bad,[]);
+            console.log('LIVE PASS',JSON.stringify({lang,width,geo,axe:axe.length,errors,bad,library:links.length,rank:2,featured:'Green Growth'}));
+            await context.close();
+          }}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-institutional-gvc-verification
+          path: live-iq
+          retention-days: 30
