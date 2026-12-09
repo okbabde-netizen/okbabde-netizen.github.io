@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "dateModified": "2026-12-09",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -93,6 +93,87 @@
       "libraryType": "journal-article",
       "librarySortDate": "2026-12-04",
       "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "Institutional quality, GVC participation, and upgrading: Evidence from Arab countries using bias-corrected method of moments (1996–2020)",
+      "titleAr": "تأثير جودة المؤسسات على المشاركة والارتقاء في سلاسل القيمة العالمية: دليل تجريبي من الدول العربية باستخدام طريقة اللحظات المصححة للانحياز (1996–2020)",
+      "authors": [
+        "Abdelmalek Bahi",
+        "Okba Abdellaoui",
+        "Issam Djouadi",
+        "Hichem Gharbi"
+      ],
+      "citation": "Bahi, A., Abdellaoui, O., Djouadi, I., & Gharbi, H. (2026). Institutional quality, GVC participation, and upgrading: Evidence from Arab countries using bias-corrected method of moments (1996–2020). El-Acil Journal for Economic and Administrative Research, 10(2), 168–185.",
+      "doi": null,
+      "publicationIdentifier": "https://asjp.cerist.dz/en/article/305150",
+      "identifierType": "publisher URL (ASJP article 305150)",
+      "official": "https://asjp.cerist.dz/en/article/305150",
+      "brief": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html",
+      "fullText": "https://asjp.cerist.dz/en/downArticle/462/10/2/305150",
+      "publicationDate": "2026-10-31",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Publisher ASJP and original PDF p.168",
+      "libraryType": "journal-article",
+      "librarySortDate": "2026-10-31",
+      "librarySortDateBasis": "recorded publication date",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-evidence.csv",
+        "variablesCsv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-variables.csv",
+        "dynamicsCsv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-dynamics.csv",
+        "source": "Table 1 p.174 and Appendices 1–5 pp.183–185",
+        "records": 48
+      },
+      "visual": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-graphical-abstract.svg",
+      "sample": {
+        "countries": 6,
+        "period": [
+          1996,
+          2020
+        ],
+        "observations": null,
+        "maximumCountryYears": 150
+      },
+      "methods": [
+        "Bias-corrected method of moments (BC-MM)",
+        "Dynamic panel model"
+      ],
+      "interpretation": "Regulatory quality is positively associated with all three participation measures; government spending is the only significant contemporaneous regressor in the ECI equation at 5%. Dynamic multipliers are conditional point responses, not new estimates.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/institutional-quality-gvc-upgrading.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual editorial photograph, not observations from the study",
+        "alt": {
+          "en": "Containers and cranes at Casablanca port, Morocco (2020); contextual photograph, not study data.",
+          "ar": "حاويات ورافعات في ميناء الدار البيضاء بالمغرب (2020)، صورة سياقية لا تمثل بيانات الدراسة."
+        },
+        "provenance": "Farid mernissi, Wikimedia Commons, 19 November 2020; CC BY-SA 4.0; cropped and resized under same license.",
+        "source": "https://commons.wikimedia.org/wiki/File:Des_conteneurs_et_des_portiques.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "style": "Documentary photography",
+        "sourceDimensions": {
+          "width": 4160,
+          "height": 3120
+        },
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/institutional-quality-gvc-upgrading.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        }
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html#explorers"
+      }
     },
     {
       "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
