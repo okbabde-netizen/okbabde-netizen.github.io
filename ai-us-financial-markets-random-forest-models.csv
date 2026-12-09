@@ -1,0 +1,4 @@
+market,RMSE,MAE,OOB,iterations,features,observations,table,page,MAE_header_as_printed
+"DJIA","0.011182","0.008727","0.018549","500","26","391","2","11","THERE ARE"
+"S&P 500","0.01594","0.01216","0.027576","500","26","391","4","14","THERE ARE"
+"NASDAQ","0.02163","0.016196","0.037105","500","26","391","5","17","THERE ARE"

@@ -1,0 +1,1053 @@
+{
+  "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
+  "source": {
+    "fullPaper": "https://www.researchgate.net/publication/386091464_Artificial_Intelligence_and_Financial_Markets_Performance_Empirical_Evidence_of_ChatGPT%27s_Effects_on_the_Performance_of_US_Financial_Markets_Using_Machine_Learning_Algorithms",
+    "conferenceAbstract": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+    "version": "25-page author-distributed conference paper, November 2024",
+    "rights": "Aggregate numbers and authorial research synthesis; no underlying data or original PDF redistributed."
+  },
+  "sample": {
+    "start": "2023-01-03",
+    "end": "2024-07-05",
+    "observationsReported": 391,
+    "trainShare": 0.8,
+    "testShare": 0.2,
+    "transformation": "Natural logarithms of all variables as reported",
+    "missing": "Arithmetic mean substitution as reported",
+    "splitChronology": "Not specified",
+    "software": "Stata 17.0",
+    "method": "Random forest regression"
+  },
+  "variables": [
+    {
+      "code": "LDWJ",
+      "en": "Dow Jones index",
+      "ar": "مؤشر داو جونز",
+      "group": "market",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 9
+    },
+    {
+      "code": "LSP",
+      "en": "S&P 500 index",
+      "ar": "مؤشر ستاندرد آند بورز 500",
+      "group": "market",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 9
+    },
+    {
+      "code": "LNAS",
+      "en": "NASDAQ index",
+      "ar": "مؤشر ناسداك",
+      "group": "market",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 9
+    },
+    {
+      "code": "LAS",
+      "en": "Asset selection: number of responses to asset-selection queries",
+      "ar": "اختيار الأصول: عدد الإجابات عن استفسارات اختيار الأصول",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "QARSMA",
+      "en": "Stock market analysis accuracy",
+      "ar": "دقة تحليل سوق الأسهم",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "QARPF",
+      "en": "Personal finance analysis accuracy",
+      "ar": "دقة تحليل المالية الشخصية",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "QARBF",
+      "en": "Business finance analysis accuracy",
+      "ar": "دقة تحليل مالية الأعمال",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "QAREA",
+      "en": "Economic analysis accuracy",
+      "ar": "دقة التحليل الاقتصادي",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LAFRS",
+      "en": "Sentiment analysis of financial reports",
+      "ar": "دقة تحليل مشاعر التقارير المالية",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LACCS",
+      "en": "Sentiment analysis of conference calls",
+      "ar": "دقة تحليل مشاعر المكالمات الجماعية",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LAARS",
+      "en": "Sentiment analysis of analyst reports",
+      "ar": "دقة تحليل مشاعر تقارير المحللين",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LFFDA",
+      "en": "Financial fraud detection accuracy",
+      "ar": "دقة كشف الاحتيال المالي",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LSPPA",
+      "en": "Stock price prediction accuracy",
+      "ar": "دقة التنبؤ بأسعار الأسهم",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 9
+    },
+    {
+      "code": "LUCEA",
+      "en": "Analysis of unusual executive communication",
+      "ar": "دقة تحليل اتصالات المديرين التنفيذيين غير المعتادة",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LUCFAA",
+      "en": "Analysis of unusual analyst communication",
+      "ar": "دقة تحليل اتصالات المحللين الماليين غير المعتادة",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LUCA",
+      "en": "Analysis of unusual content",
+      "ar": "دقة تحليل المحتويات غير المعتادة",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LTDA",
+      "en": "Analysis of technical difficulties",
+      "ar": "دقة تحليل الصعوبات التقنية",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LRU",
+      "en": "Registered users",
+      "ar": "المستخدمون المسجلون",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LS",
+      "en": "Subscribers",
+      "ar": "المشتركون",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LV",
+      "en": "Visitors",
+      "ar": "الزوار",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LCUCG",
+      "en": "Financial companies using ChatGPT",
+      "ar": "الشركات المالية المستخدمة لـ ChatGPT",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LQAD",
+      "en": "Daily questions",
+      "ar": "الأسئلة اليومية",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LATS",
+      "en": "Average time spent (minutes)",
+      "ar": "متوسط مدة الاستخدام (دقائق)",
+      "group": "ai",
+      "source": "ChatGPT (July 05 version), as cited in Table 1; underlying series not independently verified",
+      "page": 10
+    },
+    {
+      "code": "LINTERSET",
+      "en": "Real interest rate",
+      "ar": "معدل الفائدة الحقيقي",
+      "group": "macro",
+      "source": "U.S. Department of the Treasury, as cited in Table 1",
+      "page": 10
+    },
+    {
+      "code": "LDOLLAR",
+      "en": "Dollar exchange rate",
+      "ar": "سعر صرف الدولار",
+      "group": "macro",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 10
+    },
+    {
+      "code": "LGOLED",
+      "en": "Gold price index",
+      "ar": "مؤشر أسعار الذهب",
+      "group": "macro",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 10
+    },
+    {
+      "code": "LOIL",
+      "en": "Oil price index",
+      "ar": "مؤشر أسعار النفط",
+      "group": "macro",
+      "source": "Investing.com, as cited in Table 1",
+      "page": 10
+    }
+  ],
+  "models": [
+    {
+      "market": "DJIA",
+      "RMSE": "0.011182",
+      "MAE": "0.008727",
+      "OOB": "0.018549",
+      "iterations": 500,
+      "features": 26,
+      "observations": 391,
+      "table": 2,
+      "page": 11,
+      "MAE_header_as_printed": "THERE ARE"
+    },
+    {
+      "market": "S&P 500",
+      "RMSE": "0.01594",
+      "MAE": "0.01216",
+      "OOB": "0.027576",
+      "iterations": 500,
+      "features": 26,
+      "observations": 391,
+      "table": 4,
+      "page": 14,
+      "MAE_header_as_printed": "THERE ARE"
+    },
+    {
+      "market": "NASDAQ",
+      "RMSE": "0.02163",
+      "MAE": "0.016196",
+      "OOB": "0.037105",
+      "iterations": 500,
+      "features": 26,
+      "observations": 391,
+      "table": 5,
+      "page": 17,
+      "MAE_header_as_printed": "THERE ARE"
+    }
+  ],
+  "records": [
+    {
+      "market": "DJIA",
+      "rank": 1,
+      "code": "LNAS",
+      "importance": "1",
+      "group": "market",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 2,
+      "code": "LSP",
+      "importance": "0.9871981",
+      "group": "market",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 3,
+      "code": "LAS",
+      "importance": "0.8594921",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 4,
+      "code": "LGOLED",
+      "importance": "0.7463332",
+      "group": "macro",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 5,
+      "code": "LINTERSET",
+      "importance": "0.3703103",
+      "group": "macro",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 6,
+      "code": "LDOLLAR",
+      "importance": "0.1705719",
+      "group": "macro",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 7,
+      "code": "LOIL",
+      "importance": "0.1522655",
+      "group": "macro",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 8,
+      "code": "QAREA",
+      "importance": "0.1137178",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 9,
+      "code": "QARSMA",
+      "importance": "0.1069259",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 10,
+      "code": "LTDA",
+      "importance": "0.1033859",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 11,
+      "code": "QARBF",
+      "importance": "0.1017353",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 12,
+      "code": "LFFDA",
+      "importance": "0.0964184",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 13,
+      "code": "LAFRS",
+      "importance": "0.0960628",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 14,
+      "code": "LRU",
+      "importance": "0.0957819",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 15,
+      "code": "LACCS",
+      "importance": "0.0952516",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 16,
+      "code": "LV",
+      "importance": "0.0952061",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 17,
+      "code": "LSPPA",
+      "importance": "0.0938919",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 18,
+      "code": "LAARS",
+      "importance": "0.0933575",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 19,
+      "code": "LUCEA",
+      "importance": "0.0931388",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 20,
+      "code": "LS",
+      "importance": "0.0923384",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 21,
+      "code": "LUCFAA",
+      "importance": "0.0920149",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 22,
+      "code": "LATS",
+      "importance": "0.0917806",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 23,
+      "code": "LQAD",
+      "importance": "0.0895903",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 24,
+      "code": "LUCA",
+      "importance": "0.089082",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 25,
+      "code": "LCUCG",
+      "importance": "0.0867049",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "DJIA",
+      "rank": 26,
+      "code": "QARPF",
+      "importance": "0.0863635",
+      "group": "ai",
+      "table": 3,
+      "page": 12
+    },
+    {
+      "market": "S&P 500",
+      "rank": 1,
+      "code": "LDWJ",
+      "importance": "1",
+      "group": "market",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 2,
+      "code": "LNAS",
+      "importance": "0.9782106",
+      "group": "market",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 3,
+      "code": "LAS",
+      "importance": "0.8702279",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 4,
+      "code": "LGOLED",
+      "importance": "0.7760331",
+      "group": "macro",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 5,
+      "code": "LINTERSET",
+      "importance": "0.5547351",
+      "group": "macro",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 6,
+      "code": "LDOLLAR",
+      "importance": "0.2423933",
+      "group": "macro",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 7,
+      "code": "LOIL",
+      "importance": "0.1707788",
+      "group": "macro",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 8,
+      "code": "QAREA",
+      "importance": "0.1250876",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 9,
+      "code": "LUCEA",
+      "importance": "0.12114",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 10,
+      "code": "LTDA",
+      "importance": "0.1211145",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 11,
+      "code": "LFFDA",
+      "importance": "0.1180996",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 12,
+      "code": "LACCS",
+      "importance": "0.1170831",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 13,
+      "code": "LV",
+      "importance": "0.1169822",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 14,
+      "code": "QARBF",
+      "importance": "0.1160517",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 15,
+      "code": "LSPPA",
+      "importance": "0.1122763",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 16,
+      "code": "QARSMA",
+      "importance": "0.1121934",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 17,
+      "code": "LQAD",
+      "importance": "0.1106752",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 18,
+      "code": "LRU",
+      "importance": "0.1095196",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 19,
+      "code": "LAFRS",
+      "importance": "0.1087721",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 20,
+      "code": "LAARS",
+      "importance": "0.1082945",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 21,
+      "code": "LUCFAA",
+      "importance": "0.1080644",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 22,
+      "code": "LCUCG",
+      "importance": "0.1080354",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 23,
+      "code": "LS",
+      "importance": "0.106764",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 24,
+      "code": "LUCA",
+      "importance": "0.1039034",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 25,
+      "code": "QARPF",
+      "importance": "0.1000175",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "S&P 500",
+      "rank": 26,
+      "code": "LATS",
+      "importance": "0.0960788",
+      "group": "ai",
+      "table": 5,
+      "page": 15
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 1,
+      "code": "LAS",
+      "importance": "1",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 2,
+      "code": "LSP",
+      "importance": "0.9529092",
+      "group": "market",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 3,
+      "code": "LDWJ",
+      "importance": "0.8857798",
+      "group": "market",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 4,
+      "code": "LINTERSET",
+      "importance": "0.7156779",
+      "group": "macro",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 5,
+      "code": "LGOLED",
+      "importance": "0.6369315",
+      "group": "macro",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 6,
+      "code": "LDOLLAR",
+      "importance": "0.2660045",
+      "group": "macro",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 7,
+      "code": "LOIL",
+      "importance": "0.1442003",
+      "group": "macro",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 8,
+      "code": "QAREA",
+      "importance": "0.138126",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 9,
+      "code": "LV",
+      "importance": "0.1240871",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 10,
+      "code": "LTDA",
+      "importance": "0.124012",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 11,
+      "code": "LFFDA",
+      "importance": "0.1238831",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 12,
+      "code": "LSPPA",
+      "importance": "0.1233886",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 13,
+      "code": "QARSMA",
+      "importance": "0.1211757",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 14,
+      "code": "QARBF",
+      "importance": "0.1206672",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 15,
+      "code": "LACCS",
+      "importance": "0.1201533",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 16,
+      "code": "LS",
+      "importance": "0.1170979",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 17,
+      "code": "LAFRS",
+      "importance": "0.1162773",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 18,
+      "code": "LQAD",
+      "importance": "0.1156577",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 19,
+      "code": "LRU",
+      "importance": "0.1147971",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 20,
+      "code": "QARPF",
+      "importance": "0.1130983",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 21,
+      "code": "LAARS",
+      "importance": "0.1124345",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 22,
+      "code": "LUCEA",
+      "importance": "0.1121221",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 23,
+      "code": "LUCA",
+      "importance": "0.1118198",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 24,
+      "code": "LCUCG",
+      "importance": "0.1117023",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 25,
+      "code": "LUCFAA",
+      "importance": "0.1114857",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    },
+    {
+      "market": "NASDAQ",
+      "rank": 26,
+      "code": "LATS",
+      "importance": "0.1075486",
+      "group": "ai",
+      "table": 6,
+      "page": 18
+    }
+  ],
+  "derivedGroupShares": [
+    {
+      "market": "DJIA",
+      "group": "market",
+      "count": 2,
+      "sum": 1.9871981,
+      "share": 0.3258278892543524
+    },
+    {
+      "market": "DJIA",
+      "group": "macro",
+      "count": 4,
+      "sum": 1.4394809,
+      "share": 0.2360222784376432
+    },
+    {
+      "market": "DJIA",
+      "group": "ai",
+      "count": 20,
+      "sum": 2.6722405999999994,
+      "share": 0.4381498323080039
+    },
+    {
+      "market": "S&P 500",
+      "group": "market",
+      "count": 2,
+      "sum": 1.9782106000000002,
+      "share": 0.29470408044678104
+    },
+    {
+      "market": "S&P 500",
+      "group": "macro",
+      "count": 4,
+      "sum": 1.7439403000000002,
+      "share": 0.25980364399300226
+    },
+    {
+      "market": "S&P 500",
+      "group": "ai",
+      "count": 20,
+      "sum": 2.9903812,
+      "share": 0.44549227556021664
+    },
+    {
+      "market": "NASDAQ",
+      "group": "market",
+      "count": 2,
+      "sum": 1.838689,
+      "share": 0.2687734133894165
+    },
+    {
+      "market": "NASDAQ",
+      "group": "macro",
+      "count": 4,
+      "sum": 1.7628142,
+      "share": 0.25768228868793663
+    },
+    {
+      "market": "NASDAQ",
+      "group": "ai",
+      "count": 20,
+      "sum": 3.2395343,
+      "share": 0.473544297922647
+    }
+  ],
+  "notes": [
+    "Importance is a model-relative normalized score, not an effect size, p-value, direction, probability, or percentage of explained variation. Exact importance implementation is not stated in the paper.",
+    "Table 1 cites ChatGPT as the source for 20 AI series; no dated underlying telemetry, prompts, validation benchmark, or independent measurement record is supplied. LAS measures response volume, not selection quality. Do not treat these as verified historical platform metrics.",
+    "Contemporaneous cross-index features and trending log levels may contribute to fit. Chronological split, imputation fit window, horizon, baseline and incremental predictive value of AI-only features are not established.",
+    "MAE inferred from methodological explanation p.11; column prints THERE ARE. Table number 05 is repeated for NASDAQ performance on p.17; distinguish by page.",
+    "Reported OOB is retained without asserting its scale or a temporal holdout interpretation. Group shares are descriptive arithmetic normalizations, not variance decomposition."
+  ]
+}
