@@ -112,7 +112,8 @@ html[lang="ar"] .research-page .article-hero [dir="ltr"]{text-align:start}
 }
 
 /* Shared journal-grade bibliographic masthead — bilingual editorial standard */
-.research-page .article-hero:has(.scholarly-authors){text-align:start;display:block}
+.research-page .article-hero:has(.scholarly-authors){text-align:start}
+.research-page .article-hero:has(.scholarly-authors):not(:has(img)){display:block}
 .research-page .article-hero:has(.scholarly-authors) h1{max-inline-size:100%;text-align:start;text-wrap:pretty;line-height:1.22;margin-block:.45rem 1.05rem}
 html[lang="ar"] .research-page .article-hero:has(.scholarly-authors) h1{font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.55;letter-spacing:0;text-wrap:pretty}
 .research-page .article-hero .scholarly-authors{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.05rem;max-width:none;margin-block:.65rem 1rem;padding:0;text-align:start;font-size:clamp(.97rem,1.25vw,1.12rem);line-height:1.8;font-weight:600}
@@ -129,3 +130,12 @@ html[lang="ar"] .research-page .article-hero:has(.scholarly-authors) h1{font-siz
 .scholarly-doi:hover{background:#e9f5f3;text-decoration:underline}
 .scholarly-author a:focus-visible,.scholarly-doi:focus-visible{outline:2px solid #15767b;outline-offset:3px}
 @media(max-width:600px){.research-page .article-hero .scholarly-authors{gap:.3rem .8rem;font-size:.98rem}.research-page .article-hero .scholarly-publication{display:block;font-size:.9rem}.scholarly-publication .scholarly-journal{display:block;margin-block-end:.35rem}.scholarly-publication .scholarly-details{gap:.2rem .6rem}.research-page .article-hero .scholarly-doi{font-size:.79rem}.research-page .article-hero:has(.scholarly-authors) h1{line-height:1.5}}
+
+/* Mixed-script bibliographic content stays anchored to the reading direction. */
+.research-page .article-hero:has(.scholarly-authors) h1{max-width:100%;overflow-wrap:break-word}
+html[lang="ar"] .research-page .article-hero .scholarly-authors{direction:rtl;font-family:inherit}
+html[lang="ar"] .research-page .article-hero .scholarly-publication{direction:rtl}
+.scholarly-journal[lang="en"]{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.research-page .article-hero .scholarly-identifiers{margin-block:.65rem .85rem;text-align:start}
+.scholarly-details>span+span{border-inline-start:1px solid #c5d6d8;padding-inline-start:.7rem}
+@media(max-width:600px){.scholarly-details>span+span{padding-inline-start:.45rem}}
