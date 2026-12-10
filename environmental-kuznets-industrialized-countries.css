@@ -6,3 +6,9 @@
 .ek-panel{padding:1rem;margin-block:1rem;background:#eef5f3;color:#153843;border-inline-start:4px solid #16666a;border-radius:.45rem}
 .ek-panel select{font:inherit;padding:.35rem;max-width:100%}.ek-panel label{font-weight:650}
 .article-layout>*{min-width:0}caption{font-weight:650;text-align:start}
+.ek-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#c6d8d6;margin:0 0 1.5rem;border:1px solid #c6d8d6;border-radius:.65rem;overflow:hidden}
+.ek-facts div{padding:clamp(.5rem,2vw,1.25rem);background:#eef5f3}.ek-facts strong,.ek-facts span{display:block}.ek-facts strong{font-size:clamp(.98rem,2.3vw,1.75rem);color:#134956;direction:ltr;unicode-bidi:isolate}.ek-facts span{font-size:.86rem}
+#shape-controls{padding:1rem;background:#edf4f3;border-inline-start:4px solid #176a69;border-radius:.4rem}
+#shape-controls label{display:block;margin-block:.6rem .2rem;font-weight:650}
+#shape-controls select{font:inherit;padding:.4rem}#shape-income{width:min(100%,28rem);direction:ltr;accent-color:#116769}
+.shape-figure{margin-inline:0}.shape-figure img{display:block;margin-inline:auto}.ek-scroll :is(td,th){font-variant-numeric:tabular-nums}

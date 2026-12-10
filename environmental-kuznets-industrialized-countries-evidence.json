@@ -612,5 +612,117 @@
     "Pa": 0.013
   },
   "westerlund_source": "Table 4, p. 101",
-  "notes": "Transcribed numeric strings preserve printed precision. Table 6 long-run labels are retained literally. Values printed 0.000 are rounded."
+  "notes": "Transcribed numeric strings preserve printed precision. Table 6 long-run labels are retained literally. Values printed 0.000 are rounded.",
+  "shape_checks": [
+    {
+      "model": "MG",
+      "b1": -790.7,
+      "b2": 74.41,
+      "b3": -2.333,
+      "discriminant": 2.7388,
+      "lower_income": 32697.9,
+      "upper_income": 52468.666,
+      "source": "Derived from printed coefficients, Tables 5–6, p. 101"
+    },
+    {
+      "model": "CS-DL",
+      "b1": -923.37,
+      "b2": 85.21,
+      "b3": -2.61,
+      "discriminant": 30.757,
+      "lower_income": 26218.345,
+      "upper_income": 108097.81,
+      "source": "Derived from printed coefficients, Tables 5–6, p. 101"
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "b1": -646.02,
+      "b2": 60.12,
+      "b3": -1.87,
+      "discriminant": -9.7578,
+      "lower_income": null,
+      "upper_income": null,
+      "source": "Derived from printed coefficients, Tables 5–6, p. 101"
+    }
+  ],
+  "diagnostics": [
+    {
+      "term": "LCO2pc",
+      "CD2004": "22.50",
+      "p2004_printed": "0.000",
+      "CD2015": "113.743",
+      "CD2015_probability_field_printed": "113.743",
+      "level_trend": "-1.465",
+      "level_constant": "-2.545",
+      "difference_trend": "-5.487***",
+      "difference_constant": "-5.578***"
+    },
+    {
+      "term": "LGDPpc",
+      "CD2004": "125.27",
+      "p2004_printed": "0.000",
+      "CD2015": "136.293",
+      "CD2015_probability_field_printed": "136.293",
+      "level_trend": "-1.839",
+      "level_constant": "-1.947",
+      "difference_trend": "-4.059***",
+      "difference_constant": "-4.195***"
+    },
+    {
+      "term": "LGDPpc2",
+      "CD2004": "125.27",
+      "p2004_printed": "0.000",
+      "CD2015": "136.293",
+      "CD2015_probability_field_printed": "136.293",
+      "level_trend": "-1.839",
+      "level_constant": "-1.947",
+      "difference_trend": "-4.059***",
+      "difference_constant": "-4.195***"
+    },
+    {
+      "term": "LGDPpc3",
+      "CD2004": "125.27",
+      "p2004_printed": "0.000",
+      "CD2015": "136.293",
+      "CD2015_probability_field_printed": "136.293",
+      "level_trend": "-1.839",
+      "level_constant": "-1.947",
+      "difference_trend": "-4.059***",
+      "difference_constant": "-4.195***"
+    },
+    {
+      "term": "LECpc",
+      "CD2004": "44.08",
+      "p2004_printed": "0.000",
+      "CD2015": "136.305",
+      "CD2015_probability_field_printed": "136.305",
+      "level_trend": "-1.916",
+      "level_constant": "-3.039***",
+      "difference_trend": "-5.504***",
+      "difference_constant": "-5.599***"
+    },
+    {
+      "term": "LGI",
+      "CD2004": "132.72",
+      "p2004_printed": "0.000",
+      "CD2015": "136.328",
+      "CD2015_probability_field_printed": "136.328",
+      "level_trend": "-2.639***",
+      "level_constant": "-2.685**",
+      "difference_trend": "-5.524***",
+      "difference_constant": "-5.676***"
+    },
+    {
+      "term": "LPOPd",
+      "CD2004": "110.35",
+      "p2004_printed": "0.000",
+      "CD2015": "136.221",
+      "CD2015_probability_field_printed": "136.221",
+      "level_trend": "-2.181**",
+      "level_constant": "-1.980",
+      "difference_trend": "-2.134**",
+      "difference_constant": "-2.321"
+    }
+  ],
+  "diagnostics_source": "Tables 3–4, pp. 100–101. The 2015 probability column repeats the statistic."
 }

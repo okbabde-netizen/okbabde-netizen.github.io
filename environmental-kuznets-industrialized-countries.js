@@ -37,3 +37,35 @@
   }
   get('ek-lab').hidden = false;
 })();
+
+(() => {
+  const arabic = document.documentElement.lang === 'ar';
+  const select = document.getElementById('shape-model');
+  const slider = document.getElementById('shape-income');
+  const image = document.getElementById('shape-image');
+  const source = image.getAttribute('src');
+  const records = Array.from(document.querySelectorAll('#coeffs tbody tr'));
+  const coefficients = new Map();
+  for (const row of records) {
+    const [model, term, estimate] = Array.from(row.cells, cell => cell.textContent.trim());
+    if (!coefficients.has(model)) coefficients.set(model, new Map());
+    coefficients.get(model).set(term, Number(estimate));
+  }
+  function render() {
+    const model = select.selectedOptions[0].textContent;
+    const terms = coefficients.get(model);
+    const income = Number(slider.value);
+    const x = Math.log(income);
+    const slope = terms.get('LGDPpc') + 2 * terms.get('LGDPpc2') * x + 3 * terms.get('LGDPpc3') * x * x;
+    const formatted = income.toLocaleString('en-US');
+    image.src = source.replace('-shape-mg', '-shape-' + select.value);
+    image.alt = model + (arabic ? ' · مكون الدخل المحسوب من المعاملات المطبوعة' : ' · Income component reconstructed from printed coefficients');
+    const output = document.getElementById('shape-reading');
+    output.textContent = arabic ? model + ' · عند دخل ' + formatted + ' تبلغ المرونة المحلية ' + '\u2066' + slope.toFixed(3) + '\u2069' + '.' :
+      model + ' · At income ' + formatted + ', the local elasticity is ' + '\u2066' + slope.toFixed(3) + '\u2069' + '.';
+  }
+  select.addEventListener('change', render);
+  slider.addEventListener('input', render);
+  render();
+  document.getElementById('shape-controls').hidden = false;
+})();

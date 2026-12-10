@@ -1238,7 +1238,9 @@
         "csv": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-evidence.csv",
         "countryMeans": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-country-means.csv",
         "records": 34,
-        "source": "Tables 2, 4–6 and equation 7, pp. 99, 101"
+        "source": "Tables 2, 4–6 and equation 7, pp. 99, 101",
+        "diagnostics": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-diagnostics.csv",
+        "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv"
       },
       "visual": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-graphical-abstract.svg",
       "methods": [

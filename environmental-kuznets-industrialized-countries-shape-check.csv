@@ -1,0 +1,4 @@
+model,b1,b2,b3,discriminant,lower_income,upper_income,source
+MG,-790.7,74.41,-2.333,2.7388,32697.9,52468.666,"Derived from printed coefficients, Tables 5–6, p. 101"
+CS-DL,-923.37,85.21,-2.61,30.757,26218.345,108097.81,"Derived from printed coefficients, Tables 5–6, p. 101"
+CS-ARDL (SR),-646.02,60.12,-1.87,-9.7578,,,"Derived from printed coefficients, Tables 5–6, p. 101"
