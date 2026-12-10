@@ -1,5 +1,5 @@
 {
-  "version": "1.10",
+  "version": "1.11",
   "dateModified": "2026-12-10",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -92,7 +92,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2026-12-04",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "okba-abdelaoui",
+        "issam-djouadi",
+        "amal-rahmane"
+      ]
     },
     {
       "title": "Institutional quality, GVC participation, and upgrading: Evidence from Arab countries using bias-corrected method of moments (1996–2020)",
@@ -173,7 +178,13 @@
       "interactiveEvidence": {
         "en": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html#explorers",
         "ar": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html#explorers"
-      }
+      },
+      "authorRefs": [
+        "abdelmalek-bahi",
+        "okba-abdelaoui",
+        "issam-djouadi",
+        "hichem-gharbi"
+      ]
     },
     {
       "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
@@ -253,7 +264,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "proceedings-chapter",
       "librarySortDate": "2026-08-11",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "lotfi-mekhzoumi",
+        "okba-abdelaoui",
+        "issam-djouadi"
+      ]
     },
     {
       "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
@@ -328,7 +344,13 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "proceedings-chapter",
       "librarySortDate": "2026-08-11",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "okba-abdelaoui",
+        "issam-djouadi",
+        "lotfi-mekhzoumi",
+        "moussa-hezla"
+      ]
     },
     {
       "title": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
@@ -398,7 +420,14 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2025-05-23",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "mohammed-lassoued",
+        "nadjla-hezla",
+        "okba-abdelaoui",
+        "issam-djouadi",
+        "khadidja-selim"
+      ]
     },
     {
       "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
@@ -487,7 +516,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-12-05",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "khalifa-khaldi",
+        "okba-abdelaoui",
+        "lotfi-mekhzoumi"
+      ]
     },
     {
       "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
@@ -578,7 +612,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "conference-paper",
       "librarySortDate": "2024-11-23",
-      "librarySortDateBasis": "conference start date; publication day not established"
+      "librarySortDateBasis": "conference start date; publication day not established",
+      "authorRefs": [
+        "okba-abdelaoui",
+        "issam-djouadi",
+        "lotfi-mekhzoumi"
+      ]
     },
     {
       "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
@@ -675,7 +714,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "conference-paper",
       "librarySortDate": "2024-11-23",
-      "librarySortDateBasis": "conference start date; publication day not established"
+      "librarySortDateBasis": "conference start date; publication day not established",
+      "authorRefs": [
+        "lotfi-mekhzoumi",
+        "sabrina-chikh-amnache",
+        "okba-abdelaoui"
+      ]
     },
     {
       "title": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
@@ -749,7 +793,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-11-20",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "okba-abdelaoui",
+        "brahim-ben-moussa",
+        "yacine-rehouma"
+      ]
     },
     {
       "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
@@ -842,7 +891,13 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-11-18",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "issam-djouadi",
+        "amal-rahmane",
+        "okba-abdelaoui",
+        "hichem-touati"
+      ]
     },
     {
       "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
@@ -916,7 +971,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-07-19",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "ali-moustefaoui",
+        "okba-abdelaoui",
+        "issam-djouadi"
+      ]
     },
     {
       "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
@@ -989,7 +1049,13 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-07-05",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "issam-djouadi",
+        "okba-abdelaoui",
+        "abdelrahim-madani",
+        "ibrahim-debbab"
+      ]
     },
     {
       "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
@@ -1056,7 +1122,17 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-07-03",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authors": [
+        "Issam Djouadi",
+        "Ahmed Zakane",
+        "Okba Abdellaoui"
+      ],
+      "authorRefs": [
+        "issam-djouadi",
+        "ahmed-zakane",
+        "okba-abdelaoui"
+      ]
     },
     {
       "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
@@ -1121,7 +1197,17 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-06-20",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authors": [
+        "Amal Rahmane",
+        "Okba Abdelaoui",
+        "Issam Djouadi"
+      ],
+      "authorRefs": [
+        "amal-rahmane",
+        "okba-abdelaoui",
+        "issam-djouadi"
+      ]
     },
     {
       "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
@@ -1208,7 +1294,12 @@
       "publicationDateBasis": "Existing research-page citation metadata",
       "libraryType": "journal-article",
       "librarySortDate": "2024-04-02",
-      "librarySortDateBasis": "recorded publication date"
+      "librarySortDateBasis": "recorded publication date",
+      "authorRefs": [
+        "issam-djouadi",
+        "ahmed-zakane",
+        "okba-abdelaoui"
+      ]
     },
     {
       "title": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach",
@@ -1273,7 +1364,13 @@
           "width": 640,
           "height": 336
         }
-      }
+      },
+      "authorRefs": [
+        "lotfi-mekhzoumi",
+        "nadjoua-harnane",
+        "abdellah-ayachi",
+        "okba-abdelaoui"
+      ]
     },
     {
       "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
@@ -1341,18 +1438,23 @@
           "height": 909,
           "mimeType": "image/png"
         }
-      }
+      },
+      "authorRefs": [
+        "zergoune-mohamed",
+        "okba-abdelaoui",
+        "nawal-ben-amara"
+      ]
     },
     {
       "title": "The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015)",
       "titleAr": "أثر المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول العربية: دراسة حالة عينة من الدول العربية خلال الفترة 1995–2015",
       "authors": [
-        "Okba Abdellaoui",
-        "Samiha Dgedidi",
+        "Okba Abdelaoui",
+        "Samiha Djedidi",
         "Abdelmalek Bahi",
         "Ouafa Bahi"
       ],
-      "citation": "Abdellaoui, O., Dgedidi, S., Bahi, A., & Bahi, O. (2018). The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015). Journal of Development and Economic Policies, 20(2), 7–41.",
+      "citation": "Abdelaoui, O., Djedidi, S., Bahi, A., & Bahi, O. (2018). The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015). Journal of Development and Economic Policies, 20(2), 7–41.",
       "doi": "10.34066/0271-020-002-001",
       "publicationType": "journalArticle",
       "publicationDate": "2018-07",
@@ -1410,7 +1512,21 @@
           "height": 630,
           "mimeType": "image/svg+xml"
         }
-      }
+      },
+      "publishedAuthorNames": [
+        "Okba Abdellaoui",
+        "Samiha Dgedidi",
+        "Abdelmalek Bahi",
+        "Ouafa Bahi"
+      ],
+      "publishedCitation": "Abdellaoui, O., Dgedidi, S., Bahi, A., & Bahi, O. (2018). The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015). Journal of Development and Economic Policies, 20(2), 7–41.",
+      "authorNameNote": "Author-confirmed normalized citation names; the original printed variants are preserved separately.",
+      "authorRefs": [
+        "okba-abdelaoui",
+        "samiha-djedidi",
+        "abdelmalek-bahi",
+        "ouafa-bahi"
+      ]
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",
@@ -1440,5 +1556,6 @@
       "automaticRotation": false
     },
     "dateCaveat": "Dates are taken from existing citation metadata; conference start dates are ordering proxies, not asserted publication days."
-  }
+  },
+  "authorRegistry": "https://okbabde-netizen.github.io/author-registry.json"
 }
