@@ -1,11 +1,12 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "retrieved": "2026-12-10",
   "coverage": {
     "journals": 136,
-    "publisherRecords": 4
+    "publisherRecords": 9,
+    "remaining": 127
   },
-  "scope": "Pilot observations from publishers' public journal pages; dates and definitions differ. No missing values imputed. No JCR dataset redistributed. Discrepancies with the guide are flagged, not silently corrected.",
+  "scope": "Source-linked publisher observations; checked against available public source snapshots. Access date is not source update date. Conflicts, incomplete cohorts, indicative times, unknown periods, and bounds are preserved and excluded from numerical ranking. Historical guide unchanged.",
   "definitions": {
     "jif": "Publisher-disclosed JIF, metric year mandatory",
     "first": "Submission to first decision, preserve scope and statistic",
@@ -15,7 +16,8 @@
     "acceptance": "Submission to acceptance for accepted manuscripts",
     "production": "Acceptance to online publication, preserve publisher definition",
     "acceptanceRate": "Acceptance proportion, retain denominator and period",
-    "rejectionRate": "Reported rejection rate only; never infer without exhaustive comparable outcomes"
+    "rejectionRate": "Reported rejection rate only; never infer without exhaustive comparable outcomes",
+    "editorialScreening": "Time to editorial screening, working days if specified; distinguish from external review."
   },
   "records": {
     "issn-2632-7627": {
@@ -26,11 +28,14 @@
       "jif": {
         "value": 2.5,
         "year": 2025,
-        "note": "Publisher value differs from the reference guide (1.6); requires reconciliation with JCR."
+        "note": "Publisher value differs from the reference guide (1.6); requires reconciliation with JCR.",
+        "status": "conflict"
       },
       "fiveYearJif": {
         "value": 2.5,
-        "year": 2025
+        "year": 2025,
+        "status": "conflict",
+        "note": "Guide 1.9; publisher 2.5 (2025)."
       },
       "first": {
         "value": 16,
@@ -40,15 +45,23 @@
       "production": {
         "value": 33,
         "period": "12 months; updated 2024-07",
-        "statistic": "Mean as labelled by publisher; its explanatory text is ambiguous about decision type"
+        "statistic": "Mean as labelled by publisher; its explanatory text is ambiguous about decision type",
+        "status": "ambiguous"
       },
       "acceptanceRate": {
         "value": 3.1,
         "period": "2024-04-01 – 2025-03-31",
         "statistic": "Accepted/submitted, publisher definition"
       },
-      "noteAr": "المعامل المعلن لدى الناشر 2.5 لسنة 2025، بينما يورد الدليل 1.6. يتطلب الفرق المطابقة مع JCR. ومدة 16 يوما حسب تعريف الناشر للقرار الأول؛ و33 يوما وفق تسمية الناشر مع غموض تعريف بداية الفترة. لا نستنتج معدل الرفض من معدل القبول.",
-      "noteEn": "Publisher JIF 2.5 (2025) conflicts with the guide's 1.6; reconcile against JCR. The 16-day figure uses Emerald's first-decision definition. The 33-day production figure is reported under the publisher's label, but its explanatory wording is ambiguous. Rejection is not inferred."
+      "noteAr": "المعامل المعلن لدى الناشر 2.5 لسنة 2025، بينما يورد الدليل 1.6. يتطلب الفرق المطابقة مع JCR. ومدة 16 يوما حسب تعريف الناشر للقرار الأول؛ و33 يوما وفق تسمية الناشر مع غموض تعريف بداية الفترة. لا نستنتج معدل الرفض من معدل القبول. ويختلف معامل الخمس سنوات أيضا (1.9 في الدليل مقابل 2.5). يستبعد المعاملان المتعارضان من الترتيب، ومدة 33 يوما من المقارنة الزمنية المعيارية.",
+      "noteEn": "Publisher JIF 2.5 (2025) conflicts with the guide's 1.6; reconcile against JCR. The 16-day figure uses Emerald's first-decision definition. The 33-day production figure is reported under the publisher's label, but its explanatory wording is ambiguous. Rejection is not inferred. The five-year JIF also conflicts (1.9 versus 2.5). Both conflicting metrics are excluded from sorting, and the ambiguous 33-day figure is not a standardized duration.",
+      "feePolicy": {
+        "status": "apc_free",
+        "source": "https://www.emeraldgrouppublishing.com/journal/aea",
+        "accessed": "2026-12-10",
+        "noteAr": "الناشر يعلن عدم فرض APC في شراكة ماسية؛ لا يعمم ذلك على كل رسوم أخرى دون مراجعة.",
+        "noteEn": "Publisher states no APC under its diamond partnership; other charges require separate checks."
+      }
     },
     "issn-2053-9711": {
       "title": "Journal of Law and the Biosciences",
@@ -116,7 +129,234 @@
         "year": 2025
       },
       "noteAr": "الناشر يعلن إعفاء رسوم معالجة المقالات حاليا؛ لا يمثل ذلك ضمانا دائما. لم تدرج بيانات قبول قديمة ضمن المقارنة الحالية.",
-      "noteEn": "The publisher describes a current APC waiver, not permanent fee-free status. Historical acceptance figures are not treated as current."
+      "noteEn": "The publisher describes a current APC waiver, not permanent fee-free status. Historical acceptance figures are not treated as current.",
+      "feePolicy": {
+        "status": "waiver",
+        "source": "https://academic.oup.com/jcmc/pages/About",
+        "accessed": "2026-12-10",
+        "noteAr": "إعفاء APC حالي وفق الناشر؛ لا يعد مجانية هيكلية مثبتة.",
+        "noteEn": "Current APC waiver; structural fee-free status is not established."
+      }
+    },
+    "issn-2365-9440": {
+      "title": "International Journal of Educational Technology in Higher Education",
+      "source": "https://link.springer.com/journal/41239",
+      "sourceType": "Official journal or publisher page",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 38.7,
+        "year": 2025
+      },
+      "fiveYearJif": {
+        "value": 24.5,
+        "year": 2025
+      },
+      "first": {
+        "value": 5,
+        "period": null,
+        "statistic": "Median; observation period and screened population not specified on page",
+        "statisticAr": "وسيط؛ لم تحدد الصفحة الفترة أو مجتمع القرارات",
+        "unit": "days",
+        "status": "reported_period_unknown"
+      },
+      "feePolicy": {
+        "status": "publication_fee_free",
+        "source": "https://link.springer.com/journal/41239/how-to-publish-with-us",
+        "accessed": "2026-12-10",
+        "noteAr": "الناشر يعلن عدم فرض رسوم نشر لأن جامعة كتالونيا المفتوحة تغطي APC؛ لا يفيد ذلك ضمانا مستقبليا.",
+        "noteEn": "Publisher states no publication fee; APC covered by Universitat Oberta de Catalunya. Not a future guarantee."
+      },
+      "noteAr": "يتطابق JIF و5Y-JIF مع الدليل. لا تعني خمسة أيام مدة التحكيم الخارجي أو القبول.",
+      "noteEn": "JIF and five-year JIF match the guide. Five days is not external review or acceptance time."
+    },
+    "issn-1176-3647": {
+      "title": "Educational Technology & Society",
+      "source": "https://www.j-ets.net/submit",
+      "sourceType": "Official journal or publisher page",
+      "accessed": "2026-12-10",
+      "first": {
+        "value": 7,
+        "period": null,
+        "statistic": "Approximate initial decision time; reporting period and statistic not given",
+        "statisticAr": "مدة تقريبية للقرار الأول دون تحديد الفترة أو نوع الإحصاء",
+        "unit": "weeks",
+        "qualifier": "about",
+        "status": "approximate"
+      },
+      "acceptanceRate": {
+        "value": 5,
+        "period": null,
+        "statistic": "Strict upper bound, denominator and period not specified",
+        "statisticAr": "حد أعلى صارم؛ لم يحدد المقام أو الفترة",
+        "unit": "percent",
+        "qualifier": "less_than",
+        "status": "reported_period_unknown"
+      },
+      "peerReview": {
+        "value": null,
+        "period": null,
+        "statistic": "Indicative 2–3 months or longer, dependent on reviewer availability; not observed mean",
+        "statisticAr": "مدة إرشادية من شهرين إلى ثلاثة أو أكثر بحسب توفر المحكمين؛ ليست متوسطا مرصودا",
+        "displayAr": "2–3 أشهر أو أكثر",
+        "displayEn": "2–3 months or longer",
+        "unit": "months",
+        "status": "indicative",
+        "source": "https://www.j-ets.net/author_guide"
+      },
+      "feePolicy": {
+        "status": "publication_fee_free",
+        "source": "https://www.j-ets.net/author_guide",
+        "accessed": "2026-12-10",
+        "noteAr": "تعليمات المؤلفين تنص على عدم فرض رسوم نشر.",
+        "noteEn": "Author guidelines state no publication charge."
+      },
+      "noteAr": "لا نحول الحد <5% إلى معدل دقيق أو نستنتج الرفض. المدد تقريبية لا نتائج إحصائية لفترة معلومة.",
+      "noteEn": "Do not convert <5% to an exact rate or infer rejection. Timings are indicative, not period-defined estimates."
+    },
+    "issn-1449-3098": {
+      "title": "Australasian Journal of Educational Technology",
+      "source": "https://ajet.org.au/index.php/AJET/article/download/11860/2223/37093",
+      "sourceType": "Editors’ annual report, 2025, Table 3 and notes pp. 3–4",
+      "accessed": "2026-12-10",
+      "acceptanceRate": {
+        "value": 5,
+        "period": "2023",
+        "statistic": "Historical cohort, 37 of 695 submissions triaged, rounded; Table 3 p. 3",
+        "statisticAr": "فوج تاريخي؛ 37 من 695، مقرب؛ الجدول 3 ص 3",
+        "unit": "percent",
+        "status": "historical",
+        "numerator": 37,
+        "denominator": 695
+      },
+      "rejectionRate": {
+        "value": 95,
+        "period": "2023",
+        "statistic": "Historical cohort, 658 of 695 submissions triaged, rounded; Table 3 p. 3",
+        "statisticAr": "فوج تاريخي؛ 658 من 695، مقرب؛ الجدول 3 ص 3",
+        "unit": "percent",
+        "status": "historical",
+        "numerator": 658,
+        "denominator": 695
+      },
+      "editorialScreening": {
+        "value": 15,
+        "period": null,
+        "statistic": "Typical working days, not an observed mean; may be longer",
+        "statisticAr": "مدة معتادة بأيام العمل، لا متوسط فعلي، وقد تطول",
+        "unit": "working_days",
+        "status": "indicative",
+        "source": "https://ajet.org.au/index.php/AJET/about"
+      },
+      "provisional": {
+        "period": "2025",
+        "submissions": 1296,
+        "triaged": 879,
+        "accepted": 20,
+        "rejected": 780,
+        "screeningRejected": 647,
+        "reviewRejected": 133,
+        "reportedAcceptancePercent": 2,
+        "reportedRejectionPercent": 89,
+        "source": "https://ajet.org.au/index.php/AJET/article/download/11860/2223/37093",
+        "note": "Incomplete cohort; 647 + 232 = 879 triaged; pending manuscripts remain; table 3 and footnotes pp. 3–4."
+      },
+      "noteAr": "إحصاءات 2025 غير نهائية (20 مقبولا و780 مرفوضا من 879 مفحوصا أوليا؛ إجمالي الإرسالات 1296). تعرض تاريخيا ولا تستعمل كاحتمال نهائي؛ لا نخلط المدة الإرشادية بأيام العمل مع المدد الفعلية.",
+      "noteEn": "2025 cohort incomplete: 20 accepted and 780 declined among 879 triaged; 1,296 submitted. Do not treat provisional rates as final. Working-day screening guidance is not observed turnaround."
+    },
+    "issn-1138-4891": {
+      "title": "Revista de Contabilidad: Spanish Accounting Review",
+      "source": "https://revistas.um.es/rcsar/actividad",
+      "sourceType": "Official journal or publisher page",
+      "accessed": "2026-12-10",
+      "acceptance": {
+        "value": 252,
+        "period": "2023–2024",
+        "statistic": "Reported days to acceptance; aggregation not explicitly specified for this field",
+        "statisticAr": "عدد الأيام المعلن حتى القبول؛ نوع التجميع غير محدد لهذا الحقل",
+        "unit": "days",
+        "status": "reported"
+      },
+      "acceptanceRate": {
+        "value": 7,
+        "period": "2023–2024",
+        "statistic": "Reported percentage of finally decided submissions; published counts cannot reconcile with percentages",
+        "statisticAr": "النسبة المعلنة من الإرسالات ذات القرار النهائي؛ الأعداد المنشورة لا تطابق النسب",
+        "unit": "percent",
+        "status": "conflict"
+      },
+      "rejectionRate": {
+        "value": 93,
+        "period": "2023–2024",
+        "statistic": "Reported percentage; published counts cannot reconcile with percentages",
+        "statisticAr": "النسبة المعلنة؛ الأعداد المنشورة لا تطابق النسب",
+        "unit": "percent",
+        "status": "conflict"
+      },
+      "conflicts": [
+        {
+          "field": "first",
+          "values": [
+            27,
+            28
+          ],
+          "unit": "days",
+          "reason": "Different indexed language/crawl versions of the same activity page; no selected value"
+        },
+        {
+          "field": "rates",
+          "received": 353,
+          "accepted": 38,
+          "rejected": 320,
+          "reason": "Counts exceed received submissions; 38/358 ≠ 7%; do not recompute without aligned cohorts."
+        }
+      ],
+      "submissionStatus": {
+        "status": "closed_at_source_snapshot",
+        "source": "https://revistas.um.es/rcsar/about/submissions",
+        "accessed": "2026-12-10"
+      },
+      "noteAr": "تعرض الصفحة 353 إرسالا و38 قبولا و320 رفضا، بينما تعلن 7% و93%. كما ظهر 27 مقابل 28 يوما للقرار الأول في نسخ المصدر. تحفظ الاختلافات دون اعتماد قيمة موحدة. صفحة الإرسال المتاحة تشير إلى توقف استقبال الإرسالات وقت لقطة المصدر؛ يلزم التحقق المباشر.",
+      "noteEn": "Reported 353 submissions, 38 accepts and 320 rejects do not reconcile with stated 7%/93%. First-decision displays differ (27 vs 28); no selected figure. Accessible submission page says submissions are closed at its snapshot; verify before submitting."
+    },
+    "issn-1139-7241": {
+      "title": "Ibérica",
+      "source": "https://revistaiberica.org/index.php/iberica/about",
+      "sourceType": "Official journal or publisher page",
+      "accessed": "2026-12-10",
+      "first": {
+        "value": 1,
+        "period": "2024",
+        "statistic": "Mean time to first response (desk rejection or initiation of review)",
+        "statisticAr": "متوسط زمن الاستجابة الأولى؛ الرفض المكتبي أو بدء التحكيم",
+        "unit": "weeks"
+      },
+      "acceptance": {
+        "value": null,
+        "period": "2024",
+        "statistic": "Separate means for Spring and Fall issues; no pooled mean",
+        "statisticAr": "متوسطان منفصلان لعددي الربيع والخريف؛ لا متوسط موحد",
+        "displayAr": "5.3 (الربيع) / 6.1 (الخريف) أشهر",
+        "displayEn": "5.3 (Spring) / 6.1 (Fall) months",
+        "unit": "months",
+        "status": "separate_cohorts"
+      },
+      "rejectionRate": {
+        "value": 81,
+        "period": null,
+        "statistic": "Publisher labels it current; denominator and period not specified",
+        "statisticAr": "تصفها المجلة بأنها حالية؛ لا تحدد المقام أو الفترة",
+        "unit": "percent",
+        "status": "reported_period_unknown"
+      },
+      "feePolicy": {
+        "status": "submission_and_publication_fee_free",
+        "source": "https://revistaiberica.org/index.php/iberica/about",
+        "accessed": "2026-12-10",
+        "noteAr": "المجلة تنص على انعدام رسوم الإرسال والنشر.",
+        "noteEn": "Journal explicitly states no submission or publication fees."
+      },
+      "noteAr": "لا ندمج متوسطات العددين دون أوزان. لا نستنتج 19% قبولا من 81% رفضا، ولا نربط النسبة بفوج 2024 دون دليل.",
+      "noteEn": "Do not pool issue means without weights. Do not infer 19% acceptance or assign the rejection percentage to the 2024 cohort without evidence."
     }
   }
 }
