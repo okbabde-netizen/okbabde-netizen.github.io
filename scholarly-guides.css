@@ -54,3 +54,16 @@ html[lang=ar] .sources-shell .sources-description,html[lang=ar] .citation-strip,
 @media(max-width:700px){.sources-head{align-items:flex-start}.sources-counter{min-width:75px;padding:7px}.references-inner{padding:11px}.reference-list>li{grid-template-columns:22px minmax(0,1fr);gap:7px;font-size:.79rem}.ref-link{grid-column:2;justify-self:start}.sources-description{font-size:.83em}.citation-strip{padding:11px}.citation-dois{gap:6px}.reference-disclosure>summary{font-size:.92em;padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){.ref-chevron{transition:none}}
 @media print{.reference-disclosure{display:block}.reference-disclosure:not([open]) .references-inner{display:block}.reference-disclosure summary{display:none}.reference-search-row{display:none}.reference-list>li{page-break-inside:avoid}.sources-counter{display:none}}
+
+
+/* Shared visual identity with the publications library: navy masthead, teal focus and gold accent. */
+.top{background:#071f35;color:#fff;border-bottom:1px solid #245569}
+.top .wrap{padding-block:13px}
+.top a,.top .brand,.top .nav a{color:#fff}
+.top .brand{font-family:"Noto Sans Arabic",system-ui,sans-serif;font-size:1rem;font-weight:750}
+html[lang=en] .top .brand{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.top .nav a{font-size:.87rem;font-weight:650;min-height:42px;padding:9px 0;display:inline-flex;align-items:center}
+.top .nav a[aria-current]{border-bottom:3px solid #e7bd60}
+.top .nav a:hover{color:#f5d791;text-decoration:none}
+.top .nav a:focus-visible{outline:3px solid #e7bd60;outline-offset:2px}
+@media(max-width:720px){.top .wrap{padding-block:10px}.top .nav{gap:7px 13px}}
