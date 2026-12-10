@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "section": {
     "ar": "الأدلة والموارد العلمية",
     "en": "Scholarly Guides & Resources",
@@ -23,7 +23,20 @@
       "ar": "https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html",
       "journalRegistry": "https://okbabde-netizen.github.io/journal-registry.json",
       "snapshot": "2026-11-03",
-      "publicScope": "Scholarly guide text and open journal metadata; individual JCR metrics and source PDF withheld pending rights review."
+      "publicScope": "Original author-provided PDF reference editions, written guide and open journal identities. Source-linked publisher observations separately; no standalone JCR metrics database.",
+      "pdf": {
+        "ar": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-ar.pdf",
+        "en": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-en.pdf"
+      },
+      "doi": {
+        "ar": "10.5281/zenodo.25054729",
+        "en": "10.5281/zenodo.25055886"
+      },
+      "cover": {
+        "ar": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-ar-cover.jpg",
+        "en": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-en-cover.jpg"
+      },
+      "performanceRegistry": "https://okbabde-netizen.github.io/journal-performance.json"
     }
   ]
 }

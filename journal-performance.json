@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "retrieved": "2026-12-10",
+  "coverage": {
+    "journals": 136,
+    "publisherRecords": 4
+  },
+  "scope": "Pilot observations from publishers' public journal pages; dates and definitions differ. No missing values imputed. No JCR dataset redistributed. Discrepancies with the guide are flagged, not silently corrected.",
+  "definitions": {
+    "jif": "Publisher-disclosed JIF, metric year mandatory",
+    "first": "Submission to first decision, preserve scope and statistic",
+    "reviewedFirst": "Submission to first decision among externally reviewed manuscripts only, distinct from pure reviewer duration",
+    "peerReview": "External review duration only if explicitly reported",
+    "final": "Submission to final decision, accept or reject",
+    "acceptance": "Submission to acceptance for accepted manuscripts",
+    "production": "Acceptance to online publication, preserve publisher definition",
+    "acceptanceRate": "Acceptance proportion, retain denominator and period",
+    "rejectionRate": "Reported rejection rate only; never infer without exhaustive comparable outcomes"
+  },
+  "records": {
+    "issn-2632-7627": {
+      "title": "Applied Economic Analysis",
+      "source": "https://www.emeraldgrouppublishing.com/journal/aea",
+      "sourceType": "Publisher journal page",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 2.5,
+        "year": 2025,
+        "note": "Publisher value differs from the reference guide (1.6); requires reconciliation with JCR."
+      },
+      "fiveYearJif": {
+        "value": 2.5,
+        "year": 2025
+      },
+      "first": {
+        "value": 16,
+        "period": "2024-04-01 – 2025-03-31",
+        "statistic": "Publisher-reported; definition refers to decision following reviewers' comments"
+      },
+      "production": {
+        "value": 33,
+        "period": "12 months; updated 2024-07",
+        "statistic": "Mean as labelled by publisher; its explanatory text is ambiguous about decision type"
+      },
+      "acceptanceRate": {
+        "value": 3.1,
+        "period": "2024-04-01 – 2025-03-31",
+        "statistic": "Accepted/submitted, publisher definition"
+      },
+      "noteAr": "المعامل المعلن لدى الناشر 2.5 لسنة 2025، بينما يورد الدليل 1.6. يتطلب الفرق المطابقة مع JCR. ومدة 16 يوما حسب تعريف الناشر للقرار الأول؛ و33 يوما وفق تسمية الناشر مع غموض تعريف بداية الفترة. لا نستنتج معدل الرفض من معدل القبول.",
+      "noteEn": "Publisher JIF 2.5 (2025) conflicts with the guide's 1.6; reconcile against JCR. The 16-day figure uses Emerald's first-decision definition. The 33-day production figure is reported under the publisher's label, but its explanatory wording is ambiguous. Rejection is not inferred."
+    },
+    "issn-2053-9711": {
+      "title": "Journal of Law and the Biosciences",
+      "source": "https://academic.oup.com/jlb/pages/About",
+      "sourceType": "Publisher journal page",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 3.4,
+        "year": 2025
+      },
+      "fiveYearJif": {
+        "value": 2.9,
+        "year": 2025
+      },
+      "first": {
+        "value": 31,
+        "period": "2025",
+        "statistic": "Median, all first decisions incl. desk rejections"
+      },
+      "final": {
+        "value": 31,
+        "period": "2025",
+        "statistic": "Median, final decisions incl. rejections"
+      },
+      "noteAr": "يشمل وسيط القرار الأول والنهائي القرارات الرافضة دون تحكيم. لا يمثل أي منهما مدة القبول أو التحكيم الخارجي وحده.",
+      "noteEn": "Both decision medians include desk rejections; neither measures time to acceptance or external peer review alone."
+    },
+    "issn-2161-7201": {
+      "title": "Journal of Legal Analysis",
+      "source": "https://academic.oup.com/jla/pages/about",
+      "sourceType": "Publisher journal page",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 1.8,
+        "year": 2024
+      },
+      "fiveYearJif": {
+        "value": 4.3,
+        "year": 2024
+      },
+      "first": {
+        "value": 0,
+        "period": "2025",
+        "statistic": "Median incl. desk rejections"
+      },
+      "final": {
+        "value": 0,
+        "period": "2025",
+        "statistic": "Median incl. desk rejections"
+      },
+      "noteAr": "الصفر وسيط منشور للقرارات التي تشمل الرفض المكتبي وليس تحكيما أو قبولا فوريا. قيمة JIF من سنة 2024 لا 2025.",
+      "noteEn": "Zero is the reported median for decisions including desk rejection, not instantaneous peer review or acceptance. JIF is from 2024, not 2025."
+    },
+    "issn-1083-6101": {
+      "title": "Journal of Computer-Mediated Communication",
+      "source": "https://academic.oup.com/jcmc/pages/About",
+      "sourceType": "Publisher journal page",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 7.4,
+        "year": 2025
+      },
+      "fiveYearJif": {
+        "value": 11,
+        "year": 2025
+      },
+      "noteAr": "الناشر يعلن إعفاء رسوم معالجة المقالات حاليا؛ لا يمثل ذلك ضمانا دائما. لم تدرج بيانات قبول قديمة ضمن المقارنة الحالية.",
+      "noteEn": "The publisher describes a current APC waiver, not permanent fee-free status. Historical acceptance figures are not treated as current."
+    }
+  }
+}
