@@ -1,0 +1,1749 @@
+{
+  "version": "1.0",
+  "snapshot": "2026-11-03",
+  "source": "DOAJ journal metadata as transcribed in the author's December 2026 guide; author-defined sector groupings and verification flags.",
+  "attribution": "Directory of Open Access Journals (DOAJ), https://doaj.org/; adapted journal metadata under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Journal links are source links, not verified live.",
+  "scope": "Public pilot: no JCR journal-level metrics, quartiles or rankings. Current fees and indexing must be independently checked. DOAJ links are ISSN-based lookups.",
+  "counts": {
+    "economics": 14,
+    "education": 11,
+    "psychology": 13,
+    "media": 12,
+    "linguistics": 11,
+    "politics": 9,
+    "society": 43,
+    "health": 23
+  },
+  "statuses": {
+    "disclosed": 125,
+    "s2o": 9,
+    "special": 2
+  },
+  "journals": [
+    {
+      "id": "issn-1318-0185",
+      "title": "Acta Histriae",
+      "issn": [
+        "1318-0185",
+        "2591-1767"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://publ.zdjp.si/index.php/ah/index",
+      "doajLookup": "https://doaj.org/toc/1318-0185",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0002-0397",
+      "title": "Africa Spectrum",
+      "issn": [
+        "0002-0397",
+        "1868-6869"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://journals.sagepub.com/home/afr",
+      "doajLookup": "https://doaj.org/toc/0002-0397",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1582-9146",
+      "title": "Amfiteatru Economic",
+      "issn": [
+        "1582-9146",
+        "2247-9104"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://www.amfiteatrueconomic.ro/Home_EN.aspx",
+      "doajLookup": "https://doaj.org/toc/1582-9146",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1137-6627",
+      "title": "Anales del Sistema Sanitario de Navarra",
+      "issn": [
+        "1137-6627",
+        "2340-3527"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://recyt.fecyt.es/index.php/ASSN/index",
+      "doajLookup": "https://doaj.org/toc/1137-6627",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1695-9752",
+      "title": "Antropólogos Iberoamericanos en Red",
+      "issn": [
+        "1695-9752",
+        "1578-9705"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://revista.aibr.org/",
+      "doajLookup": "https://doaj.org/toc/1695-9752",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1133-0740",
+      "title": "Anuario de Psicología Jurídica",
+      "issn": [
+        "1133-0740",
+        "2174-0542"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://journals.copmadrid.org/apj/",
+      "doajLookup": "https://doaj.org/toc/1133-0740",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2632-7627",
+      "title": "Applied Economic Analysis",
+      "issn": [
+        "2632-7627"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://www.emeraldgrouppublishing.com/journal/aea",
+      "doajLookup": "https://doaj.org/toc/2632-7627",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0210-6124",
+      "title": "Atlantis",
+      "issn": [
+        "0210-6124",
+        "1989-6840"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://www.atlantisjournal.org/index.php?journal=atlantis",
+      "doajLookup": "https://doaj.org/toc/0210-6124",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1449-3098",
+      "title": "Australasian Journal of Educational Technology",
+      "issn": [
+        "1449-3098",
+        "1449-5554"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://ajet.org.au/index.php/AJET",
+      "doajLookup": "https://doaj.org/toc/1449-3098",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0006-2294",
+      "title": "Bijdragen tot de Taal-, Land- en Volkenkunde",
+      "issn": [
+        "0006-2294",
+        "2213-4379"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://brill.com/view/journals/bki/bki-overview.xml",
+      "doajLookup": "https://doaj.org/toc/0006-2294",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0165-0505",
+      "title": "BMGN: Low Countries Historical Review",
+      "issn": [
+        "0165-0505",
+        "2211-2898"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://bmgn-lchr.nl",
+      "doajLookup": "https://doaj.org/toc/0165-0505",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1516-4446",
+      "title": "Brazilian Journal of Psychiatry",
+      "issn": [
+        "1516-4446",
+        "1809-452X"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://www.scielo.br/j/rbp/",
+      "doajLookup": "https://doaj.org/toc/1516-4446",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2340-9444",
+      "title": "Business Research Quarterly",
+      "issn": [
+        "2340-9444"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://journals.sagepub.com/home/brq",
+      "doajLookup": "https://doaj.org/toc/2340-9444",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0009-062X",
+      "title": "Československá Psychologie",
+      "issn": [
+        "0009-062X",
+        "1804-6436"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://ceskoslovenskapsychologie.cz/",
+      "doajLookup": "https://doaj.org/toc/0009-062X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1576-4737",
+      "title": "Círculo de Lingüística Aplicada a la Comunicación",
+      "issn": [
+        "1576-4737"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://revistas.ucm.es/index.php/CLAC/index",
+      "doajLookup": "https://doaj.org/toc/1576-4737",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1786-3341",
+      "title": "Civil Szemle",
+      "issn": [
+        "1786-3341"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://www.civilszemle.hu/",
+      "doajLookup": "https://doaj.org/toc/1786-3341",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1130-5274",
+      "title": "Clínica y Salud. Investigación Empírica en Psicología",
+      "issn": [
+        "1130-5274",
+        "2174-0550"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.copmadrid.org/clysa/",
+      "doajLookup": "https://doaj.org/toc/1130-5274",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0936-5907",
+      "title": "Cognitive Linguistics",
+      "issn": [
+        "0936-5907",
+        "1613-3641"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://www.degruyterbrill.com/journal/key/cogl/html",
+      "doajLookup": "https://doaj.org/toc/0936-5907",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0010-0870",
+      "title": "College and Research Libraries",
+      "issn": [
+        "0010-0870",
+        "2150-6701"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://crl.acrl.org/",
+      "doajLookup": "https://doaj.org/toc/0010-0870",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0891-2017",
+      "title": "Computational Linguistics",
+      "issn": [
+        "0891-2017",
+        "1530-9312"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://direct.mit.edu/coli",
+      "doajLookup": "https://doaj.org/toc/0891-2017",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2448-5799",
+      "title": "Convergencia",
+      "issn": [
+        "2448-5799"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://convergencia.uaemex.mx",
+      "doajLookup": "https://doaj.org/toc/2448-5799",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2253-797X",
+      "title": "Culture & History Digital Journal",
+      "issn": [
+        "2253-797X"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://cultureandhistory.revistas.csic.es",
+      "doajLookup": "https://doaj.org/toc/2253-797X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1802-7962",
+      "title": "Cyberpsychology: Journal of Psychosocial Research on Cyberpspace",
+      "issn": [
+        "1802-7962"
+      ],
+      "sector": "media",
+      "publisherUrl": "http://www.cyberpsychology.eu",
+      "doajLookup": "https://doaj.org/toc/1802-7962",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0011-5258",
+      "title": "Dados: Revista de Ciências Sociais",
+      "issn": [
+        "0011-5258",
+        "1678-4588"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0011-5258&lng=es&nrm=iso",
+      "doajLookup": "https://doaj.org/toc/0011-5258",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1435-9871",
+      "title": "Demographic Research",
+      "issn": [
+        "1435-9871",
+        "2363-7064"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://www.demographic-research.org/",
+      "doajLookup": "https://doaj.org/toc/1435-9871",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1330-0288",
+      "title": "Društvena Istraživanja",
+      "issn": [
+        "1330-0288",
+        "1848-6096"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://drustvena-istrazivanja.pilar.hr/index.php/drustvena-istrazivanja/index",
+      "doajLookup": "https://doaj.org/toc/1330-0288",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1139-613X",
+      "title": "Educación XX1",
+      "issn": [
+        "1139-613X",
+        "2174-5374"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://revistas.uned.es/index.php/educacionXX1/index",
+      "doajLookup": "https://doaj.org/toc/1139-613X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1176-3647",
+      "title": "Educational Technology & Society",
+      "issn": [
+        "1176-3647",
+        "1436-4522"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://www.j-ets.net",
+      "doajLookup": "https://doaj.org/toc/1176-3647",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0013-3035",
+      "title": "Ekonomický Časopis",
+      "issn": [
+        "0013-3035"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://journals.savba.sk/index.php/ekonomickycasopis/index",
+      "doajLookup": "https://doaj.org/toc/0013-3035",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0041-3011",
+      "title": "El Trimestre Económico",
+      "issn": [
+        "0041-3011"
+      ],
+      "sector": "economics",
+      "publisherUrl": "http://www.eltrimestreeconomico.com.mx/index.php/te/index",
+      "doajLookup": "https://doaj.org/toc/0041-3011",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0212-4521",
+      "title": "Enseñanza de las Ciencias",
+      "issn": [
+        "0212-4521",
+        "2174-6486"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://revistes.uab.cat/ensciencias",
+      "doajLookup": "https://doaj.org/toc/0212-4521",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0718-1043",
+      "title": "Estudios Atacameños",
+      "issn": [
+        "0718-1043"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos",
+      "doajLookup": "https://doaj.org/toc/0718-1043",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0718-5286",
+      "title": "Estudios de Economía",
+      "issn": [
+        "0718-5286"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://estudiosdeeconomia.uchile.cl/",
+      "doajLookup": "https://doaj.org/toc/0718-5286",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1654-4951",
+      "title": "Ethics & Global Politics",
+      "issn": [
+        "1654-4951",
+        "1654-6369"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.tandfonline.com/journals/zegp",
+      "doajLookup": "https://doaj.org/toc/1654-4951",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0250-7161",
+      "title": "EURE (Santiago) - Revista Latinoamericana de Estudios Urbano Regionales",
+      "issn": [
+        "0250-7161",
+        "0717-6236"
+      ],
+      "sector": "health",
+      "publisherUrl": "http://www.eure.cl/index.php/eure/index",
+      "doajLookup": "https://doaj.org/toc/0250-7161",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1889-1861",
+      "title": "European Journal of Psychology Applied to Legal Context",
+      "issn": [
+        "1889-1861",
+        "1989-4007"
+      ],
+      "sector": "politics",
+      "publisherUrl": "http://journals.copmadrid.org/ejpalc/",
+      "doajLookup": "https://doaj.org/toc/1889-1861",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1567-7133",
+      "title": "European Journal of Transport and Infrastructure Research",
+      "issn": [
+        "1567-7133",
+        "1567-7141"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://journals.open.tudelft.nl/ejtir",
+      "doajLookup": "https://doaj.org/toc/1567-7133",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1461-6696",
+      "title": "European Societies",
+      "issn": [
+        "1461-6696",
+        "1469-8307"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://direct.mit.edu/euso",
+      "doajLookup": "https://doaj.org/toc/1461-6696",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0920-1297",
+      "title": "Focaal",
+      "issn": [
+        "0920-1297",
+        "1558-5263"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.berghahnjournals.com/view/journals/focaal/focaal-overview.xml",
+      "doajLookup": "https://doaj.org/toc/0920-1297",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0351-0271",
+      "title": "Geodetski Vestnik",
+      "issn": [
+        "0351-0271",
+        "1581-1328"
+      ],
+      "sector": "health",
+      "publisherUrl": "http://www.geodetski-vestnik.com/en/",
+      "doajLookup": "https://doaj.org/toc/0351-0271",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2169-575X",
+      "title": "Global Health: Science and Practice Journal",
+      "issn": [
+        "2169-575X"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://www.ghspjournal.org/",
+      "doajLookup": "https://doaj.org/toc/2169-575X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1139-1472",
+      "title": "Historia Agraria",
+      "issn": [
+        "1139-1472",
+        "2340-3659"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.historiaagraria.com/en/",
+      "doajLookup": "https://doaj.org/toc/1139-1472",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0121-1617",
+      "title": "Historia Crítica",
+      "issn": [
+        "0121-1617",
+        "1900-6152"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://revistas.uniandes.edu.co/journal/histcrit",
+      "doajLookup": "https://doaj.org/toc/0121-1617",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2190-5010",
+      "title": "History of Geo- and Space Sciences",
+      "issn": [
+        "2190-5010",
+        "2190-5029"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://www.history-of-geo-and-space-sciences.net",
+      "doajLookup": "https://doaj.org/toc/2190-5010",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1074-4827",
+      "title": "Human Ecology Review",
+      "issn": [
+        "1074-4827",
+        "2204-0919"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://press.anu.edu.au/publications/journals/human-ecology-review",
+      "doajLookup": "https://doaj.org/toc/1074-4827",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1139-7241",
+      "title": "Ibérica",
+      "issn": [
+        "1139-7241",
+        "2340-2784"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://revistaiberica.org/index.php/iberica",
+      "doajLookup": "https://doaj.org/toc/1139-7241",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0019-5545",
+      "title": "Indian Journal of Psychiatry",
+      "issn": [
+        "0019-5545",
+        "1998-3794"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.lww.com/indianjpsychiatry/Pages/default.aspx",
+      "doajLookup": "https://doaj.org/toc/0019-5545",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1368-1613",
+      "title": "Information Research: An International Electronic Journal",
+      "issn": [
+        "1368-1613"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://publicera.kb.se/ir",
+      "doajLookup": "https://doaj.org/toc/1368-1613",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0730-9295",
+      "title": "Information Technology and Libraries",
+      "issn": [
+        "0730-9295",
+        "2163-5226"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://ital.corejournals.org/index.php/ital",
+      "doajLookup": "https://doaj.org/toc/0730-9295",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0020-577X",
+      "title": "Internasjonal Politikk",
+      "issn": [
+        "0020-577X",
+        "1891-1757"
+      ],
+      "sector": "politics",
+      "publisherUrl": "http://tidsskriftet-ip.no/index.php/intpol",
+      "doajLookup": "https://doaj.org/toc/0020-577X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1932-8036",
+      "title": "International Journal of Communication",
+      "issn": [
+        "1932-8036"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://ijoc.org",
+      "doajLookup": "https://doaj.org/toc/1932-8036",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2365-9440",
+      "title": "International Journal of Educational Technology in Higher Education",
+      "issn": [
+        "2365-9440"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://educationaltechnologyjournal.springeropen.com/",
+      "doajLookup": "https://doaj.org/toc/2365-9440",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2011-7922",
+      "title": "International Journal of Psychological Research",
+      "issn": [
+        "2011-7922",
+        "2011-2084"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://revistas.usb.edu.co/index.php/IJPR/index",
+      "doajLookup": "https://doaj.org/toc/2011-7922",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0020-7780",
+      "title": "International Labour Review",
+      "issn": [
+        "0020-7780",
+        "1564-913X"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://en.ilr-rit.org",
+      "doajLookup": "https://doaj.org/toc/0020-7780",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1492-3831",
+      "title": "International Review of Research in Open and Distributed Learning",
+      "issn": [
+        "1492-3831"
+      ],
+      "sector": "education",
+      "publisherUrl": "http://www.irrodl.org/",
+      "doajLookup": "https://doaj.org/toc/1492-3831",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1850-373X",
+      "title": "Intersecciones en Antropología",
+      "issn": [
+        "1850-373X"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://interseccionesantro.soc.unicen.edu.ar/index.php/intersecciones",
+      "doajLookup": "https://doaj.org/toc/1850-373X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0187-358X",
+      "title": "Investigación Bibliotecológica: Archivonomía, Bibliotecología e Información",
+      "issn": [
+        "0187-358X",
+        "2448-8321"
+      ],
+      "sector": "media",
+      "publisherUrl": "http://rev-ib.unam.mx/ib/index.php/ib",
+      "doajLookup": "https://doaj.org/toc/0187-358X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1715-2593",
+      "title": "Island Studies Journal",
+      "issn": [
+        "1715-2593"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://islandstudiesjournal.org/",
+      "doajLookup": "https://doaj.org/toc/1715-2593",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2045-4015",
+      "title": "Israel Journal of Health Policy Research",
+      "issn": [
+        "2045-4015"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://ijhpr.biomedcentral.com",
+      "doajLookup": "https://doaj.org/toc/2045-4015",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1740-357X",
+      "title": "JoSTrans: The Journal of Specialised Translation",
+      "issn": [
+        "1740-357X"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "http://www.jostrans.org",
+      "doajLookup": "https://doaj.org/toc/1740-357X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1083-6101",
+      "title": "Journal of Computer-Mediated Communication",
+      "issn": [
+        "1083-6101"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://academic.oup.com/jcmc",
+      "doajLookup": "https://doaj.org/toc/1083-6101",
+      "feeSnapshot": "special",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1868-1034",
+      "title": "Journal of Current Southeast Asian Affairs",
+      "issn": [
+        "1868-1034",
+        "1868-4882"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://journals.sagepub.com/home/saa",
+      "doajLookup": "https://doaj.org/toc/1868-1034",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2699-2337",
+      "title": "Journal of Family Research",
+      "issn": [
+        "2699-2337"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://ubp.uni-bamberg.de/jfr/index.php/jfr",
+      "doajLookup": "https://doaj.org/toc/2699-2337",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2053-9711",
+      "title": "Journal of Law and the Biosciences",
+      "issn": [
+        "2053-9711"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://academic.oup.com/jlb",
+      "doajLookup": "https://doaj.org/toc/2053-9711",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2161-7201",
+      "title": "Journal of Legal Analysis",
+      "issn": [
+        "2161-7201",
+        "1946-5319"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://academic.oup.com/jla",
+      "doajLookup": "https://doaj.org/toc/2161-7201",
+      "feeSnapshot": "special",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1834-4909",
+      "title": "Journal of Pacific Rim Psychology",
+      "issn": [
+        "1834-4909"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.sagepub.com/home/pac",
+      "doajLookup": "https://doaj.org/toc/1834-4909",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2095-2546",
+      "title": "Journal of Sport and Health Science",
+      "issn": [
+        "2095-2546",
+        "2213-2961"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://www.sciencedirect.com/journal/journal-of-sport-and-health-science",
+      "doajLookup": "https://doaj.org/toc/2095-2546",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1536-5050",
+      "title": "Journal of the Medical Library Association",
+      "issn": [
+        "1536-5050"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://jmla.mlanet.org/ojs/jmla",
+      "doajLookup": "https://doaj.org/toc/1536-5050",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1576-5962",
+      "title": "Journal of Work and Organizational Psychology",
+      "issn": [
+        "1576-5962",
+        "2174-0534"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.copmadrid.org/jwop",
+      "doajLookup": "https://doaj.org/toc/1576-5962",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1739-4341",
+      "title": "KEDI Journal of Educational Policy",
+      "issn": [
+        "1739-4341"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://kedi.re.kr/eng/kedi/main/contents.do?menuNo=200022",
+      "doajLookup": "https://doaj.org/toc/1739-4341",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1094-3501",
+      "title": "Language Learning and Technology",
+      "issn": [
+        "1094-3501"
+      ],
+      "sector": "education",
+      "publisherUrl": "http://www.lltjournal.org",
+      "doajLookup": "https://doaj.org/toc/1094-3501",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2198-3526",
+      "title": "Latin American Economic Review",
+      "issn": [
+        "2198-3526",
+        "2196-436X"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://www.latinaer.org/",
+      "doajLookup": "https://doaj.org/toc/2198-3526",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0024-2527",
+      "title": "Library Resources & Technical Services",
+      "issn": [
+        "0024-2527",
+        "2159-9610"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://journals.ala.org/index.php/lrts/index",
+      "doajLookup": "https://doaj.org/toc/0024-2527",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0024-2667",
+      "title": "Libri",
+      "issn": [
+        "0024-2667",
+        "1865-8423"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://www.degruyter.com/journal/key/libr/html",
+      "doajLookup": "https://doaj.org/toc/0024-2667",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1430-0532",
+      "title": "Linguistic Typology",
+      "issn": [
+        "1430-0532",
+        "1613-415X"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://www.degruyter.com/journal/key/lity/html",
+      "doajLookup": "https://doaj.org/toc/1430-0532",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0024-3949",
+      "title": "Linguistics",
+      "issn": [
+        "0024-3949",
+        "1613-396X"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://www.degruyter.com/journal/key/ling/html",
+      "doajLookup": "https://doaj.org/toc/0024-3949",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1846-5412",
+      "title": "Ljetopis socijalnog rada",
+      "issn": [
+        "1846-5412"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://hrcak.srce.hr/ljetopis",
+      "doajLookup": "https://doaj.org/toc/1846-5412",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0718-2244",
+      "title": "Magallania",
+      "issn": [
+        "0718-2244"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://www.magallania.cl/index.php/magallania",
+      "doajLookup": "https://doaj.org/toc/0718-2244",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1614-1881",
+      "title": "Methodology",
+      "issn": [
+        "1614-1881",
+        "1614-2241"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://meth.psychopen.eu/",
+      "doajLookup": "https://doaj.org/toc/1614-1881",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1210-8812",
+      "title": "Moravian Geographical Reports",
+      "issn": [
+        "1210-8812",
+        "2199-6202"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://reference-global.com/journal/MGR",
+      "doajLookup": "https://doaj.org/toc/1210-8812",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0924-0519",
+      "title": "Netherlands Quarterly of Human Rights",
+      "issn": [
+        "0924-0519",
+        "2214-7357"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://journals.sagepub.com/home/NQH",
+      "doajLookup": "https://doaj.org/toc/0924-0519",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1455-0725",
+      "title": "Nordic Studies on Alcohol and Drugs",
+      "issn": [
+        "1455-0725",
+        "1458-6126"
+      ],
+      "sector": "health",
+      "publisherUrl": "http://journals.sagepub.com/home/nada",
+      "doajLookup": "https://doaj.org/toc/1455-0725",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1382-2373",
+      "title": "NWIG",
+      "issn": [
+        "1382-2373"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://brill.com/view/journals/nwig/nwig-overview.xml",
+      "doajLookup": "https://doaj.org/toc/1382-2373",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1452-595X",
+      "title": "Panoeconomicus",
+      "issn": [
+        "1452-595X",
+        "2217-2386"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://doiserbia.nb.rs/journal.aspx?issn=1452-595X",
+      "doajLookup": "https://doaj.org/toc/1452-595X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1405-7425",
+      "title": "Papeles de Población",
+      "issn": [
+        "1405-7425"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://rppoblacion.uaemex.mx/pp/index.php/papelesdepoblacion/index",
+      "doajLookup": "https://doaj.org/toc/1405-7425",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0165-0645",
+      "title": "Pedagogische Studiën",
+      "issn": [
+        "0165-0645",
+        "2666-3996"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://pedagogischestudien.nl/index",
+      "doajLookup": "https://doaj.org/toc/0165-0645",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0188-7653",
+      "title": "Perfiles Latinoamericanos",
+      "issn": [
+        "0188-7653",
+        "2309-4982"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://perfilesla.flacso.edu.mx/index.php/perfilesla/index",
+      "doajLookup": "https://doaj.org/toc/0188-7653",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1231-1413",
+      "title": "Polish Sociological Review",
+      "issn": [
+        "1231-1413"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.polish-sociological-review.eu",
+      "doajLookup": "https://doaj.org/toc/1231-1413",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0032-4663",
+      "title": "Population (Éd. Française)",
+      "issn": [
+        "0032-4663",
+        "1957-7966"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.revue-population.fr/",
+      "doajLookup": "https://doaj.org/toc/0032-4663",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1545-1151",
+      "title": "Preventing Chronic Disease",
+      "issn": [
+        "1545-1151"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://www.cdc.gov/pcd",
+      "doajLookup": "https://doaj.org/toc/1545-1151",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1895-6912",
+      "title": "Problemy Ekorozwoju",
+      "issn": [
+        "1895-6912",
+        "2080-1971"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://ph.pollub.pl/index.php/preko/index",
+      "doajLookup": "https://doaj.org/toc/1895-6912",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1135-755X",
+      "title": "Psicología Educativa: Revista de los Psicólogos de la Educación",
+      "issn": [
+        "1135-755X",
+        "2174-0526"
+      ],
+      "sector": "education",
+      "publisherUrl": "https://journals.copmadrid.org/psed/",
+      "doajLookup": "https://doaj.org/toc/1135-755X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0211-2159",
+      "title": "Psicológica",
+      "issn": [
+        "0211-2159",
+        "1576-8597"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://psicologicajournal.com",
+      "doajLookup": "https://doaj.org/toc/0211-2159",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0048-5705",
+      "title": "Psihologija",
+      "issn": [
+        "0048-5705"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://doiserbia.nb.rs/Journal.aspx?ISSN=0048-5705",
+      "doajLookup": "https://doaj.org/toc/0048-5705",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1132-0559",
+      "title": "Psychosocial Intervention",
+      "issn": [
+        "1132-0559",
+        "2173-4712"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.copmadrid.org/pi",
+      "doajLookup": "https://doaj.org/toc/1132-0559",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0034-7590",
+      "title": "RAE: Revista de Administração de Empresas",
+      "issn": [
+        "0034-7590",
+        "2178-938X"
+      ],
+      "sector": "economics",
+      "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0034-7590&lng=en&nrm=iso",
+      "doajLookup": "https://doaj.org/toc/0034-7590",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1330-2965",
+      "title": "Revija za Socijalnu Politiku",
+      "issn": [
+        "1330-2965",
+        "1845-6014"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://www.rsp.hr/ojs2/index.php/rsp/index",
+      "doajLookup": "https://doaj.org/toc/1330-2965",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1806-4892",
+      "title": "Revista Brasileira de Gestão De Negócios",
+      "issn": [
+        "1806-4892",
+        "1983-0807"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://rbgn.fecap.br/RBGN",
+      "doajLookup": "https://doaj.org/toc/1806-4892",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0034-7329",
+      "title": "Revista Brasileira de Política Internacional",
+      "issn": [
+        "0034-7329",
+        "1983-3121"
+      ],
+      "sector": "politics",
+      "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0034-7329&lng=pt&nrm=iso",
+      "doajLookup": "https://doaj.org/toc/0034-7329",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0718-3437",
+      "title": "Revista Chilena de Derecho",
+      "issn": [
+        "0718-3437"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://revistachilenadederecho.uc.cl/index.php/Rchd/index",
+      "doajLookup": "https://doaj.org/toc/0718-3437",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1138-4891",
+      "title": "Revista de Contabilidad: Spanish Accounting Review",
+      "issn": [
+        "1138-4891",
+        "1988-4672"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://revistas.um.es/rcsar",
+      "doajLookup": "https://doaj.org/toc/1138-4891",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1576-0162",
+      "title": "Revista de Economía Mundial",
+      "issn": [
+        "1576-0162",
+        "2340-4264"
+      ],
+      "sector": "economics",
+      "publisherUrl": "http://uhu.es/publicaciones/ojs/index.php/REM/index",
+      "doajLookup": "https://doaj.org/toc/1576-0162",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0123-885X",
+      "title": "Revista de Estudios Sociales",
+      "issn": [
+        "0123-885X",
+        "1900-5180"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://revistas.uniandes.edu.co/index.php/res",
+      "doajLookup": "https://doaj.org/toc/0123-885X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0379-8682",
+      "title": "Revista de Geografía Norte Grande",
+      "issn": [
+        "0379-8682",
+        "0718-3402"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://revistanortegrande.uc.cl/index.php/RGNG",
+      "doajLookup": "https://doaj.org/toc/0379-8682",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1132-7200",
+      "title": "Revista de Historia Industrial",
+      "issn": [
+        "1132-7200",
+        "2385-3247"
+      ],
+      "sector": "economics",
+      "publisherUrl": "https://revistes.ub.edu/index.php/HistoriaIndustrial/index",
+      "doajLookup": "https://doaj.org/toc/1132-7200",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0210-0614",
+      "title": "Revista Española de Documentación Científica",
+      "issn": [
+        "0210-0614",
+        "1988-4621"
+      ],
+      "sector": "media",
+      "publisherUrl": "http://redc.revistas.csic.es",
+      "doajLookup": "https://doaj.org/toc/0210-0614",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1135-5727",
+      "title": "Revista Española de Salud Pública",
+      "issn": [
+        "1135-5727",
+        "2173-9110"
+      ],
+      "sector": "health",
+      "publisherUrl": "http://www.msc.es/resp",
+      "doajLookup": "https://doaj.org/toc/1135-5727",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0034-9712",
+      "title": "Revista Internacional de Sociología",
+      "issn": [
+        "0034-9712",
+        "1988-429X"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://revintsociologia.revistas.csic.es",
+      "doajLookup": "https://doaj.org/toc/0034-9712",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1020-4989",
+      "title": "Revista Panamericana de Salud Pública",
+      "issn": [
+        "1020-4989",
+        "1680-5348"
+      ],
+      "sector": "health",
+      "publisherUrl": "http://www.paho.org/journal/",
+      "doajLookup": "https://doaj.org/toc/1020-4989",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0035-1121",
+      "title": "Revue de Géographie Alpine",
+      "issn": [
+        "0035-1121",
+        "1760-7426"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://journals.openedition.org/rga/",
+      "doajLookup": "https://doaj.org/toc/0035-1121",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1138-2783",
+      "title": "RIED: Revista Iberoamericana de Educación a Distancia",
+      "issn": [
+        "1138-2783",
+        "1390-3306"
+      ],
+      "sector": "education",
+      "publisherUrl": "http://revistas.uned.es/index.php/ried",
+      "doajLookup": "https://doaj.org/toc/1138-2783",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2377-8253",
+      "title": "RSF: The Russell Sage Foundation Journal of the Social Sciences",
+      "issn": [
+        "2377-8253",
+        "2377-8261"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.rsfjournal.org",
+      "doajLookup": "https://doaj.org/toc/2377-8253",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1445-6354",
+      "title": "Rural and Remote Health",
+      "issn": [
+        "1445-6354"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://www.rrh.org.au/",
+      "doajLookup": "https://doaj.org/toc/1445-6354",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1669-2381",
+      "title": "Salud Colectiva",
+      "issn": [
+        "1669-2381",
+        "1851-8265"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://revistas.unla.edu.ar/saludcolectiva",
+      "doajLookup": "https://doaj.org/toc/1669-2381",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0036-3634",
+      "title": "Salud Pública de México",
+      "issn": [
+        "0036-3634",
+        "1606-7916"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://saludpublica.mx",
+      "doajLookup": "https://doaj.org/toc/0036-3634",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0104-1290",
+      "title": "Saúde e Sociedade",
+      "issn": [
+        "0104-1290",
+        "1984-0470"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://www.scielo.br/j/sausoc/",
+      "doajLookup": "https://doaj.org/toc/0104-1290",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2243-4690",
+      "title": "Science & Technology Studies",
+      "issn": [
+        "2243-4690"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://sciencetechnologystudies.journal.fi/index",
+      "doajLookup": "https://doaj.org/toc/2243-4690",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0037-1998",
+      "title": "Semiotica",
+      "issn": [
+        "0037-1998",
+        "1613-3692"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.degruyter.com/journal/key/semi/html",
+      "doajLookup": "https://doaj.org/toc/0037-1998",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0214-9141",
+      "title": "Sintagma",
+      "issn": [
+        "0214-9141",
+        "2013-6455"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "http://www.sintagma.udl.cat/",
+      "doajLookup": "https://doaj.org/toc/0214-9141",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0351-0026",
+      "title": "Slovenian Journal of Public Health",
+      "issn": [
+        "0351-0026",
+        "1854-2476"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://reference-global.com/journal/SJPH",
+      "doajLookup": "https://doaj.org/toc/0351-0026",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0155-977X",
+      "title": "Social Analysis",
+      "issn": [
+        "0155-977X",
+        "1558-5727"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.berghahnjournals.com/view/journals/social-analysis/social-analysis-overview.xml",
+      "doajLookup": "https://doaj.org/toc/0155-977X",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0964-0282",
+      "title": "Social Anthropology",
+      "issn": [
+        "0964-0282",
+        "1469-8676"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.berghahnjournals.com/view/journals/saas/saas-overview.xml",
+      "doajLookup": "https://doaj.org/toc/0964-0282",
+      "feeSnapshot": "s2o",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0049-1225",
+      "title": "Sociológia",
+      "issn": [
+        "0049-1225",
+        "1336-8613"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://sociologia.sav.sk/en/journal",
+      "doajLookup": "https://doaj.org/toc/0049-1225",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2336-128X",
+      "title": "Sociologický Časopis",
+      "issn": [
+        "2336-128X"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://sreview.soc.cas.cz/",
+      "doajLookup": "https://doaj.org/toc/2336-128X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0038-0342",
+      "title": "Sociologisk Forskning",
+      "issn": [
+        "0038-0342"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://sociologiskforskning.se",
+      "doajLookup": "https://doaj.org/toc/0038-0342",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0039-3320",
+      "title": "Studia Psychologica",
+      "issn": [
+        "0039-3320",
+        "2585-8815"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://journals.savba.sk/index.php/studiapsychologica/",
+      "doajLookup": "https://doaj.org/toc/0039-3320",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2083-5205",
+      "title": "Studies in Second Language Learning and Teaching",
+      "issn": [
+        "2083-5205",
+        "2084-1965"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "http://pressto.amu.edu.pl/index.php/ssllt",
+      "doajLookup": "https://doaj.org/toc/2083-5205",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1864-3361",
+      "title": "Survey Research Methods",
+      "issn": [
+        "1864-3361"
+      ],
+      "sector": "psychology",
+      "publisherUrl": "https://ojs.ub.uni-konstanz.de/srm/",
+      "doajLookup": "https://doaj.org/toc/1864-3361",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0103-2070",
+      "title": "Tempo Social",
+      "issn": [
+        "0103-2070"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.scielo.br/j/ts/",
+      "doajLookup": "https://doaj.org/toc/0103-2070",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1682-3141",
+      "title": "The Journal of Nursing Research",
+      "issn": [
+        "1682-3141",
+        "1948-965X"
+      ],
+      "sector": "health",
+      "publisherUrl": "https://journals.lww.com/jnr-twna/pages/default.aspx",
+      "doajLookup": "https://doaj.org/toc/1682-3141",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0040-716X",
+      "title": "Tidsskrift for Samfunnsforskning",
+      "issn": [
+        "0040-716X",
+        "1504-291X"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.scup.com/journal/tfs",
+      "doajLookup": "https://doaj.org/toc/0040-716X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0082-5638",
+      "title": "Trabajos de Prehistoria",
+      "issn": [
+        "0082-5638",
+        "1988-3218"
+      ],
+      "sector": "society",
+      "publisherUrl": "http://tp.revistas.csic.es",
+      "doajLookup": "https://doaj.org/toc/0082-5638",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-2307-387X",
+      "title": "Transactions of the Association for Computational Linguistics",
+      "issn": [
+        "2307-387X"
+      ],
+      "sector": "linguistics",
+      "publisherUrl": "https://direct.mit.edu/tacl",
+      "doajLookup": "https://doaj.org/toc/2307-387X",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0103-3786",
+      "title": "Transinformação",
+      "issn": [
+        "0103-3786"
+      ],
+      "sector": "media",
+      "publisherUrl": "https://www.scielo.br/j/tinf/",
+      "doajLookup": "https://doaj.org/toc/0103-3786",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-1842-2845",
+      "title": "Transylvanian Review of Administrative Sciences",
+      "issn": [
+        "1842-2845",
+        "2247-8310"
+      ],
+      "sector": "politics",
+      "publisherUrl": "https://www.rtsa.ro/tras/index.php/tras",
+      "doajLookup": "https://doaj.org/toc/1842-2845",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    },
+    {
+      "id": "issn-0591-2385",
+      "title": "Zygon",
+      "issn": [
+        "0591-2385",
+        "1467-9744"
+      ],
+      "sector": "society",
+      "publisherUrl": "https://www.zygonjournal.org/",
+      "doajLookup": "https://doaj.org/toc/0591-2385",
+      "feeSnapshot": "disclosed",
+      "policyVerifiedAt": null
+    }
+  ]
+}
