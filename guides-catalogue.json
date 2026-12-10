@@ -44,6 +44,14 @@
       "comparison": {
         "ar": "https://okbabde-netizen.github.io/journal-compare-ar.html",
         "en": "https://okbabde-netizen.github.io/journal-compare.html"
+      },
+      "jcrLocalBaseline": {
+        "description": "Private, user-supplied licensed JCR 2026 (metric year 2025); not a public metric database",
+        "masterWorkbook": "JCR2026.xlsx",
+        "ssciWorkbook": "JCR2026_SSCI.xlsx",
+        "importProtocol": "https://okbabde-netizen.github.io/journal-private-jcr2026-protocol.json",
+        "extendedImportTemplate": "https://okbabde-netizen.github.io/journal-jcr2026-local-template.csv",
+        "privacy": "Local browser session only; values never hosted on the public site."
       }
     }
   ],
