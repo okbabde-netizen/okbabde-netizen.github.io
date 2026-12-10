@@ -139,3 +139,18 @@ html[lang="ar"] .research-page .article-hero .scholarly-publication{direction:rt
 .research-page .article-hero .scholarly-identifiers{margin-block:.65rem .85rem;text-align:start}
 .scholarly-details>span+span{border-inline-start:1px solid #c5d6d8;padding-inline-start:.7rem}
 @media(max-width:600px){.scholarly-details>span+span{padding-inline-start:.45rem}}
+
+
+/* AA-AWEI: shared bilingual article composition — 2026-12-10 */
+@font-face{font-family:"Noto Naskh Arabic";src:url("fonts/NotoNaskhArabic.woff") format("woff");font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("fonts/NotoSansArabic.woff") format("woff");font-style:normal;font-weight:100 900;font-display:swap}
+html[lang="ar"] body.research-page{font-family:"Noto Naskh Arabic",Amiri,"Traditional Arabic",serif;font-size:clamp(1.12rem,1.03rem + .24vw,1.23rem);line-height:1.95}
+html[lang="ar"] .research-page .article-body :is(h2,h3,h4,summary),html[lang="ar"] .research-page .article-hero h1,html[lang="ar"] .research-page .article-toc summary,html[lang="ar"] .research-page .article-body svg text{font-family:"Noto Naskh Arabic",Amiri,"Traditional Arabic",serif;letter-spacing:normal}
+html[lang="ar"] .research-page .article-body :is(h3,h4){font-weight:700;line-height:1.6}
+html[lang="ar"] .research-page .article-body :is(p,li,figcaption){line-height:1.95}
+.research-page .article-body p,.research-page .study-columns section p,.research-page .study-page section p{text-align:justify;text-align-last:start;text-justify:auto;overflow-wrap:break-word}
+html[lang="en"] .research-page .article-body p{hyphens:auto}
+html[lang="ar"] .research-page .article-body p{hyphens:none}
+.research-page .article-body p:is(.chart-note,.caption,.meta,.links,.key-card,.gvc-formula),.research-page .article-body figcaption,.research-page .article-body p[role="status"],.research-page .article-body p[id="portfolio-shares"]{text-align:start;text-align-last:auto}
+.research-page .article-body svg text{font-family:inherit}
+@media print{.research-page .article-body p,.research-page .study-columns section p{text-align:justify;text-align-last:start}}
