@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "section": {
+    "ar": "الأدلة والموارد العلمية",
+    "en": "Scholarly Guides & Resources",
+    "arUrl": "https://okbabde-netizen.github.io/scholarly-guides-ar.html",
+    "enUrl": "https://okbabde-netizen.github.io/scholarly-guides.html"
+  },
+  "guides": [
+    {
+      "id": "diamond-open-access-ssci-2026",
+      "title": {
+        "ar": "دليل مجلات العلوم الاجتماعية والوصول المفتوح الماسي – 2026",
+        "en": "Diamond Open Access Social Sciences Journal Guide – 2026"
+      },
+      "authorRef": "okba-abdelaoui",
+      "series": {
+        "ar": "المعرفة بلا حواجز",
+        "en": "Knowledge Without Barriers"
+      },
+      "datePublished": "2026-12",
+      "en": "https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html",
+      "ar": "https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html",
+      "journalRegistry": "https://okbabde-netizen.github.io/journal-registry.json",
+      "snapshot": "2026-11-03",
+      "publicScope": "Scholarly guide text and open journal metadata; individual JCR metrics and source PDF withheld pending rights review."
+    }
+  ]
+}
