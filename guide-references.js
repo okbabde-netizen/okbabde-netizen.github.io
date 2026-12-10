@@ -11,7 +11,7 @@
     const counter = document.getElementById("reference-count");
     const empty = document.getElementById("reference-empty");
     const normalize = value => String(value || "").normalize("NFKD")
-      .replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase().trim();
+      .replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim();
     const corpus = rows.map(row => normalize(row.textContent));
     function filter() {
       const q = normalize(input.value);
