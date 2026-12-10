@@ -69,3 +69,23 @@
   render();
   document.getElementById('shape-controls').hidden = false;
 })();
+
+(() => {
+  const slider = document.getElementById('energy-change');
+  if (!slider) return;
+  const output = document.getElementById('energy-value');
+  const ar = document.documentElement.lang === 'ar';
+  const table = document.getElementById('energy-scenarios');
+  const format = (value, digits=1) => new Intl.NumberFormat('en-US', {maximumFractionDigits:digits, minimumFractionDigits:digits, signDisplay:'exceptZero'}).format(value) + '%';
+  function render() {
+    const change = Number(slider.value);
+    output.textContent = format(change,0);
+    for (const row of table.tBodies[0].rows) {
+      const beta = Number(row.cells[1].textContent);
+      row.cells[2].textContent = format(100*Math.expm1(beta*Math.log1p(change/100)));
+    }
+  }
+  slider.addEventListener('input', render);
+  render();
+  document.getElementById('energy-controls').hidden = false;
+})();
