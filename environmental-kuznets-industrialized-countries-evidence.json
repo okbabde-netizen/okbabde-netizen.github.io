@@ -643,6 +643,26 @@
       "lower_income": null,
       "upper_income": null,
       "source": "Derived from printed coefficients, Tables 5–6, p. 101"
+    },
+    {
+      "model": "CCEMG",
+      "b1": 46.79,
+      "b2": -5.45,
+      "b3": 0.211,
+      "discriminant": 0.08443,
+      "lower_income": 3466.015,
+      "upper_income": 8680.448,
+      "source": "Derived from printed coefficients, Table 5, p. 101"
+    },
+    {
+      "model": "AMG",
+      "b1": 63.5,
+      "b2": -6.548,
+      "b3": 0.229,
+      "discriminant": -0.748196,
+      "lower_income": null,
+      "upper_income": null,
+      "source": "Derived from printed coefficients, Table 5, p. 101"
     }
   ],
   "diagnostics": [
@@ -724,5 +744,33 @@
       "difference_constant": "-2.321"
     }
   ],
-  "diagnostics_source": "Tables 3–4, pp. 100–101. The 2015 probability column repeats the statistic."
+  "diagnostics_source": "Tables 3–4, pp. 100–101. The 2015 probability column repeats the statistic.",
+  "energy_scenario": {
+    "type": "conditional algebraic comparison, not forecast or causal estimate",
+    "formula": "100*((1+energy_change_percent/100)^beta-1)",
+    "default_energy_change_percent": -10,
+    "models": [
+      {
+        "model": "MG",
+        "beta": 0.927
+      },
+      {
+        "model": "CCEMG",
+        "beta": 0.783
+      },
+      {
+        "model": "AMG",
+        "beta": 0.652
+      },
+      {
+        "model": "CS-DL",
+        "beta": 0.66
+      },
+      {
+        "model": "CS-ARDL (SR)",
+        "beta": 0.65
+      }
+    ],
+    "excluded": "CS-ARDL (LR): printed row labels conflict with discussion"
+  }
 }
