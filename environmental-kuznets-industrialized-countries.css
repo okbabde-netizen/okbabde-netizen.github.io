@@ -12,3 +12,22 @@
 #shape-controls label{display:block;margin-block:.6rem .2rem;font-weight:650}
 #shape-controls select{font:inherit;padding:.4rem}#shape-income{width:min(100%,28rem);direction:ltr;accent-color:#116769}
 .shape-figure{margin-inline:0}.shape-figure img{display:block;margin-inline:auto}.ek-scroll :is(td,th){font-variant-numeric:tabular-nums}
+
+/* Evidence-led editorial design, bilingual and responsive */
+.ek-insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:.7rem;margin-block:1rem}
+.ek-insight{padding:1rem;border:1px solid #b9d1d1;border-radius:.7rem;background:#f1f7f6;color:#173647;min-width:0}
+.ek-insight strong{display:block;font-size:clamp(1.25rem,3vw,1.8rem);line-height:1.2;color:#12565b;font-variant-numeric:tabular-nums}
+.ek-insight span{display:block;margin-block-start:.45rem;font-size:.92rem;line-height:1.55}
+.ek-equation{overflow-x:auto;white-space:nowrap;text-align:center;padding:1rem;background:#f1f7f6;color:#173647;border:1px solid #b9d1d1;border-radius:.5rem;font:600 1.05rem/1.6 system-ui,sans-serif}
+.ek-callout{border-inline-start:4px solid #176a69;padding:.8rem 1rem;background:#eef5f3;color:#173647;border-radius:.4rem;margin-block:1rem}
+.ek-energy label{display:block;margin-block:.45rem;font-weight:650}
+.ek-energy input{width:min(100%,28rem);accent-color:#116769;direction:ltr}
+.ek-energy output{font-weight:700;font-variant-numeric:tabular-nums}
+.ek-energy .ek-scroll{margin-top:.7rem}
+.ek-bars{display:grid;gap:.65rem;margin-block:1rem}
+.ek-bars div{display:grid;grid-template-columns:minmax(4.5rem,1fr) minmax(0,3fr) 4rem;align-items:center;gap:.6rem}
+.ek-bars meter{width:100%;height:1.25rem;accent-color:#16666a}
+.ek-bars bdi{text-align:end;font-variant-numeric:tabular-nums}
+.ek-hero a:focus-visible,.ek-panel :is(select,input):focus-visible,.ek-scroll:focus-visible{outline:3px solid #17787a;outline-offset:3px}
+@media(max-width:480px){.ek-facts{grid-template-columns:1fr}.ek-facts div{display:flex;align-items:baseline;gap:.6rem}.ek-facts strong{font-size:1.25rem}.ek-scroll :is(th,td){padding:.4rem}.ek-bars div{gap:.4rem}}
+@media print{.ek-energy input,.ek-energy label{display:none}.ek-insight,.ek-callout{break-inside:avoid}}
