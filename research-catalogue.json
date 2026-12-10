@@ -218,29 +218,27 @@
       ],
       "interpretation": "Negative GII estimates attain significance at 10% in Q30–Q90. HDI is positive at 1% across all five quantiles; oil rents and domestic credit have opposing signs. None of the 80 Wald comparisons rejects equality at 10%.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.jpg",
-        "width": 1200,
-        "height": 630,
-        "mimeType": "image/jpeg",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2.png",
+        "width": 1731,
+        "height": 909,
+        "mimeType": "image/png",
         "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
         "alt": {
-          "en": "Noor I and II solar power complex, Ouarzazate, Morocco, photographed in 2019; contextual editorial photograph, not study data.",
-          "ar": "مجمع نور 1 و2 للطاقة الشمسية في ورزازات بالمغرب، 2019. صورة تحريرية سياقية لا تمثل بيانات الدراسة."
+          "en": "AI-generated editorial illustration of photovoltaic energy infrastructure in a Saharan landscape; not a photograph of a named facility or study data.",
+          "ar": "صورة تحريرية مولدة لمنشآت الطاقة الشمسية في بيئة صحراوية، لا تمثل تصويرا لمحطة بعينها أو بيانات الدراسة."
         },
-        "provenance": "Richard Allaway, Noor 1 and 2 – Ouarzazate Solar Power Station (17 October 2019), Wikimedia Commons, CC BY 2.0; cropped and resized for editorial use.",
+        "provenance": "Original AI-generated editorial illustration",
         "sourceDimensions": {
-          "width": 6855,
-          "height": 3192
+          "width": 1731,
+          "height": 909
         },
-        "style": "Licensed documentary photography used as contextual scientific editorial imagery",
+        "style": "Photorealistic editorial illustration; not documentary photography",
         "socialImageResampled": false,
-        "source": "https://commons.wikimedia.org/wiki/File:Noor_1_and_2_-_Ouarzazate_Solar_Power_Station_(48962353822).jpg",
-        "license": "https://creativecommons.org/licenses/by/2.0/",
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-energy-mmqr.webp",
-          "width": 640,
-          "height": 336,
-          "mimeType": "image/webp"
+          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2.png",
+          "width": 1731,
+          "height": 909,
+          "mimeType": "image/png"
         }
       },
       "graphicalAbstract": {
@@ -1274,6 +1272,74 @@
           "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-kuznets-industrialized-countries.webp",
           "width": 640,
           "height": 336
+        }
+      }
+    },
+    {
+      "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
+      "titleAr": "محددات الاقتصاد الجزائري: مقاربة الانحدار الذاتي للإبطاءات الموزعة",
+      "authors": [
+        "Zergoune Mohamed",
+        "Okba Abdellaoui",
+        "Nawal Ben Amara"
+      ],
+      "citation": "Mohamed, Z., Abdellaoui, O., & Ben Amara, N. (2018). Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach. International Journal of Economics and Financial Issues, 8(5), 7–10.",
+      "publicationType": "journalArticle",
+      "publicationDate": "2018-09-04",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Existing article citation metadata",
+      "libraryType": "journal-article",
+      "librarySortDate": "2018-09-04",
+      "official": "https://www.econjournals.com/index.php/ijefi/article/view/6650",
+      "publisher": "https://www.econjournals.com/index.php/ijefi/article/view/6650",
+      "brief": "https://okbabde-netizen.github.io/algerian-economy-ardl.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html",
+      "visual": "https://okbabde-netizen.github.io/algerian-economy-ardl-graphical-abstract.svg",
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/algerian-economy-ardl-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/algerian-economy-ardl-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/algerian-economy-ardl.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html#explorers"
+      },
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/algerian-economy-ardl-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/algerian-economy-ardl-coefficients.csv"
+      },
+      "methods": [
+        "Autoregressive distributed lag",
+        "Error correction model"
+      ],
+      "sample": {
+        "period": [
+          1970,
+          2016
+        ],
+        "calendarYears": 47
+      },
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2.png",
+        "width": 1731,
+        "height": 909,
+        "mimeType": "image/png",
+        "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
+        "alt": {
+          "en": "AI-generated editorial illustration inspired by the Port of Algiers and its trade infrastructure; not a documentary photograph or study data.",
+          "ar": "صورة تحريرية مولدة مستوحاة من ميناء الجزائر وبنيته التجارية، لا تمثل صورة توثيقية أو بيانات الدراسة."
+        },
+        "provenance": "Original AI-generated editorial illustration",
+        "sourceDimensions": {
+          "width": 1731,
+          "height": 909
+        },
+        "style": "Photorealistic editorial illustration; not documentary photography",
+        "socialImageResampled": false,
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2.png",
+          "width": 1731,
+          "height": 909,
+          "mimeType": "image/png"
         }
       }
     }
