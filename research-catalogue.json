@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "1.10",
   "dateModified": "2026-12-10",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
@@ -1340,6 +1340,75 @@
           "width": 1731,
           "height": 909,
           "mimeType": "image/png"
+        }
+      }
+    },
+    {
+      "title": "The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015)",
+      "titleAr": "أثر المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول العربية: دراسة حالة عينة من الدول العربية خلال الفترة 1995–2015",
+      "authors": [
+        "Okba Abdellaoui",
+        "Samiha Dgedidi",
+        "Abdelmalek Bahi",
+        "Ouafa Bahi"
+      ],
+      "citation": "Abdellaoui, O., Dgedidi, S., Bahi, A., & Bahi, O. (2018). The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015). Journal of Development and Economic Policies, 20(2), 7–41.",
+      "doi": "10.34066/0271-020-002-001",
+      "publicationType": "journalArticle",
+      "publicationDate": "2018-07",
+      "publicationDatePrecision": "month",
+      "publicationDateBasis": "Original journal issue, July 2018",
+      "libraryType": "journal-article",
+      "librarySortDate": "2018-07-01",
+      "librarySortDateBasis": "First day of recorded month used only for ordering",
+      "official": "https://doi.org/10.34066/0271-020-002-001",
+      "publisher": "https://arab-api.org/publications/481?lang=ar",
+      "brief": "https://okbabde-netizen.github.io/gvc-economic-development.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html",
+      "visual": "https://okbabde-netizen.github.io/gvc-economic-development-graphical-abstract.svg",
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/gvc-economic-development-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/gvc-economic-development-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/gvc-economic-development.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html#explorers"
+      },
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.csv",
+        "source": "Tables 5, 6, 7, 11; printed pp. 27, 28, 31, 35",
+        "records": 48
+      },
+      "methods": [
+        "Pooled Mean Group (PMG)",
+        "Panel cointegration",
+        "Error correction"
+      ],
+      "sample": {
+        "countries": 8,
+        "period": [
+          1995,
+          2015
+        ]
+      },
+      "interpretation": "Original V-shaped developmental extension of the smile curve (Figure 2, p. 14); positive long-run DVA growth associations with GDP per capita and investment growth, negative with unemployment. No direct test of the V-shaped hypothesis.",
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development.svg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/svg+xml",
+        "purpose": "Original vector editorial illustration, not study data",
+        "alt": {
+          "en": "Connected production, research and distribution stages",
+          "ar": "شبكات مترابطة للبحث والإنتاج والتوزيع"
+        },
+        "provenance": "Original vector illustration",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development.svg",
+          "width": 1200,
+          "height": 630,
+          "mimeType": "image/svg+xml"
         }
       }
     }
