@@ -67,3 +67,13 @@ html[lang=en] .top .brand{font-family:system-ui,-apple-system,"Segoe UI",sans-se
 .top .nav a:hover{color:#f5d791;text-decoration:none}
 .top .nav a:focus-visible{outline:3px solid #e7bd60;outline-offset:2px}
 @media(max-width:720px){.top .wrap{padding-block:10px}.top .nav{gap:7px 13px}}
+
+
+/* Private licensed JCR comparator: clean disclosure, no remote metric upload. */
+.local-import#private-jcr{background:linear-gradient(120deg,#fff,#f6faf9);border-inline-start:3px solid #176b6b;padding:14px 16px}
+.local-import#private-jcr summary{font-weight:750}
+.local-import#private-jcr p{max-width:100ch;text-align:start;line-height:1.7;margin-block:10px;color:#384e5a}
+.local-import#private-jcr label{display:block;margin-block:9px}
+.local-import#private-jcr input[type=file]{margin-top:6px;max-width:520px}
+.local-import-links{display:flex;gap:7px 17px;flex-wrap:wrap;align-items:center;margin-block:12px;font-size:.92em}
+.local-import#private-jcr output{display:block;margin-top:8px;font-weight:650;color:#176b6b;overflow-wrap:anywhere}
