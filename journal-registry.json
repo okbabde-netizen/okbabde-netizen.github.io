@@ -1,9 +1,9 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "snapshot": "2026-11-03",
   "source": "DOAJ journal metadata as transcribed in the author's December 2026 guide; author-defined sector groupings and verification flags.",
   "attribution": "Directory of Open Access Journals (DOAJ), https://doaj.org/; adapted journal metadata under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Journal links are source links, not verified live.",
-  "scope": "Public pilot: no JCR journal-level metrics, quartiles or rankings. Current fees and indexing must be independently checked. DOAJ links are ISSN-based lookups.",
+  "scope": "Reference identities and exact guide-supplied journal, DOAJ record and fee-policy links, matched by ISSN; links not individually verified live. No JCR metric dataset.",
   "counts": {
     "economics": 14,
     "education": 11,
@@ -29,9 +29,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://publ.zdjp.si/index.php/ah/index",
-      "doajLookup": "https://doaj.org/toc/1318-0185",
+      "doajLookup": "https://doaj.org/toc/652a1bb307114a3e8edb603d6a2c41e8",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/652a1bb307114a3e8edb603d6a2c41e8",
+      "feePolicyUrl": "https://publ.zdjp.si/index.php/ah/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0002-0397",
@@ -42,9 +46,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://journals.sagepub.com/home/afr",
-      "doajLookup": "https://doaj.org/toc/0002-0397",
+      "doajLookup": "https://doaj.org/toc/a13c20f1111c480e9875a1136e63d834",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a13c20f1111c480e9875a1136e63d834",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/afr",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1582-9146",
@@ -55,9 +63,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://www.amfiteatrueconomic.ro/Home_EN.aspx",
-      "doajLookup": "https://doaj.org/toc/1582-9146",
+      "doajLookup": "https://doaj.org/toc/b77a10b971814339967f670429b63d5f",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/b77a10b971814339967f670429b63d5f",
+      "feePolicyUrl": "https://www.amfiteatrueconomic.ro/OpenAccess.aspx",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1137-6627",
@@ -68,9 +80,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://recyt.fecyt.es/index.php/ASSN/index",
-      "doajLookup": "https://doaj.org/toc/1137-6627",
+      "doajLookup": "https://doaj.org/toc/7bc806a19456412aaa77367a938ac394",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/7bc806a19456412aaa77367a938ac394",
+      "feePolicyUrl": "https://recyt.fecyt.es/index.php/ASSN/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1695-9752",
@@ -81,9 +97,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://revista.aibr.org/",
-      "doajLookup": "https://doaj.org/toc/1695-9752",
+      "doajLookup": "https://doaj.org/toc/dd468b14aeb149319add2d3b5ea124a5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/dd468b14aeb149319add2d3b5ea124a5",
+      "feePolicyUrl": "https://revista.aibr.org/la-revista",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1133-0740",
@@ -94,9 +114,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://journals.copmadrid.org/apj/",
-      "doajLookup": "https://doaj.org/toc/1133-0740",
+      "doajLookup": "https://doaj.org/toc/e678796ba11c4c26a59c339605da5ebf",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e678796ba11c4c26a59c339605da5ebf",
+      "feePolicyUrl": "https://journals.copmadrid.org/apj/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2632-7627",
@@ -106,9 +130,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://www.emeraldgrouppublishing.com/journal/aea",
-      "doajLookup": "https://doaj.org/toc/2632-7627",
+      "doajLookup": "https://doaj.org/toc/f5b36d65b35b4244a8b3e292b78d0eda",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/f5b36d65b35b4244a8b3e292b78d0eda",
+      "feePolicyUrl": "https://www.emeraldgrouppublishing.com/journal/aea#transparency-statement",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0210-6124",
@@ -119,9 +147,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://www.atlantisjournal.org/index.php?journal=atlantis",
-      "doajLookup": "https://doaj.org/toc/0210-6124",
+      "doajLookup": "https://doaj.org/toc/0f79df3922bc4428b954d9822afef207",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0f79df3922bc4428b954d9822afef207",
+      "feePolicyUrl": "https://www.atlantisjournal.org/index.php/atlantis/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1449-3098",
@@ -132,9 +164,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://ajet.org.au/index.php/AJET",
-      "doajLookup": "https://doaj.org/toc/1449-3098",
+      "doajLookup": "https://doaj.org/toc/9eb62432fe9943df880c8e7858f5f323",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9eb62432fe9943df880c8e7858f5f323",
+      "feePolicyUrl": "https://ajet.org.au/index.php/AJET/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0006-2294",
@@ -145,9 +181,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://brill.com/view/journals/bki/bki-overview.xml",
-      "doajLookup": "https://doaj.org/toc/0006-2294",
+      "doajLookup": "https://doaj.org/toc/af694a5567ad41e9b763ed7bad811be5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/af694a5567ad41e9b763ed7bad811be5",
+      "feePolicyUrl": "https://brill.com/fileasset/downloads_products/Author_Instructions/BKI.pdf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0165-0505",
@@ -157,10 +197,14 @@
         "2211-2898"
       ],
       "sector": "society",
-      "publisherUrl": "https://bmgn-lchr.nl",
-      "doajLookup": "https://doaj.org/toc/0165-0505",
+      "publisherUrl": "https://bmgn-lchr.nl/",
+      "doajLookup": "https://doaj.org/toc/2d82eff77eb64d3ab1dcba0eaf896f86",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/2d82eff77eb64d3ab1dcba0eaf896f86",
+      "feePolicyUrl": "https://bmgn-lchr.nl/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1516-4446",
@@ -171,9 +215,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://www.scielo.br/j/rbp/",
-      "doajLookup": "https://doaj.org/toc/1516-4446",
+      "doajLookup": "https://doaj.org/toc/b8ed8601394448aaa874d724d42a5c1c",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/b8ed8601394448aaa874d724d42a5c1c",
+      "feePolicyUrl": "https://www.scielo.br/journal/rbp/about/#instructions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2340-9444",
@@ -183,9 +231,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://journals.sagepub.com/home/brq",
-      "doajLookup": "https://doaj.org/toc/2340-9444",
+      "doajLookup": "https://doaj.org/toc/48cb52e57ad344d4a57f17bc449683bd",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/48cb52e57ad344d4a57f17bc449683bd",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/BRQ#ArticleProcessingCharge",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0009-062X",
@@ -196,9 +248,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://ceskoslovenskapsychologie.cz/",
-      "doajLookup": "https://doaj.org/toc/0009-062X",
+      "doajLookup": "https://doaj.org/toc/c2bd8239807f4a41b802633405369438",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c2bd8239807f4a41b802633405369438",
+      "feePolicyUrl": "https://ceskoslovenskapsychologie.cz/index.php/csps/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1576-4737",
@@ -208,9 +264,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://revistas.ucm.es/index.php/CLAC/index",
-      "doajLookup": "https://doaj.org/toc/1576-4737",
+      "doajLookup": "https://doaj.org/toc/a9813f69b3304825888dd5589b362295",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a9813f69b3304825888dd5589b362295",
+      "feePolicyUrl": "https://revistas.ucm.es/index.php/CLAC/acceso",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1786-3341",
@@ -220,9 +280,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://www.civilszemle.hu/",
-      "doajLookup": "https://doaj.org/toc/1786-3341",
+      "doajLookup": "https://doaj.org/toc/fda4764da001468c8e19b66df1f072cc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/fda4764da001468c8e19b66df1f072cc",
+      "feePolicyUrl": "https://www.civilszemle.hu/en/etikai-szabalyzat/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1130-5274",
@@ -233,9 +297,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.copmadrid.org/clysa/",
-      "doajLookup": "https://doaj.org/toc/1130-5274",
+      "doajLookup": "https://doaj.org/toc/573db7f938b249dda99c64357e096ca5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/573db7f938b249dda99c64357e096ca5",
+      "feePolicyUrl": "https://journals.copmadrid.org/clysa/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0936-5907",
@@ -246,9 +314,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://www.degruyterbrill.com/journal/key/cogl/html",
-      "doajLookup": "https://doaj.org/toc/0936-5907",
+      "doajLookup": "https://doaj.org/toc/644345f18a2d460cb53fd3955f6d4f54",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/644345f18a2d460cb53fd3955f6d4f54",
+      "feePolicyUrl": "https://www.degruyterbrill.com/journal/key/cogl/html#overview",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0010-0870",
@@ -259,9 +331,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://crl.acrl.org/",
-      "doajLookup": "https://doaj.org/toc/0010-0870",
+      "doajLookup": "https://doaj.org/toc/f69de99a68644f7b8aa73b2343cc28a4",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/f69de99a68644f7b8aa73b2343cc28a4",
+      "feePolicyUrl": "https://crl.acrl.org/index.php/crl/about/submissions#copyrightNotice",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0891-2017",
@@ -272,9 +348,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://direct.mit.edu/coli",
-      "doajLookup": "https://doaj.org/toc/0891-2017",
+      "doajLookup": "https://doaj.org/toc/e81b8d65a28c456197a018934635f25a",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e81b8d65a28c456197a018934635f25a",
+      "feePolicyUrl": "https://cljournal.org/submissions.html",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2448-5799",
@@ -283,10 +363,14 @@
         "2448-5799"
       ],
       "sector": "society",
-      "publisherUrl": "https://convergencia.uaemex.mx",
-      "doajLookup": "https://doaj.org/toc/2448-5799",
+      "publisherUrl": "https://convergencia.uaemex.mx/",
+      "doajLookup": "https://doaj.org/toc/42df008ba5824c7c8a245511cb76a90c",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/42df008ba5824c7c8a245511cb76a90c",
+      "feePolicyUrl": "https://convergencia.uaemex.mx/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2253-797X",
@@ -295,10 +379,14 @@
         "2253-797X"
       ],
       "sector": "society",
-      "publisherUrl": "http://cultureandhistory.revistas.csic.es",
-      "doajLookup": "https://doaj.org/toc/2253-797X",
+      "publisherUrl": "http://cultureandhistory.revistas.csic.es/",
+      "doajLookup": "https://doaj.org/toc/33f212a24380444c85462a5e9cb0f1cb",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/33f212a24380444c85462a5e9cb0f1cb",
+      "feePolicyUrl": "http://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/about/editorialPolicies",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1802-7962",
@@ -307,10 +395,14 @@
         "1802-7962"
       ],
       "sector": "media",
-      "publisherUrl": "http://www.cyberpsychology.eu",
-      "doajLookup": "https://doaj.org/toc/1802-7962",
+      "publisherUrl": "http://www.cyberpsychology.eu/",
+      "doajLookup": "https://doaj.org/toc/2e7bd02a04d64df09b8748bbfbdacc86",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/2e7bd02a04d64df09b8748bbfbdacc86",
+      "feePolicyUrl": "http://cyberpsychology.eu/submission.php",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0011-5258",
@@ -321,9 +413,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0011-5258&lng=es&nrm=iso",
-      "doajLookup": "https://doaj.org/toc/0011-5258",
+      "doajLookup": "https://doaj.org/toc/b1554ae604a249a0809cdf70ecaf1fdc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/b1554ae604a249a0809cdf70ecaf1fdc",
+      "feePolicyUrl": "http://www.scielo.br/revistas/dados/iinstruc.htm#01",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1435-9871",
@@ -334,9 +430,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://www.demographic-research.org/",
-      "doajLookup": "https://doaj.org/toc/1435-9871",
+      "doajLookup": "https://doaj.org/toc/47dab06e634548f0afecae73f1d67ba8",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/47dab06e634548f0afecae73f1d67ba8",
+      "feePolicyUrl": "http://www.demographic-research.org/info/general_information.htm#No",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1330-0288",
@@ -347,9 +447,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://drustvena-istrazivanja.pilar.hr/index.php/drustvena-istrazivanja/index",
-      "doajLookup": "https://doaj.org/toc/1330-0288",
+      "doajLookup": "https://doaj.org/toc/217c07c849b24a30b330cd6e702bd64e",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/217c07c849b24a30b330cd6e702bd64e",
+      "feePolicyUrl": "https://drustvena-istrazivanja.pilar.hr/index.php/drustvena-istrazivanja/about/submissions#authorGuidelines",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1139-613X",
@@ -360,9 +464,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://revistas.uned.es/index.php/educacionXX1/index",
-      "doajLookup": "https://doaj.org/toc/1139-613X",
+      "doajLookup": "https://doaj.org/toc/3cd2c0f0e25d4194be103c18f36ff961",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3cd2c0f0e25d4194be103c18f36ff961",
+      "feePolicyUrl": "https://revistas.uned.es/index.php/educacionXX1/about#OpenAccessPolicy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1176-3647",
@@ -372,10 +480,14 @@
         "1436-4522"
       ],
       "sector": "education",
-      "publisherUrl": "https://www.j-ets.net",
-      "doajLookup": "https://doaj.org/toc/1176-3647",
+      "publisherUrl": "https://www.j-ets.net/",
+      "doajLookup": "https://doaj.org/toc/bea609b5a8f343c1b5fdd07782666cf3",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/bea609b5a8f343c1b5fdd07782666cf3",
+      "feePolicyUrl": "https://www.j-ets.net/author_guide#h.p_pdXUIz6AaAGw",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0013-3035",
@@ -385,9 +497,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://journals.savba.sk/index.php/ekonomickycasopis/index",
-      "doajLookup": "https://doaj.org/toc/0013-3035",
+      "doajLookup": "https://doaj.org/toc/e776e7be09cd4a978747abb5ab203ff6",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e776e7be09cd4a978747abb5ab203ff6",
+      "feePolicyUrl": "https://journals.savba.sk/index.php/ekonomickycasopis/Guidelines",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0041-3011",
@@ -397,9 +513,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "http://www.eltrimestreeconomico.com.mx/index.php/te/index",
-      "doajLookup": "https://doaj.org/toc/0041-3011",
+      "doajLookup": "https://doaj.org/toc/89297c4c412043b383682f8694963a48",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/89297c4c412043b383682f8694963a48",
+      "feePolicyUrl": "http://www.eltrimestreeconomico.com.mx/index.php/te/index",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0212-4521",
@@ -410,9 +530,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://revistes.uab.cat/ensciencias",
-      "doajLookup": "https://doaj.org/toc/0212-4521",
+      "doajLookup": "https://doaj.org/toc/9cf8f12568e24eceb08b0a5d7c2cf897",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9cf8f12568e24eceb08b0a5d7c2cf897",
+      "feePolicyUrl": "https://ensciencias.uab.cat/about#custom-7",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0718-1043",
@@ -422,9 +546,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos",
-      "doajLookup": "https://doaj.org/toc/0718-1043",
+      "doajLookup": "https://doaj.org/toc/1d02a7c6b1e1499587ada88bc3f138d5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/1d02a7c6b1e1499587ada88bc3f138d5",
+      "feePolicyUrl": "https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos/acceso-abierto",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0718-5286",
@@ -434,9 +562,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://estudiosdeeconomia.uchile.cl/",
-      "doajLookup": "https://doaj.org/toc/0718-5286",
+      "doajLookup": "https://doaj.org/toc/c3a6f9944f4f4bd88e3e870bd7c1749c",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c3a6f9944f4f4bd88e3e870bd7c1749c",
+      "feePolicyUrl": "https://estudiosdeeconomia.uchile.cl/index.php/EDE/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1654-4951",
@@ -447,9 +579,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.tandfonline.com/journals/zegp",
-      "doajLookup": "https://doaj.org/toc/1654-4951",
+      "doajLookup": "https://doaj.org/toc/056e3d8a99ac45b6b54d77875ab71955",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/056e3d8a99ac45b6b54d77875ab71955",
+      "feePolicyUrl": "https://www.tandfonline.com/action/authorSubmission?journalCode=ZEGP&page=instructions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0250-7161",
@@ -460,9 +596,13 @@
       ],
       "sector": "health",
       "publisherUrl": "http://www.eure.cl/index.php/eure/index",
-      "doajLookup": "https://doaj.org/toc/0250-7161",
+      "doajLookup": "https://doaj.org/toc/46ad2efb28cc4ddb808c9279b0f42972",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/46ad2efb28cc4ddb808c9279b0f42972",
+      "feePolicyUrl": "https://eure.cl/index.php/eure/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1889-1861",
@@ -473,9 +613,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "http://journals.copmadrid.org/ejpalc/",
-      "doajLookup": "https://doaj.org/toc/1889-1861",
+      "doajLookup": "https://doaj.org/toc/36e9f60dd5b040749e748155b09f1010",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/36e9f60dd5b040749e748155b09f1010",
+      "feePolicyUrl": "http://journals.copmadrid.org/ejpalc/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1567-7133",
@@ -486,9 +630,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://journals.open.tudelft.nl/ejtir",
-      "doajLookup": "https://doaj.org/toc/1567-7133",
+      "doajLookup": "https://doaj.org/toc/74d827fb354e4263bba3af219ff3adb7",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/74d827fb354e4263bba3af219ff3adb7",
+      "feePolicyUrl": "https://journals.open.tudelft.nl/ejtir/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1461-6696",
@@ -499,9 +647,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://direct.mit.edu/euso",
-      "doajLookup": "https://doaj.org/toc/1461-6696",
+      "doajLookup": "https://doaj.org/toc/13c969af5f83418db7ac31c5b2304a6a",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/13c969af5f83418db7ac31c5b2304a6a",
+      "feePolicyUrl": "https://direct.mit.edu/euso/pages/guide-for-authors#Publication%20Fees",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0920-1297",
@@ -512,9 +664,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.berghahnjournals.com/view/journals/focaal/focaal-overview.xml",
-      "doajLookup": "https://doaj.org/toc/0920-1297",
+      "doajLookup": "https://doaj.org/toc/8e27cb79412e4af0a25f69a8ed3e80f3",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/8e27cb79412e4af0a25f69a8ed3e80f3",
+      "feePolicyUrl": "https://www.berghahnjournals.com/page/boa-author-faq/author-faq",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0351-0271",
@@ -525,9 +681,13 @@
       ],
       "sector": "health",
       "publisherUrl": "http://www.geodetski-vestnik.com/en/",
-      "doajLookup": "https://doaj.org/toc/0351-0271",
+      "doajLookup": "https://doaj.org/toc/c219f1cb3c80471499ba319cfd01ceba",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c219f1cb3c80471499ba319cfd01ceba",
+      "feePolicyUrl": "http://www.geodetski-vestnik.com/en/info",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2169-575X",
@@ -537,9 +697,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://www.ghspjournal.org/",
-      "doajLookup": "https://doaj.org/toc/2169-575X",
+      "doajLookup": "https://doaj.org/toc/ca2477c355d649bea1984334944030c0",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/ca2477c355d649bea1984334944030c0",
+      "feePolicyUrl": "https://www.ghspjournal.org/instructions-authors#No_Author_fees",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1139-1472",
@@ -550,9 +714,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.historiaagraria.com/en/",
-      "doajLookup": "https://doaj.org/toc/1139-1472",
+      "doajLookup": "https://doaj.org/toc/0552aeedb0064be4ae9eba3e38c4ba96",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0552aeedb0064be4ae9eba3e38c4ba96",
+      "feePolicyUrl": "https://www.historiaagraria.com/en/policy/presentation/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0121-1617",
@@ -563,9 +731,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://revistas.uniandes.edu.co/journal/histcrit",
-      "doajLookup": "https://doaj.org/toc/0121-1617",
+      "doajLookup": "https://doaj.org/toc/f479d5677570447b91dd4d18442f28f5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/f479d5677570447b91dd4d18442f28f5",
+      "feePolicyUrl": "https://revistas.uniandes.edu.co/index.php/hiscrit/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2190-5010",
@@ -575,10 +747,14 @@
         "2190-5029"
       ],
       "sector": "society",
-      "publisherUrl": "http://www.history-of-geo-and-space-sciences.net",
-      "doajLookup": "https://doaj.org/toc/2190-5010",
+      "publisherUrl": "http://www.history-of-geo-and-space-sciences.net/",
+      "doajLookup": "https://doaj.org/toc/3d62fab2765a44678743779b91320235",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3d62fab2765a44678743779b91320235",
+      "feePolicyUrl": "https://www.history-of-geo-and-space-sciences.net/diamond_open_access.html",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1074-4827",
@@ -589,9 +765,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://press.anu.edu.au/publications/journals/human-ecology-review",
-      "doajLookup": "https://doaj.org/toc/1074-4827",
+      "doajLookup": "https://doaj.org/toc/830d155eb5f24e52b46ce849accecb02",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/830d155eb5f24e52b46ce849accecb02",
+      "feePolicyUrl": "https://press.anu.edu.au/publications/journals/human-ecology-review",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1139-7241",
@@ -602,9 +782,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://revistaiberica.org/index.php/iberica",
-      "doajLookup": "https://doaj.org/toc/1139-7241",
+      "doajLookup": "https://doaj.org/toc/0282455465c24c579eb0523933803655",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0282455465c24c579eb0523933803655",
+      "feePolicyUrl": "http://www.revistaiberica.org/index.php/iberica/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0019-5545",
@@ -615,9 +799,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.lww.com/indianjpsychiatry/Pages/default.aspx",
-      "doajLookup": "https://doaj.org/toc/0019-5545",
+      "doajLookup": "https://doaj.org/toc/c440814e8f4d43048f08abe46a8f8e8d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c440814e8f4d43048f08abe46a8f8e8d",
+      "feePolicyUrl": "https://journals.lww.com/indianjpsychiatry/Pages/instructionsforauthors.aspx",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1368-1613",
@@ -627,9 +815,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://publicera.kb.se/ir",
-      "doajLookup": "https://doaj.org/toc/1368-1613",
+      "doajLookup": "https://doaj.org/toc/713f06569b634655a67e05ae262f787b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/713f06569b634655a67e05ae262f787b",
+      "feePolicyUrl": "https://publicera.kb.se/ir/openaccess",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0730-9295",
@@ -640,9 +832,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://ital.corejournals.org/index.php/ital",
-      "doajLookup": "https://doaj.org/toc/0730-9295",
+      "doajLookup": "https://doaj.org/toc/8daa3a7774f5421c82e918e49c4e0af8",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/8daa3a7774f5421c82e918e49c4e0af8",
+      "feePolicyUrl": "https://ital.corejournals.org/index.php/ital/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0020-577X",
@@ -653,9 +849,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "http://tidsskriftet-ip.no/index.php/intpol",
-      "doajLookup": "https://doaj.org/toc/0020-577X",
+      "doajLookup": "https://doaj.org/toc/0b667e97ce024e88b4a5c38ac43a5e3e",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0b667e97ce024e88b4a5c38ac43a5e3e",
+      "feePolicyUrl": "https://tidsskriftet-ip.no/index.php/intpol/publicationFees",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1932-8036",
@@ -664,10 +864,14 @@
         "1932-8036"
       ],
       "sector": "media",
-      "publisherUrl": "https://ijoc.org",
-      "doajLookup": "https://doaj.org/toc/1932-8036",
+      "publisherUrl": "https://ijoc.org/",
+      "doajLookup": "https://doaj.org/toc/232d6e21bbfd4d57bb2ba8c2c52d15fb",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/232d6e21bbfd4d57bb2ba8c2c52d15fb",
+      "feePolicyUrl": "https://ijoc.org/index.php/ijoc/about/editorialPolicies#openAccessPolicy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2365-9440",
@@ -677,9 +881,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://educationaltechnologyjournal.springeropen.com/",
-      "doajLookup": "https://doaj.org/toc/2365-9440",
+      "doajLookup": "https://doaj.org/toc/3b2f2f46c97f449d80c6f5dfa3f30f8b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3b2f2f46c97f449d80c6f5dfa3f30f8b",
+      "feePolicyUrl": "https://link.springer.com/journal/41239/how-to-publish-with-us#Fees%20and%20funding",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2011-7922",
@@ -690,9 +898,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://revistas.usb.edu.co/index.php/IJPR/index",
-      "doajLookup": "https://doaj.org/toc/2011-7922",
+      "doajLookup": "https://doaj.org/toc/fd97239e293d42349f4c1d9d9eb866e2",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/fd97239e293d42349f4c1d9d9eb866e2",
+      "feePolicyUrl": "https://revistas.usb.edu.co/index.php/IJPR/about#open",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0020-7780",
@@ -702,10 +914,14 @@
         "1564-913X"
       ],
       "sector": "economics",
-      "publisherUrl": "https://en.ilr-rit.org",
-      "doajLookup": "https://doaj.org/toc/0020-7780",
+      "publisherUrl": "https://en.ilr-rit.org/",
+      "doajLookup": "https://doaj.org/toc/3590698ff6ac45c6ba5b058a6dd863e1",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3590698ff6ac45c6ba5b058a6dd863e1",
+      "feePolicyUrl": "https://en.ilr-rit.org/site/about/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1492-3831",
@@ -715,9 +931,13 @@
       ],
       "sector": "education",
       "publisherUrl": "http://www.irrodl.org/",
-      "doajLookup": "https://doaj.org/toc/1492-3831",
+      "doajLookup": "https://doaj.org/toc/0f819f167c4249de8bc28ab0f557c53d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0f819f167c4249de8bc28ab0f557c53d",
+      "feePolicyUrl": "http://www.irrodl.org/index.php/irrodl/about/submissions#authorGuidelines",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1850-373X",
@@ -727,9 +947,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://interseccionesantro.soc.unicen.edu.ar/index.php/intersecciones",
-      "doajLookup": "https://doaj.org/toc/1850-373X",
+      "doajLookup": "https://doaj.org/toc/30b2e215dcdf45b8819859ab98125b82",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/30b2e215dcdf45b8819859ab98125b82",
+      "feePolicyUrl": "https://interseccionesantro.soc.unicen.edu.ar/index.php/intersecciones/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0187-358X",
@@ -740,9 +964,13 @@
       ],
       "sector": "media",
       "publisherUrl": "http://rev-ib.unam.mx/ib/index.php/ib",
-      "doajLookup": "https://doaj.org/toc/0187-358X",
+      "doajLookup": "https://doaj.org/toc/a832f3f6d54d45b9909673c63b5b69fc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a832f3f6d54d45b9909673c63b5b69fc",
+      "feePolicyUrl": "http://rev-ib.unam.mx/ib/index.php/ib/about/editorialPolicies#custom-2",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1715-2593",
@@ -752,9 +980,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://islandstudiesjournal.org/",
-      "doajLookup": "https://doaj.org/toc/1715-2593",
+      "doajLookup": "https://doaj.org/toc/fe5f3989833d45389e5352bee96a24ca",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/fe5f3989833d45389e5352bee96a24ca",
+      "feePolicyUrl": "https://islandstudiesjournal.org/guidelines/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2045-4015",
@@ -763,10 +995,14 @@
         "2045-4015"
       ],
       "sector": "health",
-      "publisherUrl": "https://ijhpr.biomedcentral.com",
-      "doajLookup": "https://doaj.org/toc/2045-4015",
+      "publisherUrl": "https://ijhpr.biomedcentral.com/",
+      "doajLookup": "https://doaj.org/toc/971f3d6191474023832c90438580058d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/971f3d6191474023832c90438580058d",
+      "feePolicyUrl": "https://link.springer.com/journal/13584/how-to-publish-with-us#Fees%20and%20funding",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1740-357X",
@@ -775,10 +1011,14 @@
         "1740-357X"
       ],
       "sector": "linguistics",
-      "publisherUrl": "http://www.jostrans.org",
-      "doajLookup": "https://doaj.org/toc/1740-357X",
+      "publisherUrl": "http://www.jostrans.org/",
+      "doajLookup": "https://doaj.org/toc/72931ae0302f4b759cddeb24874a2e08",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/72931ae0302f4b759cddeb24874a2e08",
+      "feePolicyUrl": "https://www.jostrans.org/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1083-6101",
@@ -788,9 +1028,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://academic.oup.com/jcmc",
-      "doajLookup": "https://doaj.org/toc/1083-6101",
+      "doajLookup": "https://doaj.org/toc/08e2bb5dec204dbfba89a60f383e4af8",
       "feeSnapshot": "special",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/08e2bb5dec204dbfba89a60f383e4af8",
+      "feePolicyUrl": "https://academic.oup.com/jcmc/pages/General_Instructions#Open%20Access",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1868-1034",
@@ -801,9 +1045,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://journals.sagepub.com/home/saa",
-      "doajLookup": "https://doaj.org/toc/1868-1034",
+      "doajLookup": "https://doaj.org/toc/c8b29aaa9a0b411e9146b107825d1d13",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c8b29aaa9a0b411e9146b107825d1d13",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/saa",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2699-2337",
@@ -813,9 +1061,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://ubp.uni-bamberg.de/jfr/index.php/jfr",
-      "doajLookup": "https://doaj.org/toc/2699-2337",
+      "doajLookup": "https://doaj.org/toc/92e1358f3b9545968bf41f3664ce58a2",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/92e1358f3b9545968bf41f3664ce58a2",
+      "feePolicyUrl": "https://ubp.uni-bamberg.de/jfr/index.php/jfr/OpenAccessCopyright",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2053-9711",
@@ -825,9 +1077,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://academic.oup.com/jlb",
-      "doajLookup": "https://doaj.org/toc/2053-9711",
+      "doajLookup": "https://doaj.org/toc/ed02b8b7d07e45289f939e7846f5f018",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/ed02b8b7d07e45289f939e7846f5f018",
+      "feePolicyUrl": "https://academic.oup.com/jlb/pages/General_Instructions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2161-7201",
@@ -838,9 +1094,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://academic.oup.com/jla",
-      "doajLookup": "https://doaj.org/toc/2161-7201",
+      "doajLookup": "https://doaj.org/toc/e8ae581bb5dc4ca6898cde4012d6dde5",
       "feeSnapshot": "special",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e8ae581bb5dc4ca6898cde4012d6dde5",
+      "feePolicyUrl": "https://academic.oup.com/jla/pages/General_Instructions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1834-4909",
@@ -850,9 +1110,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.sagepub.com/home/pac",
-      "doajLookup": "https://doaj.org/toc/1834-4909",
+      "doajLookup": "https://doaj.org/toc/95df16863dfe46158f375936b78d9fe8",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/95df16863dfe46158f375936b78d9fe8",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/PAC",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2095-2546",
@@ -863,9 +1127,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://www.sciencedirect.com/journal/journal-of-sport-and-health-science",
-      "doajLookup": "https://doaj.org/toc/2095-2546",
+      "doajLookup": "https://doaj.org/toc/30547672293645e780a6665facd9ec89",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/30547672293645e780a6665facd9ec89",
+      "feePolicyUrl": "https://www.sciencedirect.com/science/journal/20952546/publish/open-access-options",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1536-5050",
@@ -875,9 +1143,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://jmla.mlanet.org/ojs/jmla",
-      "doajLookup": "https://doaj.org/toc/1536-5050",
+      "doajLookup": "https://doaj.org/toc/aa512d48efaf4e3db72e691fcd2bc261",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/aa512d48efaf4e3db72e691fcd2bc261",
+      "feePolicyUrl": "https://jmla.mlanet.org/ojs/jmla/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1576-5962",
@@ -888,9 +1160,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.copmadrid.org/jwop",
-      "doajLookup": "https://doaj.org/toc/1576-5962",
+      "doajLookup": "https://doaj.org/toc/0c8ee0ed6c09426781d21ed88d27de49",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0c8ee0ed6c09426781d21ed88d27de49",
+      "feePolicyUrl": "https://journals.copmadrid.org/jwop/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1739-4341",
@@ -900,9 +1176,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://kedi.re.kr/eng/kedi/main/contents.do?menuNo=200022",
-      "doajLookup": "https://doaj.org/toc/1739-4341",
+      "doajLookup": "https://doaj.org/toc/2640d18dd9b6401998a69139dd97503c",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/2640d18dd9b6401998a69139dd97503c",
+      "feePolicyUrl": "https://kedi.re.kr/eng/kedi/main/contents.do?menuNo=200027",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1094-3501",
@@ -911,10 +1191,14 @@
         "1094-3501"
       ],
       "sector": "education",
-      "publisherUrl": "http://www.lltjournal.org",
-      "doajLookup": "https://doaj.org/toc/1094-3501",
+      "publisherUrl": "http://www.lltjournal.org/",
+      "doajLookup": "https://doaj.org/toc/4aecf1a877df43159833134a7eaae7ad",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/4aecf1a877df43159833134a7eaae7ad",
+      "feePolicyUrl": "https://www.lltjournal.org/about/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2198-3526",
@@ -925,9 +1209,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://www.latinaer.org/",
-      "doajLookup": "https://doaj.org/toc/2198-3526",
+      "doajLookup": "https://doaj.org/toc/c82fda8ba227494e9293d0d9de9e6fe4",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c82fda8ba227494e9293d0d9de9e6fe4",
+      "feePolicyUrl": "https://www.latinaer.org/guidelines",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0024-2527",
@@ -938,9 +1226,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://journals.ala.org/index.php/lrts/index",
-      "doajLookup": "https://doaj.org/toc/0024-2527",
+      "doajLookup": "https://doaj.org/toc/0ceec0c1c155409b9896aade0dd6d949",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0ceec0c1c155409b9896aade0dd6d949",
+      "feePolicyUrl": "https://journals.ala.org/index.php/lrts/index",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0024-2667",
@@ -950,10 +1242,14 @@
         "1865-8423"
       ],
       "sector": "media",
-      "publisherUrl": "https://www.degruyter.com/journal/key/libr/html",
-      "doajLookup": "https://doaj.org/toc/0024-2667",
+      "publisherUrl": "https://www.degruyter.com/journal/key/libr/html#overview",
+      "doajLookup": "https://doaj.org/toc/4c6b6103a92246b0b24297fcd83b868c",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/4c6b6103a92246b0b24297fcd83b868c",
+      "feePolicyUrl": "https://www.degruyter.com/publication/journal_key/LIBR/downloadAsset/LIBR_Instructions%20for%20Authors.pdf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1430-0532",
@@ -964,9 +1260,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://www.degruyter.com/journal/key/lity/html",
-      "doajLookup": "https://doaj.org/toc/1430-0532",
+      "doajLookup": "https://doaj.org/toc/d88da7704e5a430982455bee01aa1994",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/d88da7704e5a430982455bee01aa1994",
+      "feePolicyUrl": "https://www.degruyter.com/journal/key/lity/html#overview",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0024-3949",
@@ -977,9 +1277,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://www.degruyter.com/journal/key/ling/html",
-      "doajLookup": "https://doaj.org/toc/0024-3949",
+      "doajLookup": "https://doaj.org/toc/02eae8178bbe403cbc7bea29bf7d2e16",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/02eae8178bbe403cbc7bea29bf7d2e16",
+      "feePolicyUrl": "https://www.degruyter.com/journal/key/ling/html#overview",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1846-5412",
@@ -989,9 +1293,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://hrcak.srce.hr/ljetopis",
-      "doajLookup": "https://doaj.org/toc/1846-5412",
+      "doajLookup": "https://doaj.org/toc/38f3c0e4568a4ba1b98c6ba4b06b59b2",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/38f3c0e4568a4ba1b98c6ba4b06b59b2",
+      "feePolicyUrl": "https://hrcak.srce.hr/upute/guide_authors_Ljetopis_socijalnog_rada.pdf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0718-2244",
@@ -1001,9 +1309,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://www.magallania.cl/index.php/magallania",
-      "doajLookup": "https://doaj.org/toc/0718-2244",
+      "doajLookup": "https://doaj.org/toc/9810309355a64a6f9e251a026b5843d5",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9810309355a64a6f9e251a026b5843d5",
+      "feePolicyUrl": "http://www.magallania.cl/index.php/magallania/copyright",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1614-1881",
@@ -1014,9 +1326,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://meth.psychopen.eu/",
-      "doajLookup": "https://doaj.org/toc/1614-1881",
+      "doajLookup": "https://doaj.org/toc/3f600816b8124ddf9f04130d9e2efe9e",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3f600816b8124ddf9f04130d9e2efe9e",
+      "feePolicyUrl": "https://meth.psychopen.eu/index.php/meth/policies",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1210-8812",
@@ -1027,9 +1343,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://reference-global.com/journal/MGR",
-      "doajLookup": "https://doaj.org/toc/1210-8812",
+      "doajLookup": "https://doaj.org/toc/19a2a47f82a341fa94f355ab6315f959",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/19a2a47f82a341fa94f355ab6315f959",
+      "feePolicyUrl": "https://reference-global.com/journal/MGR?tab=article-processing-charges",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0924-0519",
@@ -1040,9 +1360,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://journals.sagepub.com/home/NQH",
-      "doajLookup": "https://doaj.org/toc/0924-0519",
+      "doajLookup": "https://doaj.org/toc/5b1309162b1f4961b342edafe50ef0d8",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/5b1309162b1f4961b342edafe50ef0d8",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/NQH",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1455-0725",
@@ -1053,9 +1377,13 @@
       ],
       "sector": "health",
       "publisherUrl": "http://journals.sagepub.com/home/nada",
-      "doajLookup": "https://doaj.org/toc/1455-0725",
+      "doajLookup": "https://doaj.org/toc/b33d3bb1be9e4caf9394a5dff8ae620b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/b33d3bb1be9e4caf9394a5dff8ae620b",
+      "feePolicyUrl": "https://journals.sagepub.com/author-instructions/nad",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1382-2373",
@@ -1065,9 +1393,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://brill.com/view/journals/nwig/nwig-overview.xml",
-      "doajLookup": "https://doaj.org/toc/1382-2373",
+      "doajLookup": "https://doaj.org/toc/29e869ef66304fb590e9c9b199851a9d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/29e869ef66304fb590e9c9b199851a9d",
+      "feePolicyUrl": "https://brill.com/fileasset/downloads_products/Author_Instructions/NWIG.pdf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1452-595X",
@@ -1078,9 +1410,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://doiserbia.nb.rs/journal.aspx?issn=1452-595X",
-      "doajLookup": "https://doaj.org/toc/1452-595X",
+      "doajLookup": "https://doaj.org/toc/5c35911aa35c46ce8cd1ca642309c457",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/5c35911aa35c46ce8cd1ca642309c457",
+      "feePolicyUrl": "https://doiserbia.nb.rs/journal.aspx?issn=1452-595X&pg=editorialpolicy#Open%20access%20policy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1405-7425",
@@ -1090,9 +1426,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://rppoblacion.uaemex.mx/pp/index.php/papelesdepoblacion/index",
-      "doajLookup": "https://doaj.org/toc/1405-7425",
+      "doajLookup": "https://doaj.org/toc/a193ccb05e1d41a6be8f5519fe8fadcc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a193ccb05e1d41a6be8f5519fe8fadcc",
+      "feePolicyUrl": "http://rppoblacion.uaemex.mx/pp/index.php/papelesdepoblacion/about/editorialPolicies#custom-3",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0165-0645",
@@ -1103,9 +1443,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://pedagogischestudien.nl/index",
-      "doajLookup": "https://doaj.org/toc/0165-0645",
+      "doajLookup": "https://doaj.org/toc/419fc10df91a45f7add80cae9d46c982",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/419fc10df91a45f7add80cae9d46c982",
+      "feePolicyUrl": "https://pedagogischestudien.nl/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0188-7653",
@@ -1116,9 +1460,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://perfilesla.flacso.edu.mx/index.php/perfilesla/index",
-      "doajLookup": "https://doaj.org/toc/0188-7653",
+      "doajLookup": "https://doaj.org/toc/0434239d3d9f4549931c2775a4397e85",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0434239d3d9f4549931c2775a4397e85",
+      "feePolicyUrl": "https://perfilesla.flacso.edu.mx/index.php/perfilesla/politicaaccesoabierto",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1231-1413",
@@ -1127,10 +1475,14 @@
         "1231-1413"
       ],
       "sector": "society",
-      "publisherUrl": "https://www.polish-sociological-review.eu",
-      "doajLookup": "https://doaj.org/toc/1231-1413",
+      "publisherUrl": "https://www.polish-sociological-review.eu/",
+      "doajLookup": "https://doaj.org/toc/598b3c3dfdaf495b919aaa6111cdb5eb",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/598b3c3dfdaf495b919aaa6111cdb5eb",
+      "feePolicyUrl": "https://polish-sociological-review.eu/Instructions-for-Authors,2185.html",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0032-4663",
@@ -1141,9 +1493,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.revue-population.fr/",
-      "doajLookup": "https://doaj.org/toc/0032-4663",
+      "doajLookup": "https://doaj.org/toc/864b2cb92c8546569b7d4bfe06c0b2fc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/864b2cb92c8546569b7d4bfe06c0b2fc",
+      "feePolicyUrl": "https://www.revue-population.fr/la-revue/politique_de_diffusion/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1545-1151",
@@ -1153,9 +1509,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://www.cdc.gov/pcd",
-      "doajLookup": "https://doaj.org/toc/1545-1151",
+      "doajLookup": "https://doaj.org/toc/af78c4d11e114089ae3f2582b444ad42",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/af78c4d11e114089ae3f2582b444ad42",
+      "feePolicyUrl": "https://www.cdc.gov/pcd/for_authors/general_information.htm",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1895-6912",
@@ -1166,9 +1526,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://ph.pollub.pl/index.php/preko/index",
-      "doajLookup": "https://doaj.org/toc/1895-6912",
+      "doajLookup": "https://doaj.org/toc/1de83f110e5545678b8aa4c7f282122b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/1de83f110e5545678b8aa4c7f282122b",
+      "feePolicyUrl": "https://ph.pollub.pl/index.php/preko/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1135-755X",
@@ -1179,9 +1543,13 @@
       ],
       "sector": "education",
       "publisherUrl": "https://journals.copmadrid.org/psed/",
-      "doajLookup": "https://doaj.org/toc/1135-755X",
+      "doajLookup": "https://doaj.org/toc/d2bd3de464a5436a85628c0cdfef884a",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/d2bd3de464a5436a85628c0cdfef884a",
+      "feePolicyUrl": "https://journals.copmadrid.org/psed/acerca-de.php",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0211-2159",
@@ -1191,10 +1559,14 @@
         "1576-8597"
       ],
       "sector": "psychology",
-      "publisherUrl": "https://psicologicajournal.com",
-      "doajLookup": "https://doaj.org/toc/0211-2159",
+      "publisherUrl": "https://psicologicajournal.com/",
+      "doajLookup": "https://doaj.org/toc/5f654e3b7f094f11a8893cf8a398e1df",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/5f654e3b7f094f11a8893cf8a398e1df",
+      "feePolicyUrl": "https://psicologicajournal.com/about/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0048-5705",
@@ -1204,9 +1576,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://doiserbia.nb.rs/Journal.aspx?ISSN=0048-5705",
-      "doajLookup": "https://doaj.org/toc/0048-5705",
+      "doajLookup": "https://doaj.org/toc/9c39714b2be74a19bf3d7c7574120d6d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9c39714b2be74a19bf3d7c7574120d6d",
+      "feePolicyUrl": "https://doiserbia.nb.rs/journal.aspx?issn=0048-5705&pg=editorialpolicy#Open%20access%20policy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1132-0559",
@@ -1217,9 +1593,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.copmadrid.org/pi",
-      "doajLookup": "https://doaj.org/toc/1132-0559",
+      "doajLookup": "https://doaj.org/toc/588d3ed300824754b39170221594b545",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/588d3ed300824754b39170221594b545",
+      "feePolicyUrl": "https://journals.copmadrid.org/pi/authors",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0034-7590",
@@ -1230,9 +1610,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0034-7590&lng=en&nrm=iso",
-      "doajLookup": "https://doaj.org/toc/0034-7590",
+      "doajLookup": "https://doaj.org/toc/51e6aa36b7bb4c5c9a9d8d87715962ee",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/51e6aa36b7bb4c5c9a9d8d87715962ee",
+      "feePolicyUrl": "http://www.scielo.br/revistas/rae/iinstruc.htm",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1330-2965",
@@ -1243,9 +1627,13 @@
       ],
       "sector": "society",
       "publisherUrl": "http://www.rsp.hr/ojs2/index.php/rsp/index",
-      "doajLookup": "https://doaj.org/toc/1330-2965",
+      "doajLookup": "https://doaj.org/toc/dbd0591d361e4cdeae333ef5e51d9c06",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/dbd0591d361e4cdeae333ef5e51d9c06",
+      "feePolicyUrl": "http://www.rsp.hr/ojs2/index.php/rsp/about/editorialPolicies#custom2",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1806-4892",
@@ -1256,9 +1644,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://rbgn.fecap.br/RBGN",
-      "doajLookup": "https://doaj.org/toc/1806-4892",
+      "doajLookup": "https://doaj.org/toc/a50d35d81c7a4742ad1082b947122e12",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a50d35d81c7a4742ad1082b947122e12",
+      "feePolicyUrl": "https://rbgn.fecap.br/RBGN/about/editorialPolicies#openAccessPolicy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0034-7329",
@@ -1269,9 +1661,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "http://www.scielo.br/scielo.php?script=sci_serial&pid=0034-7329&lng=pt&nrm=iso",
-      "doajLookup": "https://doaj.org/toc/0034-7329",
+      "doajLookup": "https://doaj.org/toc/3017ed493b1a479d8664d2c9145e4be9",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/3017ed493b1a479d8664d2c9145e4be9",
+      "feePolicyUrl": "http://www.scielo.br/revistas/rbpi/iinstruc.htm",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0718-3437",
@@ -1281,9 +1677,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://revistachilenadederecho.uc.cl/index.php/Rchd/index",
-      "doajLookup": "https://doaj.org/toc/0718-3437",
+      "doajLookup": "https://doaj.org/toc/e174fa367d8b4c4ca032c88cc3ab0e46",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e174fa367d8b4c4ca032c88cc3ab0e46",
+      "feePolicyUrl": "https://revistachilenadederecho.uc.cl/index.php/Rchd/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1138-4891",
@@ -1294,9 +1694,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://revistas.um.es/rcsar",
-      "doajLookup": "https://doaj.org/toc/1138-4891",
+      "doajLookup": "https://doaj.org/toc/c8788d1a1dd24401818bd5cc4e746ef7",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/c8788d1a1dd24401818bd5cc4e746ef7",
+      "feePolicyUrl": "https://revistas.um.es/rcsar/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1576-0162",
@@ -1307,9 +1711,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "http://uhu.es/publicaciones/ojs/index.php/REM/index",
-      "doajLookup": "https://doaj.org/toc/1576-0162",
+      "doajLookup": "https://doaj.org/toc/819c163815504885b5bcc7cd2ce75bb2",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/819c163815504885b5bcc7cd2ce75bb2",
+      "feePolicyUrl": "https://uhu.es/publicaciones/ojs/index.php/REM/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0123-885X",
@@ -1320,9 +1728,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://revistas.uniandes.edu.co/index.php/res",
-      "doajLookup": "https://doaj.org/toc/0123-885X",
+      "doajLookup": "https://doaj.org/toc/d225760193bf40858d41960bbe5ce942",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/d225760193bf40858d41960bbe5ce942",
+      "feePolicyUrl": "https://revistas.uniandes.edu.co/index.php/res/editorial-policy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0379-8682",
@@ -1333,9 +1745,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://revistanortegrande.uc.cl/index.php/RGNG",
-      "doajLookup": "https://doaj.org/toc/0379-8682",
+      "doajLookup": "https://doaj.org/toc/47269af8190041b4b5eea71fe75db168",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/47269af8190041b4b5eea71fe75db168",
+      "feePolicyUrl": "https://revistanortegrande.uc.cl/index.php/RGNG/acceso_abierto",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1132-7200",
@@ -1346,9 +1762,13 @@
       ],
       "sector": "economics",
       "publisherUrl": "https://revistes.ub.edu/index.php/HistoriaIndustrial/index",
-      "doajLookup": "https://doaj.org/toc/1132-7200",
+      "doajLookup": "https://doaj.org/toc/9810277957a3455a81a17c1b451caf13",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9810277957a3455a81a17c1b451caf13",
+      "feePolicyUrl": "https://revistes.ub.edu/index.php/HistoriaIndustrial/about/submissions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0210-0614",
@@ -1358,10 +1778,14 @@
         "1988-4621"
       ],
       "sector": "media",
-      "publisherUrl": "http://redc.revistas.csic.es",
-      "doajLookup": "https://doaj.org/toc/0210-0614",
+      "publisherUrl": "http://redc.revistas.csic.es/",
+      "doajLookup": "https://doaj.org/toc/1651e9a5b2434404a6c0e6d285c2d82b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/1651e9a5b2434404a6c0e6d285c2d82b",
+      "feePolicyUrl": "http://redc.revistas.csic.es/index.php/redc/about/editorialPolicies",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1135-5727",
@@ -1372,9 +1796,13 @@
       ],
       "sector": "health",
       "publisherUrl": "http://www.msc.es/resp",
-      "doajLookup": "https://doaj.org/toc/1135-5727",
+      "doajLookup": "https://doaj.org/toc/0a9332153456425696d9c19598b6834d",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/0a9332153456425696d9c19598b6834d",
+      "feePolicyUrl": "http://www.msssi.gob.es/biblioPublic/publicaciones/recursos_propios/resp/revista_cdrom/misc/normas.pdf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0034-9712",
@@ -1384,10 +1812,14 @@
         "1988-429X"
       ],
       "sector": "society",
-      "publisherUrl": "http://revintsociologia.revistas.csic.es",
-      "doajLookup": "https://doaj.org/toc/0034-9712",
+      "publisherUrl": "http://revintsociologia.revistas.csic.es/",
+      "doajLookup": "https://doaj.org/toc/e7ab4bc50bd848558440974473f4fd7b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/e7ab4bc50bd848558440974473f4fd7b",
+      "feePolicyUrl": "http://revintsociologia.revistas.csic.es/index.php/revintsociologia/about/editorialPolicies",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1020-4989",
@@ -1398,9 +1830,13 @@
       ],
       "sector": "health",
       "publisherUrl": "http://www.paho.org/journal/",
-      "doajLookup": "https://doaj.org/toc/1020-4989",
+      "doajLookup": "https://doaj.org/toc/107a7d081ddf4e128db74b340317ff42",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/107a7d081ddf4e128db74b340317ff42",
+      "feePolicyUrl": "https://journal.paho.org/en/about-journal",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0035-1121",
@@ -1411,9 +1847,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://journals.openedition.org/rga/",
-      "doajLookup": "https://doaj.org/toc/0035-1121",
+      "doajLookup": "https://doaj.org/toc/9c1b6937305049db8a96605bb7716c53",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9c1b6937305049db8a96605bb7716c53",
+      "feePolicyUrl": "https://journals.openedition.org/rga/?page=informations",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1138-2783",
@@ -1424,9 +1864,13 @@
       ],
       "sector": "education",
       "publisherUrl": "http://revistas.uned.es/index.php/ried",
-      "doajLookup": "https://doaj.org/toc/1138-2783",
+      "doajLookup": "https://doaj.org/toc/83de745bdfa44629ad5b0deded258a88",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/83de745bdfa44629ad5b0deded258a88",
+      "feePolicyUrl": "http://revistas.uned.es/index.php/ried",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2377-8253",
@@ -1436,10 +1880,14 @@
         "2377-8261"
       ],
       "sector": "society",
-      "publisherUrl": "https://www.rsfjournal.org",
-      "doajLookup": "https://doaj.org/toc/2377-8253",
+      "publisherUrl": "https://www.rsfjournal.org/",
+      "doajLookup": "https://doaj.org/toc/4c3dc113e2c440f8840bab6b427c4cb1",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/4c3dc113e2c440f8840bab6b427c4cb1",
+      "feePolicyUrl": "https://www.rsfjournal.org/content/overview-rsf",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1445-6354",
@@ -1449,9 +1897,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://www.rrh.org.au/",
-      "doajLookup": "https://doaj.org/toc/1445-6354",
+      "doajLookup": "https://doaj.org/toc/a02c3f2700e44c79bc415ce09dbae6c3",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a02c3f2700e44c79bc415ce09dbae6c3",
+      "feePolicyUrl": "https://www.rrh.org.au/journal/information_for_authors/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1669-2381",
@@ -1462,9 +1914,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://revistas.unla.edu.ar/saludcolectiva",
-      "doajLookup": "https://doaj.org/toc/1669-2381",
+      "doajLookup": "https://doaj.org/toc/92c3cc22fbda4b5e80f5f0c49fa3a598",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/92c3cc22fbda4b5e80f5f0c49fa3a598",
+      "feePolicyUrl": "https://revistas.unla.edu.ar/saludcolectiva/Acceso",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0036-3634",
@@ -1474,10 +1930,14 @@
         "1606-7916"
       ],
       "sector": "health",
-      "publisherUrl": "https://saludpublica.mx",
-      "doajLookup": "https://doaj.org/toc/0036-3634",
+      "publisherUrl": "https://saludpublica.mx/",
+      "doajLookup": "https://doaj.org/toc/29e8fab9cbdb4d438c19bd80fa1f93a3",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/29e8fab9cbdb4d438c19bd80fa1f93a3",
+      "feePolicyUrl": "https://saludpublica.mx/index.php/spm/about#custom-0",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0104-1290",
@@ -1488,9 +1948,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://www.scielo.br/j/sausoc/",
-      "doajLookup": "https://doaj.org/toc/0104-1290",
+      "doajLookup": "https://doaj.org/toc/2585894b3b4845e6a674b46bf60478c0",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/2585894b3b4845e6a674b46bf60478c0",
+      "feePolicyUrl": "https://www.scielo.br/journal/sausoc/about/#instructions",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2243-4690",
@@ -1500,9 +1964,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://sciencetechnologystudies.journal.fi/index",
-      "doajLookup": "https://doaj.org/toc/2243-4690",
+      "doajLookup": "https://doaj.org/toc/9e3a7ba65f774e27944eceb90b3430fc",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9e3a7ba65f774e27944eceb90b3430fc",
+      "feePolicyUrl": "https://sciencetechnologystudies.journal.fi/index",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0037-1998",
@@ -1513,9 +1981,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.degruyter.com/journal/key/semi/html",
-      "doajLookup": "https://doaj.org/toc/0037-1998",
+      "doajLookup": "https://doaj.org/toc/d793e5a43963478e9a53b004e070ff12",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/d793e5a43963478e9a53b004e070ff12",
+      "feePolicyUrl": "https://www.degruyter.com/journal/key/semi/html",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0214-9141",
@@ -1526,9 +1998,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "http://www.sintagma.udl.cat/",
-      "doajLookup": "https://doaj.org/toc/0214-9141",
+      "doajLookup": "https://doaj.org/toc/31598943b408468f980c85df38aa26ec",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/31598943b408468f980c85df38aa26ec",
+      "feePolicyUrl": "https://www.sintagma.udl.cat/es/publicacio/Procediment/#proceso-de-evaluacion",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0351-0026",
@@ -1539,9 +2015,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://reference-global.com/journal/SJPH",
-      "doajLookup": "https://doaj.org/toc/0351-0026",
+      "doajLookup": "https://doaj.org/toc/b194b49bc9ec4b97ad1b496bd1f54733",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/b194b49bc9ec4b97ad1b496bd1f54733",
+      "feePolicyUrl": "https://reference-global.com/journal/SJPH?tab=article-processing-charges",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0155-977X",
@@ -1552,9 +2032,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.berghahnjournals.com/view/journals/social-analysis/social-analysis-overview.xml",
-      "doajLookup": "https://doaj.org/toc/0155-977X",
+      "doajLookup": "https://doaj.org/toc/62460c1e22754ed89c4919b744975ce1",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/62460c1e22754ed89c4919b744975ce1",
+      "feePolicyUrl": "https://www.berghahnjournals.com/page/boa-author-faq/author-faq",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0964-0282",
@@ -1565,9 +2049,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.berghahnjournals.com/view/journals/saas/saas-overview.xml",
-      "doajLookup": "https://doaj.org/toc/0964-0282",
+      "doajLookup": "https://doaj.org/toc/7f72724bd7014d4eadcdd41324ddde48",
       "feeSnapshot": "s2o",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/7f72724bd7014d4eadcdd41324ddde48",
+      "feePolicyUrl": "https://www.berghahnjournals.com/page/boa-author-faq/author-faq",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0049-1225",
@@ -1578,9 +2066,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://sociologia.sav.sk/en/journal",
-      "doajLookup": "https://doaj.org/toc/0049-1225",
+      "doajLookup": "https://doaj.org/toc/46b80ef7c8824481a23e0296ea40ec59",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/46b80ef7c8824481a23e0296ea40ec59",
+      "feePolicyUrl": "https://sociologia.sav.sk/en/static.php?id=1153#a5",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2336-128X",
@@ -1590,9 +2082,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://sreview.soc.cas.cz/",
-      "doajLookup": "https://doaj.org/toc/2336-128X",
+      "doajLookup": "https://doaj.org/toc/bbca1c4502fd4f058d51fdae9dcaf774",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/bbca1c4502fd4f058d51fdae9dcaf774",
+      "feePolicyUrl": "https://sreview.soc.cas.cz/artkey/inf-990000-2000_Review-Process.php",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0038-0342",
@@ -1601,10 +2097,14 @@
         "0038-0342"
       ],
       "sector": "society",
-      "publisherUrl": "https://sociologiskforskning.se",
-      "doajLookup": "https://doaj.org/toc/0038-0342",
+      "publisherUrl": "https://sociologiskforskning.se/",
+      "doajLookup": "https://doaj.org/toc/a6ff49e0926d45dd90e44389ee7e94e9",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a6ff49e0926d45dd90e44389ee7e94e9",
+      "feePolicyUrl": "https://sociologiskforskning.se/sf/openaccess",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0039-3320",
@@ -1615,9 +2115,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://journals.savba.sk/index.php/studiapsychologica/",
-      "doajLookup": "https://doaj.org/toc/0039-3320",
+      "doajLookup": "https://doaj.org/toc/a2008e51489c41338a8d55d2ab52dd2b",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a2008e51489c41338a8d55d2ab52dd2b",
+      "feePolicyUrl": "https://journals.savba.sk/index.php/studiapsychologica/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2083-5205",
@@ -1628,9 +2132,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "http://pressto.amu.edu.pl/index.php/ssllt",
-      "doajLookup": "https://doaj.org/toc/2083-5205",
+      "doajLookup": "https://doaj.org/toc/6e3eb60a43d84aae9a6c9c4bf3c7a9a1",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/6e3eb60a43d84aae9a6c9c4bf3c7a9a1",
+      "feePolicyUrl": "https://pressto.amu.edu.pl/index.php/ssllt/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1864-3361",
@@ -1640,9 +2148,13 @@
       ],
       "sector": "psychology",
       "publisherUrl": "https://ojs.ub.uni-konstanz.de/srm/",
-      "doajLookup": "https://doaj.org/toc/1864-3361",
+      "doajLookup": "https://doaj.org/toc/7bbd3dd3a6044c4e843c69d7d558adb0",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/7bbd3dd3a6044c4e843c69d7d558adb0",
+      "feePolicyUrl": "https://ojs.ub.uni-konstanz.de/srm/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0103-2070",
@@ -1652,9 +2164,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.scielo.br/j/ts/",
-      "doajLookup": "https://doaj.org/toc/0103-2070",
+      "doajLookup": "https://doaj.org/toc/69bdc0a083d04975887e900d33c16554",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/69bdc0a083d04975887e900d33c16554",
+      "feePolicyUrl": "https://www.scielo.br/journal/ts/about/#about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1682-3141",
@@ -1665,9 +2181,13 @@
       ],
       "sector": "health",
       "publisherUrl": "https://journals.lww.com/jnr-twna/pages/default.aspx",
-      "doajLookup": "https://doaj.org/toc/1682-3141",
+      "doajLookup": "https://doaj.org/toc/11490d2ac09340809bba29cbc021da77",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/11490d2ac09340809bba29cbc021da77",
+      "feePolicyUrl": "https://journals.lww.com/jnr-twna/pages/default.aspx",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0040-716X",
@@ -1678,9 +2198,13 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.scup.com/journal/tfs",
-      "doajLookup": "https://doaj.org/toc/0040-716X",
+      "doajLookup": "https://doaj.org/toc/779d71b70a864292a092e70db9b230e9",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/779d71b70a864292a092e70db9b230e9",
+      "feePolicyUrl": "https://www.scup.com/page/tfs/about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0082-5638",
@@ -1690,10 +2214,14 @@
         "1988-3218"
       ],
       "sector": "society",
-      "publisherUrl": "http://tp.revistas.csic.es",
-      "doajLookup": "https://doaj.org/toc/0082-5638",
+      "publisherUrl": "http://tp.revistas.csic.es/",
+      "doajLookup": "https://doaj.org/toc/9db2acf2e4ba422388fd964c0ec01286",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/9db2acf2e4ba422388fd964c0ec01286",
+      "feePolicyUrl": "http://tp.revistas.csic.es/index.php/tp/about/editorialPolicies#openAccessPolicy",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-2307-387X",
@@ -1703,9 +2231,13 @@
       ],
       "sector": "linguistics",
       "publisherUrl": "https://direct.mit.edu/tacl",
-      "doajLookup": "https://doaj.org/toc/2307-387X",
+      "doajLookup": "https://doaj.org/toc/a5783173c8e241cbb9df5e6a5bc407b0",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/a5783173c8e241cbb9df5e6a5bc407b0",
+      "feePolicyUrl": "https://direct.mit.edu/journals/pages/open-access#diamond",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0103-3786",
@@ -1715,9 +2247,13 @@
       ],
       "sector": "media",
       "publisherUrl": "https://www.scielo.br/j/tinf/",
-      "doajLookup": "https://doaj.org/toc/0103-3786",
+      "doajLookup": "https://doaj.org/toc/8809cd54f6cc49d58da0228704183fa9",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/8809cd54f6cc49d58da0228704183fa9",
+      "feePolicyUrl": "https://www.scielo.br/journal/tinf/about/#about",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-1842-2845",
@@ -1728,9 +2264,13 @@
       ],
       "sector": "politics",
       "publisherUrl": "https://www.rtsa.ro/tras/index.php/tras",
-      "doajLookup": "https://doaj.org/toc/1842-2845",
+      "doajLookup": "https://doaj.org/toc/676a2e7b755942569a17341e637252ff",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/676a2e7b755942569a17341e637252ff",
+      "feePolicyUrl": "https://rtsa.ro/tras/index.php/tras/pages/view/forauthors",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     },
     {
       "id": "issn-0591-2385",
@@ -1741,9 +2281,20 @@
       ],
       "sector": "society",
       "publisherUrl": "https://www.zygonjournal.org/",
-      "doajLookup": "https://doaj.org/toc/0591-2385",
+      "doajLookup": "https://doaj.org/toc/d00e3ece81a9418a877b4723aaeb700c",
       "feeSnapshot": "disclosed",
-      "policyVerifiedAt": null
+      "policyVerifiedAt": null,
+      "doajRecordUrl": "https://doaj.org/toc/d00e3ece81a9418a877b4723aaeb700c",
+      "feePolicyUrl": "https://www.zygonjournal.org/site/about/",
+      "linkProvenance": "English reference edition, directory pp. 8–19, exact source hyperlinks matched by ISSN",
+      "linksLiveVerified": false
     }
-  ]
+  ],
+  "linkAudit": {
+    "date": "2026-12-10",
+    "matched": 136,
+    "links": 408,
+    "source": "English reference edition directory; ISSN and publisher URL alignment",
+    "liveVerified": false
+  }
 }
