@@ -1,0 +1,267 @@
+{
+  "version": "1.0",
+  "dateModified": "2026-12-10",
+  "policy": {
+    "canonical": "Use stable author IDs and canonical names in visible bylines and normalized citations. Preserve publisher spellings separately as source metadata when different.",
+    "matching": "Resolve exact canonical name, Arabic name, or explicitly recorded alias; never fuzzy-match distinct people.",
+    "identifiers": "Only link known ORCID identifiers; null means not yet supplied. Existing masthead IDs are carried forward, not independently verified.",
+    "integration": "Each catalogue publication has an ordered authorRefs array. New briefs must resolve authorRefs against this registry to generate bilingual bylines, ORCID links, citation metadata and structured author records. Do not create duplicates; add a new record only for a distinct author."
+  },
+  "authors": [
+    {
+      "id": "okba-abdelaoui",
+      "name": {
+        "en": "Okba Abdelaoui",
+        "ar": "عقبة عبداللاوي"
+      },
+      "aliases": [
+        "Okba Abdellaoui"
+      ],
+      "orcid": "https://orcid.org/0000-0001-5367-4912",
+      "identifierSource": "Existing site identity; owner-confirmed"
+    },
+    {
+      "id": "samiha-djedidi",
+      "name": {
+        "en": "Samiha Djedidi",
+        "ar": "سميحة جديدي"
+      },
+      "aliases": [
+        "Samiha Dgedidi",
+        "Samiha DJEDIDI"
+      ],
+      "orcid": "https://orcid.org/0000-0002-8901-5350",
+      "identifierSource": "Owner-supplied correction, 2026-12-10"
+    },
+    {
+      "id": "abdelmalek-bahi",
+      "name": {
+        "en": "Abdelmalek Bahi",
+        "ar": "عبد المالك باهي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0009-0004-2976-1150",
+      "identifierSource": "Owner-supplied correction, 2026-12-10"
+    },
+    {
+      "id": "ouafa-bahi",
+      "name": {
+        "en": "Ouafa Bahi",
+        "ar": "وفاء باهي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0003-3716-0588",
+      "identifierSource": "Owner-supplied correction, 2026-12-10"
+    },
+    {
+      "id": "issam-djouadi",
+      "name": {
+        "en": "Issam Djouadi",
+        "ar": "عصام جوادي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0001-9460-1330",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "amal-rahmane",
+      "name": {
+        "en": "Amal Rahmane",
+        "ar": "أمل رحماني"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0003-4581-7033",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "hichem-gharbi",
+      "name": {
+        "en": "Hichem Gharbi",
+        "ar": "هشام غربي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0002-6054-9631",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "lotfi-mekhzoumi",
+      "name": {
+        "en": "Lotfi Mekhzoumi",
+        "ar": "لطفي مخزومي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0002-3752-7178",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "moussa-hezla",
+      "name": {
+        "en": "Moussa Hezla",
+        "ar": "موسى هزلة"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0001-7088-3492",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "khalifa-khaldi",
+      "name": {
+        "en": "Khalifa Khaldi",
+        "ar": "خليفة خالدي"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0002-8563-4162",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "sabrina-chikh-amnache",
+      "name": {
+        "en": "Sabrina Chikh-Amnache",
+        "ar": "صبرينة شيخ أمناش"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0002-1319-599X",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "abdelrahim-madani",
+      "name": {
+        "en": "AbdelRahim Madani",
+        "ar": "عبد الرحيم مداني"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0009-0001-0481-3469",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "ibrahim-debbab",
+      "name": {
+        "en": "Ibrahim Debbab",
+        "ar": "إبراهيم دباب"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0009-0007-6878-025X",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "ahmed-zakane",
+      "name": {
+        "en": "Ahmed Zakane",
+        "ar": "أحمد زقان"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0002-0349-4259",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "nadjoua-harnane",
+      "name": {
+        "en": "Nadjoua Harnane",
+        "ar": "نجوى حرنان"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0000-0001-9879-1469",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "zergoune-mohamed",
+      "name": {
+        "en": "Zergoune Mohamed",
+        "ar": "محمد زرقون"
+      },
+      "aliases": [],
+      "orcid": "https://orcid.org/0009-0000-4830-9814",
+      "identifierSource": "Existing published website author masthead"
+    },
+    {
+      "id": "mohammed-lassoued",
+      "name": {
+        "en": "Mohammed Lassoued",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "nadjla-hezla",
+      "name": {
+        "en": "Nadjla Hezla",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "khadidja-selim",
+      "name": {
+        "en": "Khadidja Selim",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "brahim-ben-moussa",
+      "name": {
+        "en": "Brahim Ben Moussa",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "yacine-rehouma",
+      "name": {
+        "en": "Yacine Rehouma",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "hichem-touati",
+      "name": {
+        "en": "Hichem Touati",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "ali-moustefaoui",
+      "name": {
+        "en": "Ali Moustefaoui",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "abdellah-ayachi",
+      "name": {
+        "en": "Abdellah Ayachi",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "nawal-ben-amara",
+      "name": {
+        "en": "Nawal Ben Amara",
+        "ar": null
+      },
+      "aliases": [],
+      "orcid": null,
+      "identifierSource": "Not supplied; do not infer"
+    }
+  ]
+}
