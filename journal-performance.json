@@ -383,5 +383,14 @@
       "noteAr": "قيم معلنة في جدول المجلة لسنة المؤشر 2025، وتطابق الدليل. الربع يخص فئة الاقتصاد.",
       "noteEn": "Official journal table for metric year 2025; matches the reference guide. Quartile is for Economics."
     }
+  },
+  "localJcrProtocol": {
+    "baseline": "JCR 2026; metric year 2025",
+    "privateSource": "User-provided master and SSCI subset files; no value-level repository copy",
+    "schema": "journal-private-jcr2026-protocol.json",
+    "importType": "Local CSV via journal-workspace.js",
+    "categories": "Quartiles retained by category and not collapsed when disagreeing",
+    "verification": "Publisher records remain separate; same-year mismatches flagged",
+    "usage": "Licensed private use only; data remain in browser session"
   }
 }
