@@ -1,6 +1,6 @@
 {
   "version": "1.9",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-10",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -1211,6 +1211,69 @@
       "libraryType": "journal-article",
       "librarySortDate": "2024-04-02",
       "librarySortDateBasis": "recorded publication date"
+    },
+    {
+      "title": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach",
+      "authors": [
+        "Lotfi Mekhzoumi",
+        "Nadjoua Harnane",
+        "Abdellah Ayachi",
+        "Okba Abdellaoui"
+      ],
+      "citation": "Mekhzoumi, L., Harnane, N., Ayachi, A., & Abdellaoui, O. (2022). The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach. International Journal of Economics and Financial Issues, 12(2), 96–103.",
+      "doi": "10.32479/ijefi.12771",
+      "datePublished": "2022-03-14",
+      "publicationDate": "2022-03-14",
+      "librarySortDate": "2022-03-14",
+      "libraryType": "journal-article",
+      "publicationDatePrecision": "day",
+      "official": "https://doi.org/10.32479/ijefi.12771",
+      "publisher": "https://www.econjournals.com/index.php/ijefi/article/view/12771",
+      "fullText": "https://www.econjournals.com/index.php/ijefi/article/download/12771/6698",
+      "brief": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html",
+      "license": "CC BY 4.0",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-evidence.csv",
+        "countryMeans": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-country-means.csv",
+        "records": 34,
+        "source": "Tables 2, 4–6 and equation 7, pp. 99, 101"
+      },
+      "visual": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-graphical-abstract.svg",
+      "methods": [
+        "MG",
+        "CCEMG",
+        "AMG",
+        "CS-DL",
+        "CS-ARDL"
+      ],
+      "sample": {
+        "countries": 31,
+        "start": 1980,
+        "end": 2019,
+        "observations": 1240
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-graphical-abstract-ar.svg"
+      },
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-kuznets-industrialized-countries.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
+        "provenance": "AI-generated editorial illustration",
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-kuznets-industrialized-countries.webp",
+          "width": 640,
+          "height": 336
+        }
+      }
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",

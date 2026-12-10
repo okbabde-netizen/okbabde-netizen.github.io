@@ -1,0 +1,616 @@
+{
+  "doi": "10.32479/ijefi.12771",
+  "source": "https://www.econjournals.com/index.php/ijefi/article/download/12771/6698",
+  "sample": {
+    "countries": 31,
+    "start": 1980,
+    "end": 2019,
+    "observations": 1240
+  },
+  "published_turning_points": [
+    31602.768,
+    85819.368
+  ],
+  "turning_points_source": "Equation 7, p. 101",
+  "coefficients": [
+    {
+      "model": "MG",
+      "term": "LGDPpc",
+      "estimate": "-790.7",
+      "standard_error": "279.5",
+      "stars": "**",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "MG",
+      "term": "LGDPpc2",
+      "estimate": "74.41",
+      "standard_error": "27.22",
+      "stars": "**",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "MG",
+      "term": "LGDPpc3",
+      "estimate": "-2.333",
+      "standard_error": "0.889",
+      "stars": "**",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "MG",
+      "term": "LECpc",
+      "estimate": "0.927",
+      "standard_error": "0.0798",
+      "stars": "***",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "MG",
+      "term": "LGI",
+      "estimate": "-0.357",
+      "standard_error": "0.120",
+      "stars": "**",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CCEMG",
+      "term": "LGDPpc",
+      "estimate": "46.79",
+      "standard_error": "100.1",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CCEMG",
+      "term": "LGDPpc2",
+      "estimate": "-5.450",
+      "standard_error": "10.76",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CCEMG",
+      "term": "LGDPpc3",
+      "estimate": "0.211",
+      "standard_error": "0.386",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CCEMG",
+      "term": "LECpc",
+      "estimate": "0.783",
+      "standard_error": "0.0750",
+      "stars": "***",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CCEMG",
+      "term": "LGI",
+      "estimate": "0.143",
+      "standard_error": "0.133",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "AMG",
+      "term": "LGDPpc",
+      "estimate": "63.50",
+      "standard_error": "151.6",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "AMG",
+      "term": "LGDPpc2",
+      "estimate": "-6.548",
+      "standard_error": "14.99",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "AMG",
+      "term": "LGDPpc3",
+      "estimate": "0.229",
+      "standard_error": "0.500",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "AMG",
+      "term": "LECpc",
+      "estimate": "0.652",
+      "standard_error": "0.0612",
+      "stars": "***",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "AMG",
+      "term": "LGI",
+      "estimate": "0.0981",
+      "standard_error": "0.108",
+      "stars": "",
+      "p_printed": null,
+      "table": 5,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "LGDPpc",
+      "estimate": "-923.37",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.027",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "LGDPpc2",
+      "estimate": "85.21",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.03",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "LGDPpc3",
+      "estimate": "-2.61",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.034",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "LECpc",
+      "estimate": "0.66",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "LGI",
+      "estimate": "-0.21",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.108",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "L.LGDPpc",
+      "estimate": "-0.35",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-DL",
+      "term": "L.LCO2pc",
+      "estimate": "0.36",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "L.LCO2pc",
+      "estimate": "0.37",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "LGDPpc",
+      "estimate": "-646.02",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.009",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "LGDPpc2",
+      "estimate": "60.12",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.013",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "LGDPpc3",
+      "estimate": "-1.87",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.021",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "LECpc",
+      "estimate": "0.65",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (SR)",
+      "term": "LGI",
+      "estimate": "-0.02",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.83",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LCO2pc",
+      "estimate": "-0.63",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LGDPpc",
+      "estimate": "1.08",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.000",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LGDPpc2",
+      "estimate": "-1235.93",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.004",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LGDPpc3",
+      "estimate": "114.51",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.006",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LECpc",
+      "estimate": "-3.54",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.009",
+      "table": 6,
+      "page": 101
+    },
+    {
+      "model": "CS-ARDL (LR)",
+      "term": "Lr.LGI",
+      "estimate": "0.14",
+      "standard_error": null,
+      "stars": null,
+      "p_printed": "0.612",
+      "table": 6,
+      "page": 101
+    }
+  ],
+  "country_means": [
+    {
+      "country": "Argentina",
+      "CO2pc": "3.497",
+      "GDPpc": "8476.84",
+      "ECpc": "18913.17",
+      "GI": "61.3075",
+      "POPd": "13.35105"
+    },
+    {
+      "country": "Australia",
+      "CO2pc": "16.00025",
+      "GDPpc": "43278.83",
+      "ECpc": "65270.64",
+      "GI": "74.4625",
+      "POPd": "2.527369"
+    },
+    {
+      "country": "Austria",
+      "CO2pc": "7.5245",
+      "GDPpc": "39835.71",
+      "ECpc": "45140.96",
+      "GI": "82.85",
+      "POPd": "97.70375"
+    },
+    {
+      "country": "Belgium",
+      "CO2pc": "10.0855",
+      "GDPpc": "37741.28",
+      "ECpc": "64735.91",
+      "GI": "85.9675",
+      "POPd": "343.1633"
+    },
+    {
+      "country": "Brazil",
+      "CO2pc": "1.6085",
+      "GDPpc": "9323.286",
+      "ECpc": "12617.75",
+      "GI": "51.82",
+      "POPd": "20.42023"
+    },
+    {
+      "country": "Canada",
+      "CO2pc": "15.609",
+      "GDPpc": "39881.8",
+      "ECpc": "109334.8",
+      "GI": "77.7975",
+      "POPd": "3.372844"
+    },
+    {
+      "country": "China",
+      "CO2pc": "3.548",
+      "GDPpc": "2699.266",
+      "ECpc": "13195.79",
+      "GI": "49.3",
+      "POPd": "130.761"
+    },
+    {
+      "country": "Denmark",
+      "CO2pc": "9.559",
+      "GDPpc": "52009.01",
+      "ECpc": "41675.71",
+      "GI": "84.12",
+      "POPd": "126.6735"
+    },
+    {
+      "country": "Finland",
+      "CO2pc": "10.34525",
+      "GDPpc": "38328.52",
+      "ECpc": "63429.93",
+      "GI": "80.54",
+      "POPd": "16.98244"
+    },
+    {
+      "country": "France",
+      "CO2pc": "5.74875",
+      "GDPpc": "36166.13",
+      "ECpc": "46541.78",
+      "GI": "81.12",
+      "POPd": "111.8866"
+    },
+    {
+      "country": "Germany",
+      "CO2pc": "10.56025",
+      "GDPpc": "36828.35",
+      "ECpc": "49365.38",
+      "GI": "81.39",
+      "POPd": "231.6469"
+    },
+    {
+      "country": "Hungary",
+      "CO2pc": "5.71725",
+      "GDPpc": "11004.89",
+      "ECpc": "28682.2",
+      "GI": "72.515",
+      "POPd": "113.7452"
+    },
+    {
+      "country": "India",
+      "CO2pc": "0.9215",
+      "GDPpc": "975.8966",
+      "ECpc": "3766.978",
+      "GI": "46.465",
+      "POPd": "350.7454"
+    },
+    {
+      "country": "Indonesia",
+      "CO2pc": "1.17725",
+      "GDPpc": "2435.916",
+      "ECpc": "5281.571",
+      "GI": "53.5425",
+      "POPd": "115.8854"
+    },
+    {
+      "country": "Ireland",
+      "CO2pc": "8.698",
+      "GDPpc": "39948.45",
+      "ECpc": "37251.32",
+      "GI": "79.79",
+      "POPd": "57.99745"
+    },
+    {
+      "country": "Italy",
+      "CO2pc": "6.566",
+      "GDPpc": "32835.57",
+      "ECpc": "32544.93",
+      "GI": "75.3975",
+      "POPd": "196.7179"
+    },
+    {
+      "country": "Japan",
+      "CO2pc": "8.55175",
+      "GDPpc": "40233.97",
+      "ECpc": "42712.14",
+      "GI": "66.4575",
+      "POPd": "342.8914"
+    },
+    {
+      "country": "Korea",
+      "CO2pc": "8.0135",
+      "GDPpc": "15417.92",
+      "ECpc": "42627.08",
+      "GI": "63.8475",
+      "POPd": "475.7618"
+    },
+    {
+      "country": "Malaysia",
+      "CO2pc": "4.66875",
+      "GDPpc": "7050.639",
+      "ECpc": "24363.48",
+      "GI": "69.3",
+      "POPd": "69.50078"
+    },
+    {
+      "country": "Netherlands",
+      "CO2pc": "9.86525",
+      "GDPpc": "42915.73",
+      "ECpc": "61521.9",
+      "GI": "85.4525",
+      "POPd": "467.4196"
+    },
+    {
+      "country": "Norway",
+      "CO2pc": "7.03",
+      "GDPpc": "75188.91",
+      "ECpc": "104388.4",
+      "GI": "81.82",
+      "POPd": "12.50722"
+    },
+    {
+      "country": "Portugal",
+      "CO2pc": "4.2845",
+      "GDPpc": "19058.89",
+      "ECpc": "23553.58",
+      "GI": "73.515",
+      "POPd": "111.6562"
+    },
+    {
+      "country": "Singapore",
+      "CO2pc": "8.36475",
+      "GDPpc": "34242.18",
+      "ECpc": "113182",
+      "GI": "76.9025",
+      "POPd": "5831.088"
+    },
+    {
+      "country": "South Africa",
+      "CO2pc": "7.139",
+      "GDPpc": "6567.351",
+      "ECpc": "26914.16",
+      "GI": "54.6525",
+      "POPd": "36.19106"
+    },
+    {
+      "country": "Spain",
+      "CO2pc": "5.69",
+      "GDPpc": "26059.61",
+      "ECpc": "32100.05",
+      "GI": "74.8225",
+      "POPd": "84.06226"
+    },
+    {
+      "country": "Sweden",
+      "CO2pc": "5.7295",
+      "GDPpc": "44318.02",
+      "ECpc": "70336.64",
+      "GI": "84.5975",
+      "POPd": "21.94124"
+    },
+    {
+      "country": "Switzerland",
+      "CO2pc": "5.59975",
+      "GDPpc": "66953.94",
+      "ECpc": "46255.29",
+      "GI": "84.605",
+      "POPd": "184.0507"
+    },
+    {
+      "country": "Thailand",
+      "CO2pc": "2.32925",
+      "GDPpc": "3710.648",
+      "ECpc": "12267.11",
+      "GI": "58.175",
+      "POPd": "119.6443"
+    },
+    {
+      "country": "Turkey",
+      "CO2pc": "2.96825",
+      "GDPpc": "8913.15",
+      "ECpc": "13599.12",
+      "GI": "60.4175",
+      "POPd": "81.81758"
+    },
+    {
+      "country": "USA",
+      "CO2pc": "18.27325",
+      "GDPpc": "42273.86",
+      "ECpc": "86684.55",
+      "GI": "74.705",
+      "POPd": "30.44934"
+    },
+    {
+      "country": "United Kingdom",
+      "CO2pc": "8.43225",
+      "GDPpc": "33919.15",
+      "ECpc": "41304.4",
+      "GI": "84.5475",
+      "POPd": "247.7475"
+    }
+  ],
+  "country_means_source": "Table 2, p. 99",
+  "westerlund_robust_p": {
+    "Gt": 0.08,
+    "Ga": 0.045,
+    "Pt": 0.008,
+    "Pa": 0.013
+  },
+  "westerlund_source": "Table 4, p. 101",
+  "notes": "Transcribed numeric strings preserve printed precision. Table 6 long-run labels are retained literally. Values printed 0.000 are rounded."
+}
