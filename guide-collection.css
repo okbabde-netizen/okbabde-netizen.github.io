@@ -1,0 +1,42 @@
+/* Scholarly guides library — shared editorial structure with publications pages.
+   Uses home-v3.css and home-v3-ar.css; component rules scoped to avoid drift. */
+.guide-library-page{max-width:1100px}
+.guide-title-line{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.guide-title-line>div{min-width:0;flex:1 1 480px}
+.guide-title-line h1{font-family:var(--serif);color:var(--ink);margin:4px 0 10px}
+.guide-library-page .lead{max-width:73ch;line-height:1.75}
+.guide-eyebrow{display:inline-block;font-size:.75rem;font-weight:750;letter-spacing:.04em;color:var(--teal-dark);text-transform:uppercase}
+.guide-library-count{color:var(--muted);font-size:.8rem;background:var(--pale);border:1px solid var(--line);padding:8px 12px;border-radius:999px;max-width:100%}
+.guide-series-item{display:grid;grid-template-columns:minmax(120px,168px) minmax(0,1fr);gap:clamp(16px,2.5vw,30px);border-radius:10px;padding:clamp(16px,2.5vw,27px);box-shadow:0 8px 24px rgba(7,31,53,.045);border-top:3px solid var(--teal)}
+.guide-series-item h2{font:700 clamp(1.28rem,2.1vw,1.7rem)/1.5 var(--serif);margin:9px 0 8px}
+.guide-series-item .meta{color:var(--teal-dark);font-weight:650}
+.guide-series-item p{line-height:1.65}
+.guide-card-desc{font-size:.94rem;color:var(--muted);max-width:74ch}
+.guide-edition-note{font-size:.78rem;color:var(--ink);font-weight:680;margin:12px 0 13px}
+.guide-book-stack{position:relative;width:100%;max-width:168px;align-self:start;padding:6px 8px 18px 0;isolation:isolate}
+.guide-book-stack:before{content:"";position:absolute;inset:6px 0 18px 0;background:linear-gradient(160deg,#eaf5f3,#d7e5e4);border:1px solid var(--line);border-radius:8px;z-index:-1;transform:translate(4px,4px)}
+.guide-book-stack img{display:block;aspect-ratio:813/1150;object-fit:cover;background:#f2f5f5}
+.guide-primary-cover{display:block;width:86%;border:1px solid #cddbd9;box-shadow:0 9px 17px #142d4027;transform:rotate(-1deg);transition:transform .2s ease}
+.guide-secondary-cover{position:absolute;width:32%;bottom:6px;inset-inline-end:0;box-shadow:0 3px 10px #142d4038;border:2px solid white;transform:rotate(5deg);transition:transform .2s ease}
+.guide-primary-cover:hover{transform:translateY(-3px) rotate(-1deg)}
+.guide-secondary-cover:hover{transform:translateY(-3px) rotate(2deg)}
+.guide-library-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px 0 13px}
+.guide-action{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:9px 10px;border:1px solid #bcd3d0;border-radius:7px;background:#f8fcfb;color:var(--teal-dark);font-size:.81rem;font-weight:750;text-decoration:none;transition:background .18s,border-color .18s,transform .18s}
+.guide-action:hover{background:#e5f2ef;border-color:var(--teal-dark);text-decoration:none;transform:translateY(-1px)}
+.guide-action-primary{background:var(--teal-dark);color:white;border-color:var(--teal-dark)}
+.guide-action-primary:hover{background:#064f55;color:white}
+.guide-action:focus-visible,.guide-primary-cover:focus-visible,.guide-secondary-cover:focus-visible{outline:3px solid var(--gold-dark);outline-offset:3px}
+.guide-action-icon{width:21px;height:21px;flex:none}
+.guide-arrow{opacity:.7;font-size:1rem}
+.guide-card-footer{display:flex;flex-wrap:wrap;gap:7px 17px;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:.79rem;font-weight:650}
+.guide-card-footer a{overflow-wrap:anywhere}
+html[lang="ar"] .guide-title-line h1,html[lang="ar"] .guide-series-item h2{font-family:"Noto Naskh Arabic","Amiri",serif;line-height:1.5}
+html[lang="ar"] .guide-library-page .lead{font-family:"Noto Sans Arabic",sans-serif;line-height:1.85}
+html[lang="ar"] .guide-book-stack{padding:6px 0 18px 8px}
+html[lang="ar"] .guide-secondary-cover{transform:rotate(-5deg)}
+html[lang="ar"] .guide-action{font-family:"Noto Sans Arabic",sans-serif;font-size:.83rem}
+html[lang="ar"] .guide-series-item h2{font-size:clamp(1.36rem,2vw,1.75rem)}
+@media(max-width:740px){.guide-series-item{grid-template-columns:110px minmax(0,1fr);gap:15px}.guide-library-actions{grid-template-columns:1fr}.guide-action{justify-content:flex-start;min-height:44px}.guide-arrow{margin-inline-start:auto}.guide-card-footer{gap:8px 12px}}
+@media(max-width:480px){.guide-series-item{grid-template-columns:1fr}.guide-book-stack{max-width:115px;justify-self:center}.guide-library-actions{grid-template-columns:1fr}.guide-series-item h2{font-size:1.23rem}.guide-library-count{font-size:.72rem}}
+@media(prefers-reduced-motion:reduce){.guide-action,.guide-primary-cover,.guide-secondary-cover{transition:none}}
+@media print{.guide-library-actions{grid-template-columns:repeat(3,1fr)}.guide-series-item{break-inside:avoid;box-shadow:none}}
