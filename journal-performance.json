@@ -1,10 +1,10 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "retrieved": "2026-12-10",
   "coverage": {
     "journals": 136,
-    "publisherRecords": 9,
-    "remaining": 127
+    "publisherRecords": 10,
+    "remaining": 126
   },
   "scope": "Source-linked publisher observations; checked against available public source snapshots. Access date is not source update date. Conflicts, incomplete cohorts, indicative times, unknown periods, and bounds are preserved and excluded from numerical ranking. Historical guide unchanged.",
   "definitions": {
@@ -357,6 +357,31 @@
       },
       "noteAr": "لا ندمج متوسطات العددين دون أوزان. لا نستنتج 19% قبولا من 81% رفضا، ولا نربط النسبة بفوج 2024 دون دليل.",
       "noteEn": "Do not pool issue means without weights. Do not infer 19% acceptance or assign the rejection percentage to the 2024 cohort without evidence."
+    },
+    "issn-1582-9146": {
+      "title": "Amfiteatru Economic",
+      "source": "https://amfiteatrueconomic.ro/JournalMetrics.aspx",
+      "sourceType": "Official journal metrics table",
+      "accessed": "2026-12-10",
+      "jif": {
+        "value": 2.6,
+        "year": 2025
+      },
+      "fiveYearJif": {
+        "value": 2.3,
+        "year": 2025
+      },
+      "jci": {
+        "value": 0.63,
+        "year": 2025
+      },
+      "quartile": {
+        "value": "Q2",
+        "year": 2025,
+        "category": "Economics"
+      },
+      "noteAr": "قيم معلنة في جدول المجلة لسنة المؤشر 2025، وتطابق الدليل. الربع يخص فئة الاقتصاد.",
+      "noteEn": "Official journal table for metric year 2025; matches the reference guide. Quartile is for Economics."
     }
   }
 }
