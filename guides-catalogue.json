@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "section": {
     "ar": "الأدلة والموارد العلمية",
     "en": "Scholarly Guides & Resources",
@@ -36,7 +36,19 @@
         "ar": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-ar-cover.jpg",
         "en": "https://okbabde-netizen.github.io/guides/diamond-open-access-ssci-2026-en-cover.jpg"
       },
-      "performanceRegistry": "https://okbabde-netizen.github.io/journal-performance.json"
+      "performanceRegistry": "https://okbabde-netizen.github.io/journal-performance.json",
+      "explorer": {
+        "ar": "https://okbabde-netizen.github.io/journal-explorer-ar.html",
+        "en": "https://okbabde-netizen.github.io/journal-explorer.html"
+      },
+      "comparison": {
+        "ar": "https://okbabde-netizen.github.io/journal-compare-ar.html",
+        "en": "https://okbabde-netizen.github.io/journal-compare.html"
+      }
     }
-  ]
+  ],
+  "series": {
+    "ar": "https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html",
+    "en": "https://okbabde-netizen.github.io/knowledge-without-barriers.html"
+  }
 }
