@@ -1,0 +1,169 @@
+{
+  "source": "https://www.econjournals.com/index.php/ijefi/article/view/6650",
+  "pdf": "https://www.econjournals.com/index.php/ijefi/article/download/6650/pdf",
+  "publication_date": "2018-09-04",
+  "pages": "7–10",
+  "sample": {
+    "start": 1970,
+    "end": 2016,
+    "calendar_years": 47,
+    "estimation_n": null
+  },
+  "long_run": {
+    "table": 2,
+    "page": 9,
+    "model": "ARDL(2,0,0,0)",
+    "rows": [
+      {
+        "term": "LBM",
+        "coefficient": 0.37128,
+        "se": 0.058278,
+        "printed_significance": "1%"
+      },
+      {
+        "term": "LCPI",
+        "coefficient": 0.56645,
+        "se": 0.044092,
+        "printed_significance": "1%"
+      },
+      {
+        "term": "LIMPORTLC",
+        "coefficient": 0.26861,
+        "se": 0.060346,
+        "printed_significance": "1%"
+      },
+      {
+        "term": "Intercept",
+        "coefficient": 3.7663,
+        "se": 0.29325,
+        "printed_significance": "1%"
+      }
+    ]
+  },
+  "error_correction": {
+    "table": 3,
+    "page": 9,
+    "rows": [
+      {
+        "term": "Constant",
+        "coefficient": 3.4013,
+        "se": 0.55767,
+        "mark": ""
+      },
+      {
+        "term": "ΔLGDPLC(t−1)",
+        "coefficient": 0.27224,
+        "se": 0.12156,
+        "mark": "a"
+      },
+      {
+        "term": "ΔLBM(t−1)",
+        "coefficient": 0.3353,
+        "se": 0.095276,
+        "mark": "b"
+      },
+      {
+        "term": "ΔLCPI(t−1)",
+        "coefficient": 0.51156,
+        "se": 0.090849,
+        "mark": "b"
+      },
+      {
+        "term": "ΔLIMPORTLC(t−1)",
+        "coefficient": 0.24259,
+        "se": 0.054457,
+        "mark": "b"
+      },
+      {
+        "term": "ECM(t−1)",
+        "coefficient": -0.9031,
+        "se": 0.15371,
+        "mark": "b"
+      }
+    ]
+  },
+  "adf": {
+    "table": 1,
+    "page": 9,
+    "columns": [
+      "term",
+      "level_constant",
+      "level_trend",
+      "difference_constant",
+      "difference_trend"
+    ],
+    "rows": [
+      [
+        "LGDPLC",
+        "−2.935001 (−1.695264)",
+        "−3.523623 (−1.217492)",
+        "−2.936942*** (−6.353675)",
+        "−3.526609*** (−6.745328)"
+      ],
+      [
+        "LBM",
+        "−2.375946 (−2.926622)",
+        "−0.925799 (−3.510740)",
+        "5.255518*** (−2.928142)",
+        "−6.025510*** (−3.513075)"
+      ],
+      [
+        "LCPI",
+        "−1.510773 (−2.928142)",
+        "−2.081153 (−3.513075)",
+        "−2.169812*** (−2.928142)",
+        "−2.375543*** (−3.513075)"
+      ],
+      [
+        "LIMPORT",
+        "−1.335680*** (−2.926622)",
+        "−3.267803* (−3.518090)",
+        "−5.230046 (−2.929734)",
+        "−5.488872 (−3.515523)"
+      ]
+    ],
+    "note": "Fields transcribed as printed; inconsistent order and significance not resolved."
+  },
+  "diagnostics": {
+    "table": 4,
+    "page": 10,
+    "rows": [
+      [
+        "Serial correlation",
+        "0.030804",
+        "0.418",
+        "0.51261",
+        "0.480"
+      ],
+      [
+        "Functional form",
+        "2.1647",
+        "0.626",
+        "0.18421",
+        "0.671"
+      ],
+      [
+        "Normality",
+        "0.40690",
+        "0.000",
+        "—",
+        "—"
+      ],
+      [
+        "Heteroscedasticity",
+        "0.29085",
+        "0.240",
+        "1.3584",
+        "0.251"
+      ]
+    ],
+    "r2": 0.9989,
+    "dw": 1.9855
+  },
+  "derived": {
+    "adjustment_fraction": 0.9031,
+    "remaining_fraction": 0.0969,
+    "conditional_long_run_scenario": "100*expm1(sum(beta_i*log1p(change_i/100)))",
+    "note": "Algebraic calculations, not a forecast or re-estimation."
+  }
+}
