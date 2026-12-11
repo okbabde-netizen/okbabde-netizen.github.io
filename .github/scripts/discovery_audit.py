@@ -92,7 +92,16 @@ def main():
             if home == BASE+"ar.html":
                 arabic_url = pub.get("arabicBrief", u.removesuffix(".html")+"-ar.html")
                 if arabic_url in pages: targets.add(arabic_url)
-            assert targets & {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
+            # A publication may be linked via the bilingual publications hub.
+            # Verify a short, crawlable HTML link path without requiring homepage duplication.
+            reached={home}
+            frontier={home}
+            for _ in range(3):
+                candidates={urllib.parse.urldefrag(urllib.parse.urljoin(v,a))[0]
+                            for v in frontier if v in pages for a in pages[v].anchors}
+                frontier=(candidates & set(pages))-reached
+                reached.update(frontier)
+            assert targets & reached,(home,u,"missing catalogue link within three static hops")
         for key in ["json","csv"]:
             assert pub["evidence"][key] in {urllib.parse.urljoin(u,a).split("#")[0] for a in p.anchors},(u,key,"missing evidence link")
         if pub.get("fullTextKind")=="landingPage":
@@ -103,7 +112,16 @@ def main():
         assert any(n.get("@id")==BASE+"#person" for n in nodes(p)),u
         assert any(n.get("@type")=="Dataset" for n in nodes(p)),u
         d=json.loads(read(local(pub["evidence"]["json"])))
-        assert len(d["records"])==pub["evidence"].get("records",pub["evidence"].get("regressionDiagnosticRecords")),u
+        spec=pub["evidence"]
+        arrays=spec.get("recordArrays") or [spec.get("recordArray","records")]
+        count=0
+        for field in arrays:
+            value=d
+            for key in field.split("."):
+                value=value[key]
+            assert isinstance(value,list),(u,field)
+            count+=len(value)
+        assert count==spec.get("records",spec.get("regressionDiagnosticRecords")),(u,count)
         assert read(local(pub["evidence"]["csv"])).strip()
         assert ET.fromstring(read(local(pub["visual"]))).tag.endswith("svg")
     atom={"a":"http://www.w3.org/2005/Atom"}

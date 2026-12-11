@@ -1,73 +1,82 @@
 name: IndexNow Automation
-
 on:
   workflow_run:
     workflows: ["pages build and deployment"]
     types: [completed]
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
+concurrency:
+  group: indexnow-published-state
+  cancel-in-progress: false
 jobs:
   indexnow:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
-      - name: Submit published URLs to IndexNow
+      - name: Restore last accepted public content baseline
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-public-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            indexnow-public-v2-
+      - name: Verify published pages and notify only changed URLs
         env:
           SITE_URL: https://okbabde-netizen.github.io
           INDEXNOW_KEY: ad323d7ba4ec4b3bb8520ed5dfd645ae
         run: |
           python3 <<'PY'
-          import os
-          import json
-          import urllib.request
-          import urllib.error
+          import concurrent.futures, hashlib, json, os, pathlib, urllib.request
           import xml.etree.ElementTree as ET
-
           site = os.environ["SITE_URL"]
           key = os.environ["INDEXNOW_KEY"]
-
-          with urllib.request.urlopen(site + "/sitemap.xml", timeout=30) as response:
-              root = ET.fromstring(response.read())
-
-          urls = list(dict.fromkeys(
-              node.text.strip()
-              for node in root.findall(".//{*}loc")
-              if node.text and node.text.strip().startswith(site + "/")
-          ))
-
-          if not urls:
-              raise SystemExit("No URLs found in sitemap.")
-
-          payload = {
-              "host": "okbabde-netizen.github.io",
-              "key": key,
-              "keyLocation": site + "/" + key + ".txt",
-              "urlList": urls
-          }
-
-          request = urllib.request.Request(
-              "https://api.indexnow.org/indexnow",
-              data=json.dumps(payload).encode("utf-8"),
-              headers={"Content-Type": "application/json; charset=utf-8"},
-              method="POST"
-          )
-
-          print("Submitting URLs:")
-          for url in urls:
-              print(url)
-
-          try:
-              with urllib.request.urlopen(request, timeout=60) as response:
-                  print("IndexNow HTTP status:", response.status)
-                  if response.status not in (200, 202):
-                      raise SystemExit("Unexpected response.")
-          except urllib.error.HTTPError as error:
-              print("IndexNow HTTP error:", error.code)
-              print(error.read().decode("utf-8", errors="replace"))
-              raise SystemExit(1)
+          state = pathlib.Path(".indexnow-state.json")
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "AcademicDiscoveryAudit/3.0"})
+              with urllib.request.urlopen(req, timeout=25) as response:
+                  if response.status != 200 or response.geturl() != url:
+                      raise ValueError("Unexpected response for " + url)
+                  return response.read()
+          root = ET.fromstring(fetch(site + "/sitemap.xml"))
+          urls = sorted({n.text.strip() for n in root.findall(".//{*}loc") if n.text})
+          if not urls or any(not u.startswith(site + "/") for u in urls):
+              raise SystemExit("Invalid or empty public sitemap")
+          def fingerprint(url):
+              return url, hashlib.sha256(fetch(url)).hexdigest()
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              current = dict(pool.map(fingerprint, urls))
+          if not state.exists():
+              # No trustworthy submission baseline: do not replay existing URLs.
+              print("Initialized public content baseline without submitting URLs.")
+          else:
+              previous = json.loads(state.read_text(encoding="utf-8"))
+              if not isinstance(previous, dict) or not previous:
+                  raise SystemExit("Invalid stored baseline; no submission")
+              changed = [u for u in urls if previous.get(u) != current[u]]
+              if not changed:
+                  print("No new or changed page content; no IndexNow request.")
+              else:
+                  location = site + "/" + key + ".txt"
+                  if fetch(location).decode("utf-8").strip() != key:
+                      raise SystemExit("Public IndexNow verification file mismatch")
+                  payload = {"host": "okbabde-netizen.github.io", "key": key,
+                             "keyLocation": location, "urlList": changed}
+                  req = urllib.request.Request("https://api.indexnow.org/indexnow",
+                          data=json.dumps(payload).encode("utf-8"),
+                          headers={"Content-Type":"application/json; charset=utf-8"}, method="POST")
+                  with urllib.request.urlopen(req, timeout=60) as response:
+                      if response.status not in (200,202):
+                          raise SystemExit("Unexpected IndexNow response")
+                      print("HTTP", response.status, "for", len(changed), "changed URLs; not proof of indexing.")
+                  for url in changed:
+                      print(url)
+          state.write_text(json.dumps(current, indent=2) + "\n", encoding="utf-8")
           PY
+      - name: Preserve baseline for the next deployment
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-public-v2-${{ github.run_id }}-${{ github.run_attempt }}

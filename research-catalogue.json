@@ -1,6 +1,6 @@
 {
   "version": "1.11",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-11",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -1329,7 +1329,8 @@
         "records": 34,
         "source": "Tables 2, 4–6 and equation 7, pp. 99, 101",
         "diagnostics": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-diagnostics.csv",
-        "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv"
+        "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv",
+        "recordArray": "coefficients"
       },
       "visual": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-graphical-abstract.svg",
       "methods": [
@@ -1402,7 +1403,13 @@
       },
       "evidence": {
         "json": "https://okbabde-netizen.github.io/algerian-economy-ardl-evidence.json",
-        "csv": "https://okbabde-netizen.github.io/algerian-economy-ardl-coefficients.csv"
+        "csv": "https://okbabde-netizen.github.io/algerian-economy-ardl-coefficients.csv",
+        "records": 10,
+        "recordArrays": [
+          "long_run.rows",
+          "error_correction.rows"
+        ],
+        "source": "Tables 2–3, p. 9 (coefficient CSV); JSON also preserves ADF and diagnostic tables."
       },
       "methods": [
         "Autoregressive distributed lag",
@@ -1443,7 +1450,9 @@
         "zergoune-mohamed",
         "okba-abdelaoui",
         "nawal-ben-amara"
-      ]
+      ],
+      "publicationIdentifier": "https://www.econjournals.com/index.php/ijefi/article/view/6650",
+      "fullText": "https://www.econjournals.com/index.php/ijefi/article/download/6650/pdf"
     },
     {
       "title": "The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015)",
@@ -1464,7 +1473,7 @@
       "librarySortDate": "2018-07-01",
       "librarySortDateBasis": "First day of recorded month used only for ordering",
       "official": "https://doi.org/10.34066/0271-020-002-001",
-      "publisher": "https://arab-api.org/publications/481?lang=ar",
+      "publisher": "https://portal.arab-api.org/APIPublicationDetails.aspx?PublicationID=522",
       "brief": "https://okbabde-netizen.github.io/gvc-economic-development.html",
       "arabicBrief": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html",
       "visual": "https://okbabde-netizen.github.io/gvc-economic-development-graphical-abstract.svg",
@@ -1480,7 +1489,8 @@
         "json": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.json",
         "csv": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.csv",
         "source": "Tables 5, 6, 7, 11; printed pp. 27, 28, 31, 35",
-        "records": 48
+        "records": 48,
+        "recordArray": "coefficients"
       },
       "methods": [
         "Pooled Mean Group (PMG)",
@@ -1526,7 +1536,8 @@
         "samiha-djedidi",
         "abdelmalek-bahi",
         "ouafa-bahi"
-      ]
+      ],
+      "fullText": "https://www.arab-api.org/Files/Publications/PDF/522/522_j20-2-1.pdf"
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",
