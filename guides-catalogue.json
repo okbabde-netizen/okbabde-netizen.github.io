@@ -81,7 +81,11 @@
       "overlap": 27,
       "uniqueMatches": 4726,
       "defaultCandidates": 4725,
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-11",
+      "comparison": {
+        "ar": "https://okbabde-netizen.github.io/abdc-erih-compare-ar.html",
+        "en": "https://okbabde-netizen.github.io/abdc-erih-compare.html"
+      }
     }
   ]
 }
