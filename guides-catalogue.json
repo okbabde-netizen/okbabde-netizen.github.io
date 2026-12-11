@@ -58,5 +58,24 @@
   "series": {
     "ar": "https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html",
     "en": "https://okbabde-netizen.github.io/knowledge-without-barriers.html"
-  }
+  },
+  "tools": [
+    {
+      "id": "abdc-erih-discovery-2026",
+      "ar": "https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html",
+      "en": "https://okbabde-netizen.github.io/abdc-erih-explorer.html",
+      "series": "Knowledge Without Barriers",
+      "type": "Independent non-commercial journal discovery and comparison tool",
+      "datePublished": "2026-12-11",
+      "publicErihMatches": 4663,
+      "doajReferenceRecords": 14597,
+      "doajSnapshot": "2026-11-10",
+      "abdc": "User-local authorized 2025 JQL workbook reconciliation only; no ABDC rankings or workbook hosted",
+      "licences": [
+        "DOAJ CC0",
+        "erih+ CC BY-NC 4.0"
+      ],
+      "writtenGuide": "deferred"
+    }
+  ]
 }
