@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [research-impact/discovery-v1, research-impact/discovery-v2]
+    branches: [main, research-impact/discovery-v1, research-impact/discovery-v2, research-impact/discovery-coverage-v3]
   workflow_dispatch:
   schedule:
     - cron: '20 6 * * 1'
@@ -12,15 +12,22 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     defaults:
       run:
         shell: bash
     steps:
       - uses: actions/checkout@v5
-      - name: Validate discovery metadata in repository
+      - name: Full sitemap coverage and navigation report
+        run: python3 .github/scripts/discovery_coverage.py --output discovery-coverage-repository.json
+      - name: Validate scholarly metadata and evidence in repository
+        if: always()
         run: python3 .github/scripts/discovery_audit.py | tee discovery-repository.json
-      - name: Validate deployed public pages
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      - name: Full public HTTP coverage report
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: python3 .github/scripts/discovery_coverage.py --live --output discovery-coverage-live.json
+      - name: Validate deployed scholarly pages
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: python3 .github/scripts/discovery_audit.py --live | tee discovery-live.json
       - uses: actions/upload-artifact@v4
         if: always()
