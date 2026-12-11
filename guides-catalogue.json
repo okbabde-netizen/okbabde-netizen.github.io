@@ -70,12 +70,18 @@
       "publicErihMatches": 4663,
       "doajReferenceRecords": 14597,
       "doajSnapshot": "2026-11-10",
-      "abdc": "User-local authorized 2025 JQL workbook reconciliation only; no ABDC rankings or workbook hosted",
+      "abdc": "Independent selected intersection with ABDC 2025 JQL v4 (7 Dec 2026); 90 snapshot matches, 89 default candidates; no full workbook or full JQL hosted; verify ratings at official source",
       "licences": [
         "DOAJ CC0",
         "erih+ CC BY-NC 4.0"
       ],
-      "writtenGuide": "deferred"
+      "writtenGuide": "deferred",
+      "publicAbdcMatches": 90,
+      "defaultAbdcCandidates": 89,
+      "overlap": 27,
+      "uniqueMatches": 4726,
+      "defaultCandidates": 4725,
+      "dateModified": "2026-12-11"
     }
   ]
 }
