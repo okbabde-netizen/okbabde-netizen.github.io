@@ -103,7 +103,16 @@ def main():
         assert any(n.get("@id")==BASE+"#person" for n in nodes(p)),u
         assert any(n.get("@type")=="Dataset" for n in nodes(p)),u
         d=json.loads(read(local(pub["evidence"]["json"])))
-        assert len(d["records"])==pub["evidence"].get("records",pub["evidence"].get("regressionDiagnosticRecords")),u
+        spec=pub["evidence"]
+        arrays=spec.get("recordArrays") or [spec.get("recordArray","records")]
+        count=0
+        for field in arrays:
+            value=d
+            for key in field.split("."):
+                value=value[key]
+            assert isinstance(value,list),(u,field)
+            count+=len(value)
+        assert count==spec.get("records",spec.get("regressionDiagnosticRecords")),(u,count)
         assert read(local(pub["evidence"]["csv"])).strip()
         assert ET.fromstring(read(local(pub["visual"]))).tag.endswith("svg")
     atom={"a":"http://www.w3.org/2005/Atom"}
