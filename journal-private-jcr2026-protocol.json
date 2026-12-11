@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "dataset": {
     "primary": "JCR2026.xlsx",
     "disciplineSubset": "JCR2026_SSCI.xlsx",
     "release": 2026,
     "metricYear": 2025,
-    "hosting": "private local files only",
+    "hosting": "Restricted internal storage outside public repository and website",
     "distribution": "No raw or derived licensed metric values are uploaded or published on this website."
   },
   "publicSources": [
@@ -13,7 +13,7 @@
     "journal-performance.json"
   ],
   "role": {
-    "jcr": "Internal bibliometric baseline for authorized user-side comparisons; no remote upload",
+    "jcr": "Internal editorial verification only; no public imports, downloads or bulk redistribution",
     "doaj": "Open journal identities and time-stamped fee-policy reference",
     "publisher": "Time-stamped original evidence for current fee policies and editorial timelines; not necessarily the same metric year",
     "mjl": "Indexing status verification"
@@ -22,35 +22,8 @@
     "key": "ISSN or eISSN, not fuzzy title similarity",
     "duplicateHandling": "Reject duplicate journal records",
     "categoryHandling": "Retain all source JCR category quartiles; multiple quartiles are not auto-ranked",
-    "conflictHandling": "Keep local JCR and same-year publisher disclosures distinct; flag disagreements",
+    "conflictHandling": "Compare internal JCR baseline with publisher disclosures by metric year and category; preserve evidence of disagreements internally; public values only from authorized sources.",
     "missingValue": "Not zero"
-  },
-  "imports": {
-    "formats": [
-      "CSV"
-    ],
-    "extendedCsv": "journal-jcr2026-local-template.csv",
-    "legacyCsv": "journal-local-metrics-template.csv",
-    "sessionStorage": "kwb-local-v1",
-    "persistedOnServer": false,
-    "uploadedToServer": false,
-    "retention": "Browser tab/session only; clear button available",
-    "quartiles": "Single Qn or multiple category Qn values delimited by ' / '",
-    "requiredColumns": [
-      "ISSN",
-      "year",
-      "category",
-      "quartile",
-      "JIF",
-      "source"
-    ],
-    "optionalColumns": [
-      "fiveYearJIF",
-      "JCI",
-      "OA_gold_pct",
-      "total_citations",
-      "edition"
-    ]
   },
   "licensing": {
     "note": "Clarivate JCR materials may be used only to the extent authorized by the user's license. Do not redistribute bulk JCR data or build a publicly accessible derivative metric database.",
