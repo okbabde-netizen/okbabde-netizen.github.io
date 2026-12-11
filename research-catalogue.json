@@ -1473,7 +1473,7 @@
       "librarySortDate": "2018-07-01",
       "librarySortDateBasis": "First day of recorded month used only for ordering",
       "official": "https://doi.org/10.34066/0271-020-002-001",
-      "publisher": "https://arab-api.org/publications/481?lang=ar",
+      "publisher": "https://portal.arab-api.org/APIPublicationDetails.aspx?PublicationID=522",
       "brief": "https://okbabde-netizen.github.io/gvc-economic-development.html",
       "arabicBrief": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html",
       "visual": "https://okbabde-netizen.github.io/gvc-economic-development-graphical-abstract.svg",
@@ -1537,8 +1537,7 @@
         "abdelmalek-bahi",
         "ouafa-bahi"
       ],
-      "fullText": "https://arab-api.org/publications/481?lang=ar",
-      "fullTextKind": "landingPage"
+      "fullText": "https://www.arab-api.org/Files/Publications/PDF/522/522_j20-2-1.pdf"
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",
