@@ -202,6 +202,8 @@ def main():
                   limitation="Eligibility and technical checks only; not Google indexing, crawler visits or AI citations.")
     Path(args.output).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in report.items() if k not in ("urls", "errors", "warnings")} | {"errors": len(errors), "warnings": len(warnings)}, indent=2))
+    for finding in errors + warnings:
+        print(json.dumps(finding, ensure_ascii=False))
     return int(bool(errors))
 
 if __name__ == "__main__":
