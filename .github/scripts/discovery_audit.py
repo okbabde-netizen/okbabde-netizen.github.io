@@ -92,7 +92,16 @@ def main():
             if home == BASE+"ar.html":
                 arabic_url = pub.get("arabicBrief", u.removesuffix(".html")+"-ar.html")
                 if arabic_url in pages: targets.add(arabic_url)
-            assert targets & {urllib.parse.urljoin(home,a).split("#")[0] for a in pages[home].anchors},(home,u,"missing catalogue link")
+            # A publication may be linked via the bilingual publications hub.
+            # Verify a short, crawlable HTML link path without requiring homepage duplication.
+            reached={home}
+            frontier={home}
+            for _ in range(3):
+                candidates={urllib.parse.urldefrag(urllib.parse.urljoin(v,a))[0]
+                            for v in frontier if v in pages for a in pages[v].anchors}
+                frontier=(candidates & set(pages))-reached
+                reached.update(frontier)
+            assert targets & reached,(home,u,"missing catalogue link within three static hops")
         for key in ["json","csv"]:
             assert pub["evidence"][key] in {urllib.parse.urljoin(u,a).split("#")[0] for a in p.anchors},(u,key,"missing evidence link")
         if pub.get("fullTextKind")=="landingPage":
