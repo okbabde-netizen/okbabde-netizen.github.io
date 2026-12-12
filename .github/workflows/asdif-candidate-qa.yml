@@ -1,0 +1,49 @@
+name: ASDIF discovery synchronization
+on:
+  push:
+    branches: [main, research-impact/asdif-sync-v1]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '40 6 * * 1'
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  candidate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s .github/scripts -p test_asdif_sync.py -v
+      - name: Check committed discovery output and determinism
+        run: |
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif" --check
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-repeat" --check
+          diff -r "$RUNNER_TEMP/asdif" "$RUNNER_TEMP/asdif-repeat"
+          git diff --exit-code
+      - name: Existing discovery coverage
+        run: python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/asdif/coverage.json"
+      - name: Existing scholarly metadata and evidence
+        run: python3 .github/scripts/discovery_audit.py
+      - name: Existing thematic synchronization
+        run: python3 .github/scripts/knowledge_discovery_audit.py
+      - name: Verify deployed discovery files against release commit
+        if: github.event_name == 'workflow_run'
+        run: python3 .github/scripts/asdif_public_verify.py --output "$RUNNER_TEMP/asdif/public-verification.json"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: asdif-discovery-report
+          path: ${{ runner.temp }}/asdif/
+          retention-days: 90

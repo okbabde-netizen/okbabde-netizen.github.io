@@ -1,61 +1,409 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://okbabde-netizen.github.io/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/"/></url>
-  <url><loc>https://okbabde-netizen.github.io/ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/"/></url>
-  <url><loc>https://okbabde-netizen.github.io/renewable-energy.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/corruption-economic-growth.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/covid-financial-markets.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/trade-facilitation-human-development.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/growth-acceleration.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-standards-trade.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-trade.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-trade-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-trade.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-standards-innovation.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/renewable-energy-ar.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/corruption-economic-growth-ar.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/covid-financial-markets-ar.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/growth-acceleration-ar.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-standards-trade-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-trade.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-trade-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-trade.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/green-growth-arab-countries.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/publications.html</loc><lastmod>2026-12-12</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/publications-ar.html</loc><lastmod>2026-12-12</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/research-resources.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-resources.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-resources-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-resources.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/research-resources-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-resources.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-resources-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-resources.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/cryptocurrency-random-forest.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/algerian-economy-ardl.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/gvc-economic-development.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/gvc-economic-development.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/gvc-economic-development-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/gvc-economic-development.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/gvc-economic-development-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/gvc-economic-development.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/gvc-economic-development-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/gvc-economic-development.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/scholarly-guides.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scholarly-guides.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scholarly-guides-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/scholarly-guides.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/scholarly-guides-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scholarly-guides.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scholarly-guides-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/scholarly-guides.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/journal-explorer.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-explorer.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-explorer-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-explorer.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/journal-explorer-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-explorer.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-explorer-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-explorer.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/knowledge-without-barriers.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/journal-compare.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-compare.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-compare-ar.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/journal-compare-ar.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-compare.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-compare-ar.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html"/><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/abdc-erih-explorer.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html"/><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/abdc-erih-compare.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-compare-ar.html"/><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-compare.html"/></url>
-<url><loc>https://okbabde-netizen.github.io/abdc-erih-compare-ar.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-compare-ar.html"/><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-compare.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/research-topics.html</loc><lastmod>2026-12-12</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html"/></url>
-  <url><loc>https://okbabde-netizen.github.io/research-topics-ar.html</loc><lastmod>2026-12-12</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html"/></url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/publications.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/publications-ar.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/research-resources.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-resources-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-resources.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-resources.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/research-resources-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-resources-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-resources.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-resources.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/research-topics.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/research-topics-ar.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-standards-innovation.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-innovation.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/green-growth-arab-countries.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/green-growth-arab-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/cryptocurrency-random-forest.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/cryptocurrency-random-forest.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/trade-facilitation-human-development.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/trade-facilitation-human-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/trade-facilitation-human-development.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/trade-facilitation-human-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/trade-facilitation-human-development.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-standards-trade.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-trade-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-trade.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-trade.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-standards-trade-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-standards-trade-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-standards-trade.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-standards-trade.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/covid-financial-markets.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/covid-financial-markets-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/covid-financial-markets.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/covid-financial-markets.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/covid-financial-markets-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/covid-financial-markets-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/covid-financial-markets.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/covid-financial-markets.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/corruption-economic-growth.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/corruption-economic-growth-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/corruption-economic-growth.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/corruption-economic-growth.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/corruption-economic-growth-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/corruption-economic-growth-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/corruption-economic-growth.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/corruption-economic-growth.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/renewable-energy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/renewable-energy-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/renewable-energy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/renewable-energy.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/renewable-energy-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/renewable-energy-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/renewable-energy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/renewable-energy.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/growth-acceleration.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/growth-acceleration-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/growth-acceleration.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/growth-acceleration.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/growth-acceleration-ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/growth-acceleration-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/growth-acceleration.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/growth-acceleration.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/algerian-economy-ardl.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/algerian-economy-ardl.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/gvc-economic-development.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/gvc-economic-development-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/gvc-economic-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/gvc-economic-development.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/gvc-economic-development-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/gvc-economic-development-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/gvc-economic-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/gvc-economic-development.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/scholarly-guides.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scholarly-guides-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scholarly-guides.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/scholarly-guides.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/scholarly-guides-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scholarly-guides-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scholarly-guides.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/scholarly-guides.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/knowledge-without-barriers.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/knowledge-without-barriers.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/journal-explorer.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-explorer-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-explorer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-explorer.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/journal-explorer-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-explorer-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-explorer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-explorer.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/journal-compare.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-compare-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-compare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-compare.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/journal-compare-ar.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-compare-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-compare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-compare.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/abdc-erih-explorer.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/abdc-erih-explorer.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/abdc-erih-compare.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-compare-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/abdc-erih-compare-ar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-compare-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
+  </url>
 </urlset>

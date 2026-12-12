@@ -229,10 +229,10 @@
       ],
       "interpretation": "Negative GII estimates attain significance at 10% in Q30–Q90. HDI is positive at 1% across all five quantiles; oil rents and domestic credit have opposing signs. None of the 80 Wald comparisons rejects equality at 10%.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2.png",
-        "width": 1731,
-        "height": 909,
-        "mimeType": "image/png",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2-social.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
         "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
         "alt": {
           "en": "AI-generated editorial illustration of photovoltaic energy infrastructure in a Saharan landscape; not a photograph of a named facility or study data.",
@@ -246,11 +246,13 @@
         "style": "Photorealistic editorial illustration; not documentary photography",
         "socialImageResampled": false,
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2.png",
-          "width": 1731,
-          "height": 909,
-          "mimeType": "image/png"
-        }
+          "url": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2-display.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        },
+        "originalArtwork": "https://okbabde-netizen.github.io/assets/editorial/innovation-renewable-sahara-v2.png",
+        "derivativePolicy": "Original artwork retained; aspect-preserving fit for social and display."
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-graphical-abstract.svg",
@@ -1363,8 +1365,12 @@
         "webImage": {
           "url": "https://okbabde-netizen.github.io/assets/editorial/environmental-kuznets-industrialized-countries.webp",
           "width": 640,
-          "height": 336
-        }
+          "height": 336,
+          "mimeType": "image/webp"
+        },
+        "sourceDimensions": null,
+        "socialImageResampled": null,
+        "sourceDimensionStatus": "Original master dimensions not recorded; derivative dimensions verified separately. No native-resolution claim."
       },
       "authorRefs": [
         "lotfi-mekhzoumi",
@@ -1423,10 +1429,10 @@
         "calendarYears": 47
       },
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2.png",
-        "width": 1731,
-        "height": 909,
-        "mimeType": "image/png",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2-social.jpg",
+        "width": 1200,
+        "height": 630,
+        "mimeType": "image/jpeg",
         "purpose": "Editorial discovery and social sharing; illustration, not empirical data",
         "alt": {
           "en": "AI-generated editorial illustration inspired by the Port of Algiers and its trade infrastructure; not a documentary photograph or study data.",
@@ -1440,11 +1446,13 @@
         "style": "Photorealistic editorial illustration; not documentary photography",
         "socialImageResampled": false,
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2.png",
-          "width": 1731,
-          "height": 909,
-          "mimeType": "image/png"
-        }
+          "url": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2-display.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        },
+        "originalArtwork": "https://okbabde-netizen.github.io/assets/editorial/algerian-economy-port-v2.png",
+        "derivativePolicy": "Original artwork retained; aspect-preserving fit for social and display."
       },
       "authorRefs": [
         "zergoune-mohamed",
@@ -1506,10 +1514,10 @@
       },
       "interpretation": "Original V-shaped developmental extension of the smile curve (Figure 2, p. 14); positive long-run DVA growth associations with GDP per capita and investment growth, negative with unemployment. No direct test of the V-shaped hypothesis.",
       "editorialImage": {
-        "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development.svg",
+        "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development-social.jpg",
         "width": 1200,
         "height": 630,
-        "mimeType": "image/svg+xml",
+        "mimeType": "image/jpeg",
         "purpose": "Original vector editorial illustration, not study data",
         "alt": {
           "en": "Connected production, research and distribution stages",
@@ -1517,11 +1525,18 @@
         },
         "provenance": "Original vector illustration",
         "webImage": {
-          "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development.svg",
+          "url": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development-display.webp",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/webp"
+        },
+        "sourceDimensions": {
           "width": 1200,
-          "height": 630,
-          "mimeType": "image/svg+xml"
-        }
+          "height": 630
+        },
+        "socialImageResampled": false,
+        "originalArtwork": "https://okbabde-netizen.github.io/assets/editorial/gvc-economic-development.svg",
+        "derivativePolicy": "Original artwork retained; aspect-preserving fit for social and display."
       },
       "publishedAuthorNames": [
         "Okba Abdellaoui",

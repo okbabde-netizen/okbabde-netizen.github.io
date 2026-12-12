@@ -33,8 +33,8 @@ for p in cat['publications']:
   w=e['webImage']; b=local(w['url']).read_bytes()
   assert b[:4]==b'RIFF' and b[8:12]==b'WEBP' and len(b)<100000
   if e.get('sourceDimensions') is None:
-   assert p.get('doi')=='10.34140/bjbv7n2-032' and e.get('sourceDimensionStatus') and e.get('socialImageResampled') is None
-   print('Legacy master dimensions unverified:',p['doi'])
+   assert e.get('sourceDimensionStatus') and e.get('socialImageResampled') is None
+   print('Legacy master dimensions unverified:',p.get('doi') or p['title'])
   else:
    assert e['sourceDimensions']['width']>0 and e['sourceDimensions']['height']>0
    assert e['socialImageResampled']==(e['sourceDimensions']['width']<1200)
