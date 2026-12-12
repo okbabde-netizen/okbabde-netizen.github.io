@@ -1,0 +1,41 @@
+name: ASDIF candidate synchronization QA
+on:
+  push:
+    branches: [research-impact/asdif-sync-v1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s .github/scripts -p test_asdif_sync.py -v
+      - name: Generate candidate twice and compare
+        run: |
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif"
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-repeat"
+          diff -r "$RUNNER_TEMP/asdif" "$RUNNER_TEMP/asdif-repeat"
+          git diff --exit-code
+      - name: Existing discovery coverage
+        if: always()
+        run: python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/discovery-coverage.json"
+      - name: Existing scholarly metadata and evidence
+        if: always()
+        run: python3 .github/scripts/discovery_audit.py
+      - name: Existing thematic synchronization
+        if: always()
+        run: python3 .github/scripts/knowledge_discovery_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: asdif-candidate
+          path: |
+            ${{ runner.temp }}/asdif/
+            ${{ runner.temp }}/discovery-coverage.json
+          retention-days: 90
