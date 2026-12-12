@@ -46,6 +46,16 @@ jobs:
           done
           git restore -- sitemap.xml llms.txt research-feed.xml
           git diff --exit-code
+      - name: Export public candidate for release review
+        run: |
+          python3 - <<'PY'
+          import os, json
+          from pathlib import Path
+          for name in ("sitemap.xml", "llms.txt", "research-feed.xml"):
+              text = (Path(os.environ["RUNNER_TEMP"]) / "asdif" / name).read_text()
+              for i in range(0, len(text), 700):
+                  print("ASDIF_EXPORT " + json.dumps([name, i, text[i:i+700]], ensure_ascii=True))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:

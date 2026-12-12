@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ASDIF stage 1: deterministic, offline candidate generation; never deploys or submits URLs."""
+"""ASDIF: deterministic discovery generation and validation; never deploys or submits URLs."""
 import argparse
 import datetime as dt
 import json
@@ -123,21 +123,22 @@ def previous_dates(root):
         result[url] = date
     return result
 
-def date_for(root, url, old):
-    # A page's commit date is only a proxy for meaningful change. Never use run date.
-    date = subprocess.check_output(["git", "log", "-1", "--format=%cs", "--", relative(url)],
-                                   cwd=root, text=True).strip()
-    if date:
+def editorial_dates(root, pages):
+    dates = load(root, ".github/discovery-dates.json")["lastmod"]
+    require(isinstance(dates, dict), "Invalid editorial date registry")
+    for u, date in dates.items():
+        require(u in pages, "Date for unregistered page: " + u)
+        require(isinstance(date, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date), "Invalid lastmod format")
         dt.date.fromisoformat(date)
-    return max(filter(None, [old.get(url), date]), default=None)
+    return dates
 
-def make_sitemap(root, pairs, pages, old):
+def make_sitemap(root, pairs, pages, dates):
     tree = ET.Element("{%s}urlset" % S)
     for en, ar, _, _ in pairs:
         for u in (en, ar):
             n = ET.SubElement(tree, "{%s}url" % S)
             ET.SubElement(n, "{%s}loc" % S).text = u
-            date = date_for(root, u, old)
+            date = dates.get(u)
             if date:
                 ET.SubElement(n, "{%s}lastmod" % S).text = date
             for lang, value in sorted(pages[u].alternates.items()):
@@ -179,13 +180,36 @@ def make_llms(cat, pairs, pages):
     lines += ["", "## Scope", "Optional navigation aid; no claims about indexing, AI recommendations or content licensing. Consult the original source and each resource's applicable terms.", ""]
     return "\n".join(lines)
 
-def make_feed(root, pairs):
+def make_feed(root, pairs, dates=None):
     expected = {en: ar for en, ar, kind, _ in pairs if kind == "publication"}
     tree = ET.parse(root / "research-feed.xml").getroot()
     entries = tree.findall("{%s}entry" % A)
     ids = [n.findtext("{%s}id" % A) for n in entries]
-    require(len(ids) == len(set(ids)) and set(ids) == set(expected), "Atom/catalogue drift")
+    require(len(ids) == len(set(ids)) and set(ids) <= set(expected), "Atom/catalogue drift")
     added = []
+    dates = dates or {}
+    for en, ar, kind, p in reversed(pairs):
+        if kind != "publication" or en in ids:
+            continue
+        require(dates.get(en), "New Atom entry needs an editorial page date: " + en)
+        summary = p.get("feedSummary") or p.get("interpretation")
+        require(isinstance(summary, str) and summary.strip(), "New Atom entry needs a verified editorial summary: " + en)
+        n = ET.Element("{%s}entry" % A)
+        ET.SubElement(n, "{%s}id" % A).text = en
+        ET.SubElement(n, "{%s}title" % A).text = p["title"]
+        ET.SubElement(n, "{%s}link" % A, href=en)
+        ET.SubElement(n, "{%s}updated" % A).text = dates[en] + "T00:00:00Z"
+        ET.SubElement(n, "{%s}summary" % A).text = summary
+        first = next((i for i, child in enumerate(tree) if child.tag == "{%s}entry" % A), len(tree))
+        tree.insert(first, n)
+    entries = tree.findall("{%s}entry" % A)
+    ids = [n.findtext("{%s}id" % A) for n in entries]
+    # Preserve the existing entry dates, titles and summaries. Feed update may advance
+    # to an explicitly supplied new entry date, never to the current build time.
+    if entries:
+        updated = tree.find("{%s}updated" % A)
+        require(updated is not None and updated.text, "Missing feed update timestamp")
+        updated.text = max([updated.text] + [n.findtext("{%s}updated" % A) for n in entries])
     for n, u in zip(entries, ids):
         alts = [l for l in n.findall("{%s}link" % A) if l.get("hreflang") == "ar"]
         if alts:
@@ -202,7 +226,7 @@ def make_feed(root, pairs):
     return xml, added
 
 
-def run(root, output):
+def run(root, output, apply=False, check=False):
     require(not output.resolve().is_relative_to(root.resolve()), "Output must be outside repository")
     cat, topics, guides = [load(root, x) for x in ("research-catalogue.json", "research-topics.json", "guides-catalogue.json")]
     pairs = collect(cat, topics, guides)
@@ -211,8 +235,9 @@ def run(root, output):
     old = previous_dates(root)
     removed = sorted(set(old) - set(pages))
     require(not removed, "Existing sitemap URLs removed; explicit review required: " + str(removed))
-    feed, missing_atom = make_feed(root, pairs)
-    xml = make_sitemap(root, pairs, pages, old)
+    dates = editorial_dates(root, pages)
+    feed, missing_atom = make_feed(root, pairs, dates)
+    xml = make_sitemap(root, pairs, pages, dates)
     llms = make_llms(cat, pairs, pages)
     require(all(u in llms for u in pages), "llms coverage mismatch")
     require(len(ET.fromstring(xml).findall("{%s}url" % S)) == len(pages), "Sitemap coverage mismatch")
@@ -224,13 +249,25 @@ def run(root, output):
               "bilingual_pairs": len(pairs), "publications": len(cat["publications"]),
               "new_sitemap_urls": sorted(set(pages) - set(old)), "removed_sitemap_urls": removed,
               "excluded_html": excluded, "atom_arabic_alternates_added": missing_atom,
+              "pages_without_editorial_lastmod": sorted(set(pages) - set(dates)),
               "scope": "No live HTTP checks, publication, notifications or indexing claims."}
     (output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
+    names = ("sitemap.xml", "llms.txt", "research-feed.xml")
+    drift = [name for name in names if (root / name).read_bytes() != (output / name).read_bytes()]
+    if check:
+        require(not drift, "Discovery outputs out of sync; regenerate before release: " + ", ".join(drift))
+    if apply:
+        for name in drift:
+            (root / name).write_bytes((output / name).read_bytes())
+        print("Updated locally (not committed or published):", drift)
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     ap.add_argument("--output", type=Path, required=True)
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--apply", action="store_true", help="Explicitly update the three local discovery files")
+    mode.add_argument("--check", action="store_true", help="Fail on byte drift without changing files")
     args = ap.parse_args()
-    run(args.root.resolve(), args.output.resolve())
+    run(args.root.resolve(), args.output.resolve(), args.apply, args.check)

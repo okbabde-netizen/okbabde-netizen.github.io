@@ -1,9 +1,10 @@
 import unittest
-from asdif_sync import BASE, relative, noindex, collect, inspect, make_feed, A
+from asdif_sync import BASE, relative, noindex, collect, inspect, make_feed, editorial_dates, A
 from discovery_coverage import Page
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
+import json
 
 class TestSync(unittest.TestCase):
     def test_urls(self):
@@ -55,5 +56,31 @@ class TestSync(unittest.TestCase):
             feed.write_bytes(xml.replace(ar.encode(),en.encode()))
             with self.assertRaises(ValueError):
                 make_feed(root,pairs)
+    def test_editorial_dates(self):
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            (root/".github").mkdir()
+            f = root/".github/discovery-dates.json"
+            u = BASE+"a.html"
+            f.write_text(json.dumps({"lastmod":{u:"2026-01-01"}}))
+            self.assertEqual(editorial_dates(root,{u:None}),{u:"2026-01-01"})
+            with self.assertRaises(ValueError):
+                editorial_dates(root,{})
+            f.write_text(json.dumps({"lastmod":{u:"2026-02-30"}}))
+            with self.assertRaises(ValueError):
+                editorial_dates(root,{u:None})
+    def test_new_feed_entry(self):
+        en, ar = BASE+"a.html", BASE+"a-ar.html"
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            (root/"research-feed.xml").write_text('<feed xmlns="'+A+'"><updated>2026-01-01T00:00:00Z</updated></feed>')
+            pairs=[(en,ar,"publication",{"title":"Research","feedSummary":"Verified summary"})]
+            with self.assertRaises(ValueError):
+                make_feed(root,pairs)
+            xml, added = make_feed(root,pairs,{en:"2026-12-01"})
+            tree = ET.fromstring(xml)
+            self.assertEqual(tree.findtext("{%s}updated" % A),"2026-12-01T00:00:00Z")
+            self.assertEqual(tree.find("{%s}entry" % A).findtext("{%s}summary" % A),"Verified summary")
+            self.assertEqual(added,[en])
 if __name__ == "__main__":
     unittest.main()
