@@ -1,66 +1,49 @@
-name: ASDIF candidate synchronization QA
+name: ASDIF discovery synchronization
 on:
   push:
-    branches: [research-impact/asdif-sync-v1]
+    branches: [main, research-impact/asdif-sync-v1]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '40 6 * * 1'
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
 jobs:
   candidate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Unit tests
         run: python3 -m unittest discover -s .github/scripts -p test_asdif_sync.py -v
-      - name: Generate candidate twice and compare
+      - name: Check committed discovery output and determinism
         run: |
-          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif"
-          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-repeat"
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif" --check
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-repeat" --check
           diff -r "$RUNNER_TEMP/asdif" "$RUNNER_TEMP/asdif-repeat"
           git diff --exit-code
       - name: Existing discovery coverage
-        if: always()
-        run: python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/discovery-coverage.json"
+        run: python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/asdif/coverage.json"
       - name: Existing scholarly metadata and evidence
-        if: always()
         run: python3 .github/scripts/discovery_audit.py
       - name: Existing thematic synchronization
-        if: always()
         run: python3 .github/scripts/knowledge_discovery_audit.py
-      - name: Apply candidates in disposable runner and audit
-        run: |
-          for f in sitemap.xml llms.txt research-feed.xml; do
-            cp "$RUNNER_TEMP/asdif/$f" "$f"
-          done
-          git diff -- sitemap.xml llms.txt research-feed.xml > "$RUNNER_TEMP/asdif/candidate.diff"
-          python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/asdif/applied-coverage.json"
-          python3 .github/scripts/discovery_audit.py
-          python3 .github/scripts/knowledge_discovery_audit.py
-          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-applied"
-          for f in sitemap.xml llms.txt research-feed.xml; do
-            cmp "$RUNNER_TEMP/asdif/$f" "$RUNNER_TEMP/asdif-applied/$f"
-          done
-          git restore -- sitemap.xml llms.txt research-feed.xml
-          git diff --exit-code
-      - name: Export public candidate for release review
-        run: |
-          python3 - <<'PY'
-          import os, json
-          from pathlib import Path
-          for name in ("sitemap.xml", "llms.txt", "research-feed.xml"):
-              text = (Path(os.environ["RUNNER_TEMP"]) / "asdif" / name).read_text()
-              for i in range(0, len(text), 700):
-                  print("ASDIF_EXPORT " + json.dumps([name, i, text[i:i+700]], ensure_ascii=True))
-          PY
-      - uses: actions/upload-artifact@v4
+      - name: Verify deployed discovery files against release commit
+        if: github.event_name == 'workflow_run'
+        run: python3 .github/scripts/asdif_public_verify.py --output "$RUNNER_TEMP/asdif/public-verification.json"
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
-          name: asdif-candidate
-          path: |
-            ${{ runner.temp }}/asdif/
-            ${{ runner.temp }}/discovery-coverage.json
+          name: asdif-discovery-report
+          path: ${{ runner.temp }}/asdif/
           retention-days: 90

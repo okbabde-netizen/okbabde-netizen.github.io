@@ -82,5 +82,17 @@ class TestSync(unittest.TestCase):
             self.assertEqual(tree.findtext("{%s}updated" % A),"2026-12-01T00:00:00Z")
             self.assertEqual(tree.find("{%s}entry" % A).findtext("{%s}summary" % A),"Verified summary")
             self.assertEqual(added,[en])
+    def test_public_verification(self):
+        from asdif_public_verify import verify, FILES
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            for name in FILES:
+                (root/name).write_bytes(b"expected")
+            def fetch(url):
+                return b"expected",url,200
+            self.assertTrue(all(r["match"] for r in verify(root,fetch,lambda n:None)))
+            def stale(url):
+                return b"stale",url,200
+            self.assertTrue(all(not r["match"] and r["attempts"]==4 for r in verify(root,stale,lambda n:None)))
 if __name__ == "__main__":
     unittest.main()
