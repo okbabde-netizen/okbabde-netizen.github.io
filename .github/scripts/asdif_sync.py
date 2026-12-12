@@ -179,14 +179,28 @@ def make_llms(cat, pairs, pages):
     lines += ["", "## Scope", "Optional navigation aid; no claims about indexing, AI recommendations or content licensing. Consult the original source and each resource's applicable terms.", ""]
     return "\n".join(lines)
 
-def check_feed(root, pairs):
+def make_feed(root, pairs):
     expected = {en: ar for en, ar, kind, _ in pairs if kind == "publication"}
-    entries = ET.parse(root / "research-feed.xml").getroot().findall("{%s}entry" % A)
+    tree = ET.parse(root / "research-feed.xml").getroot()
+    entries = tree.findall("{%s}entry" % A)
     ids = [n.findtext("{%s}id" % A) for n in entries]
     require(len(ids) == len(set(ids)) and set(ids) == set(expected), "Atom/catalogue drift")
-    return [u for n, u in zip(entries, ids)
-            if not any(l.get("hreflang") == "ar" and l.get("href") == expected[u]
-                       for l in n.findall("{%s}link" % A))]
+    added = []
+    for n, u in zip(entries, ids):
+        alts = [l for l in n.findall("{%s}link" % A) if l.get("hreflang") == "ar"]
+        if alts:
+            require(len(alts) == 1 and alts[0].get("href") == expected[u]
+                    and alts[0].get("rel", "alternate") == "alternate", "Incorrect Arabic Atom link: " + u)
+        else:
+            ET.SubElement(n, "{%s}link" % A, rel="alternate", hreflang="ar", href=expected[u])
+            added.append(u)
+    ET.register_namespace("", A)
+    try:
+        xml = ET.tostring(tree, encoding="utf-8", xml_declaration=True) + b"\n"
+    finally:
+        ET.register_namespace("", S)
+    return xml, added
+
 
 def run(root, output):
     require(not output.resolve().is_relative_to(root.resolve()), "Output must be outside repository")
@@ -197,7 +211,7 @@ def run(root, output):
     old = previous_dates(root)
     removed = sorted(set(old) - set(pages))
     require(not removed, "Existing sitemap URLs removed; explicit review required: " + str(removed))
-    missing_atom = check_feed(root, pairs)
+    feed, missing_atom = make_feed(root, pairs)
     xml = make_sitemap(root, pairs, pages, old)
     llms = make_llms(cat, pairs, pages)
     require(all(u in llms for u in pages), "llms coverage mismatch")
@@ -205,10 +219,11 @@ def run(root, output):
     output.mkdir(parents=True, exist_ok=True)
     (output / "sitemap.xml").write_bytes(xml)
     (output / "llms.txt").write_text(llms, encoding="utf-8")
+    (output / "research-feed.xml").write_bytes(feed)
     report = {"mode": "offline candidate only", "registered_pages": len(pages),
               "bilingual_pairs": len(pairs), "publications": len(cat["publications"]),
               "new_sitemap_urls": sorted(set(pages) - set(old)), "removed_sitemap_urls": removed,
-              "excluded_html": excluded, "atom_missing_arabic_alternates": missing_atom,
+              "excluded_html": excluded, "atom_arabic_alternates_added": missing_atom,
               "scope": "No live HTTP checks, publication, notifications or indexing claims."}
     (output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))

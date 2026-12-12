@@ -1,9 +1,9 @@
 import unittest
-from types import SimpleNamespace
-from asdif_sync import BASE, relative, noindex, collect, inspect
+from asdif_sync import BASE, relative, noindex, collect, inspect, make_feed, A
 from discovery_coverage import Page
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import xml.etree.ElementTree as ET
 
 class TestSync(unittest.TestCase):
     def test_urls(self):
@@ -37,5 +37,23 @@ class TestSync(unittest.TestCase):
             (root/"a-ar.html").write_text(html(ar,"ar").replace('hreflang="en"', 'hreflang="fr"'))
             with self.assertRaises(ValueError):
                 inspect(root,[(en,ar,"test",{})])
+    def test_feed_preserves_metadata(self):
+        en, ar = BASE+"a.html", BASE+"a-ar.html"
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            feed = root/"research-feed.xml"
+            feed.write_text('<feed xmlns="'+A+'"><updated>2026-01-01T00:00:00Z</updated><entry><id>'+en+'</id><title>Example</title><summary>Evidence</summary><updated>2025-01-01T00:00:00Z</updated></entry></feed>')
+            pairs = [(en,ar,"publication",{})]
+            xml, added = make_feed(root,pairs)
+            self.assertEqual(added,[en])
+            entry = ET.fromstring(xml).find("{%s}entry" % A)
+            self.assertEqual(entry.findtext("{%s}summary" % A),"Evidence")
+            self.assertEqual(entry.findtext("{%s}updated" % A),"2025-01-01T00:00:00Z")
+            self.assertEqual(entry.find("{%s}link" % A).get("href"),ar)
+            feed.write_bytes(xml)
+            self.assertEqual(make_feed(root,pairs),(xml,[]))
+            feed.write_bytes(xml.replace(ar.encode(),en.encode()))
+            with self.assertRaises(ValueError):
+                make_feed(root,pairs)
 if __name__ == "__main__":
     unittest.main()

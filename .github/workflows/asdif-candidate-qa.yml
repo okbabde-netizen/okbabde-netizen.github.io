@@ -31,6 +31,21 @@ jobs:
       - name: Existing thematic synchronization
         if: always()
         run: python3 .github/scripts/knowledge_discovery_audit.py
+      - name: Apply candidates in disposable runner and audit
+        run: |
+          for f in sitemap.xml llms.txt research-feed.xml; do
+            cp "$RUNNER_TEMP/asdif/$f" "$f"
+          done
+          git diff -- sitemap.xml llms.txt research-feed.xml > "$RUNNER_TEMP/asdif/candidate.diff"
+          python3 .github/scripts/discovery_coverage.py --output "$RUNNER_TEMP/asdif/applied-coverage.json"
+          python3 .github/scripts/discovery_audit.py
+          python3 .github/scripts/knowledge_discovery_audit.py
+          python3 .github/scripts/asdif_sync.py --output "$RUNNER_TEMP/asdif-applied"
+          for f in sitemap.xml llms.txt research-feed.xml; do
+            cmp "$RUNNER_TEMP/asdif/$f" "$RUNNER_TEMP/asdif-applied/$f"
+          done
+          git restore -- sitemap.xml llms.txt research-feed.xml
+          git diff --exit-code
       - uses: actions/upload-artifact@v4
         if: always()
         with:
