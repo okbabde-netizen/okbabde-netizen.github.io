@@ -1,0 +1,30 @@
+name: ASDIF independent public verification
+on:
+  push:
+    branches: [research-impact/asdif-public-verification-20261212]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: c8dd3550e925420ebd6d3d109bfdbd3e2d93f918
+          persist-credentials: false
+      - name: Verify public discovery files
+        run: python3 .github/scripts/asdif_public_verify.py --output "$RUNNER_TEMP/public-verification.json"
+      - name: Public coverage and scholarly evidence
+        if: always()
+        run: |
+          python3 .github/scripts/discovery_coverage.py --live --output "$RUNNER_TEMP/coverage.json"
+          python3 .github/scripts/discovery_audit.py --live
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: public-verification
+          path: |
+            ${{ runner.temp }}/public-verification.json
+            ${{ runner.temp }}/coverage.json
+          retention-days: 90
