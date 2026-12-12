@@ -3,8 +3,8 @@
   "retrieved": "2026-12-10",
   "coverage": {
     "journals": 136,
-    "publisherRecords": 10,
-    "remaining": 126
+    "publisherRecords": 11,
+    "remaining": 125
   },
   "scope": "Source-linked publisher observations; checked against available public source snapshots. Access date is not source update date. Conflicts, incomplete cohorts, indicative times, unknown periods, and bounds are preserved and excluded from numerical ranking. Historical guide unchanged.",
   "definitions": {
@@ -28,8 +28,9 @@
       "jif": {
         "value": 2.5,
         "year": 2025,
-        "note": "Publisher value differs from the reference guide (1.6); requires reconciliation with JCR.",
-        "status": "conflict"
+        "note": "Emerald confirms 2.5 for 2025 on its current page, but the reference guide and internal baseline disagree. Retain conflict; do not rank.",
+        "status": "conflict",
+        "source": "https://www.emerald.com/aea"
       },
       "fiveYearJif": {
         "value": 2.5,
@@ -382,13 +383,36 @@
       },
       "noteAr": "قيم معلنة في جدول المجلة لسنة المؤشر 2025، وتطابق الدليل. الربع يخص فئة الاقتصاد.",
       "noteEn": "Official journal table for metric year 2025; matches the reference guide. Quartile is for Economics."
+    },
+    "issn-2340-9444": {
+      "title": "Business Research Quarterly",
+      "source": "https://services.sagepub.com/journal/brq-business-research-quarterly/",
+      "sourceType": "Publisher journal page",
+      "accessed": "2026-12-12",
+      "jif": {
+        "value": 3.2,
+        "year": 2025,
+        "source": "https://services.sagepub.com/journal/brq-business-research-quarterly/",
+        "statistic": "Publisher-disclosed value; metric year corroborated by Universidad Católica de Valencia research portal",
+        "statisticAr": "قيمة معلنة لدى الناشر، وسنة المؤشر مؤكدة من بوابة البحث بجامعة فالنسيا الكاثوليكية",
+        "corroboration": "https://portalcientifico.ucv.es/en/ipublic/source/1935151"
+      },
+      "feePolicy": {
+        "status": "hybrid_transition",
+        "source": "https://journals.sagepub.com/author-instructions/brq",
+        "accessed": "2026-12-12",
+        "noteAr": "تحول إلى نموذج هجين في 2027. الإرسالات منذ 1 سبتمبر 2026 تعامل وفق النموذج الهجين. النشر الاشتراكي دون رسوم؛ الوصول المفتوح اختياري وقد يتطلب رسوما أو اتفاقية مؤسسية. لم تعد المجلة خيارا ماسيا مؤكدا للإرسالات الجديدة.",
+        "noteEn": "Hybrid transition in 2027; submissions from 1 September 2026 follow the hybrid model. Subscription publishing has no fee; optional OA may require a fee or institutional agreement. No longer a confirmed diamond option for new submissions."
+      },
+      "noteAr": "تغير جوهري في نموذج النشر. لا تخلط مجانية المسار الاشتراكي مع مجانية الوصول المفتوح.",
+      "noteEn": "Material change in publishing model. Free subscription publishing is distinct from fee-free open access."
     }
   },
   "localJcrProtocol": {
     "baseline": "JCR 2026; metric year 2025",
     "privateSource": "User-provided master and SSCI subset files; no value-level repository copy",
     "schema": "journal-private-jcr2026-protocol.json",
-    "importType": "Local CSV via journal-workspace.js",
+    "importType": "Optional local-only JSON selection for licensed private use; no server upload or public data distribution",
     "categories": "Quartiles retained by category and not collapsed when disagreeing",
     "verification": "Publisher records remain separate; same-year mismatches flagged",
     "usage": "Licensed private use only; data remain in browser session"

@@ -6,14 +6,14 @@
     "release": 2026,
     "metricYear": 2025,
     "hosting": "Restricted internal storage outside public repository and website",
-    "distribution": "No raw or derived licensed metric values are uploaded or published on this website."
+    "distribution": "No raw or derived licensed metric values are uploaded to the public repository or served by this website. Optional local-only browser view reads a file provided by the authorized user and clears on page reload."
   },
   "publicSources": [
     "journal-registry.json",
     "journal-performance.json"
   ],
   "role": {
-    "jcr": "Internal editorial verification only; no public imports, downloads or bulk redistribution",
+    "jcr": "Internal verification and optional licensed personal viewing from a user-selected local file; no server ingestion, hosted metric downloads or public redistribution",
     "doaj": "Open journal identities and time-stamped fee-policy reference",
     "publisher": "Time-stamped original evidence for current fee policies and editorial timelines; not necessarily the same metric year",
     "mjl": "Indexing status verification"
@@ -28,5 +28,12 @@
   "licensing": {
     "note": "Clarivate JCR materials may be used only to the extent authorized by the user's license. Do not redistribute bulk JCR data or build a publicly accessible derivative metric database.",
     "reference": "https://journalcitationreports.zendesk.com/hc/en-gb/articles/28351332957201-Citing-the-Journal-Citation-Reports"
+  },
+  "localMode": {
+    "format": "kwb-private-jcr-2025-v1 JSON",
+    "network": "No upload or remote storage of file contents",
+    "persistence": "Memory only",
+    "export": "Export and print controls disabled during private mode",
+    "rights": "Use only if authorized by applicable license"
   }
 }
