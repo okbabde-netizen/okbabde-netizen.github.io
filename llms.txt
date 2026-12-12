@@ -39,7 +39,7 @@ Original publications and publisher records take precedence. Research summaries 
 ## Scholarly guides and tools
 - [Diamond Open Access Social Sciences Journal Guide – 2026](https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html) — [Arabic](https://okbabde-netizen.github.io/diamond-open-access-ssci-2026-ar.html)
 - [Scholarly Journal Explorer – 2026 | Okba Abdelaoui](https://okbabde-netizen.github.io/journal-explorer.html) — [Arabic](https://okbabde-netizen.github.io/journal-explorer-ar.html)
-- [Journal comparison lab | Okba Abdelaoui](https://okbabde-netizen.github.io/journal-compare.html) — [Arabic](https://okbabde-netizen.github.io/journal-compare-ar.html)
+- [Clarivate SSCI journal comparison lab | Okba Abdelaoui](https://okbabde-netizen.github.io/journal-compare.html) — [Arabic](https://okbabde-netizen.github.io/journal-compare-ar.html)
 - [Fee-free journal explorer: ABDC & erih+ | Okba Abdelaoui](https://okbabde-netizen.github.io/abdc-erih-explorer.html) — [Arabic](https://okbabde-netizen.github.io/abdc-erih-explorer-ar.html)
 - [Journal comparison lab: ABDC & erih+ | Okba Abdelaoui](https://okbabde-netizen.github.io/abdc-erih-compare.html) — [Arabic](https://okbabde-netizen.github.io/abdc-erih-compare-ar.html)
 
