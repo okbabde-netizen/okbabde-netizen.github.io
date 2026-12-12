@@ -3,7 +3,11 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, research-impact/discovery-v1, research-impact/discovery-v2, research-impact/discovery-coverage-v3]
+    branches: [main, research-impact/discovery-v1, research-impact/discovery-v2, research-impact/discovery-coverage-v3, research-impact/knowledge-discovery-v4]
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '20 6 * * 1'
@@ -11,6 +15,7 @@ permissions:
   contents: read
 jobs:
   audit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
@@ -18,16 +23,22 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
       - name: Full sitemap coverage and navigation report
         run: python3 .github/scripts/discovery_coverage.py --output discovery-coverage-repository.json
       - name: Validate scholarly metadata and evidence in repository
         if: always()
         run: python3 .github/scripts/discovery_audit.py | tee discovery-repository.json
+      - name: Validate thematic discovery and catalogue synchronization
+        if: always()
+        run: python3 .github/scripts/knowledge_discovery_audit.py
       - name: Full public HTTP coverage report
-        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_run')
         run: python3 .github/scripts/discovery_coverage.py --live --output discovery-coverage-live.json
       - name: Validate deployed scholarly pages
-        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_run')
         run: python3 .github/scripts/discovery_audit.py --live | tee discovery-live.json
       - uses: actions/upload-artifact@v4
         if: always()

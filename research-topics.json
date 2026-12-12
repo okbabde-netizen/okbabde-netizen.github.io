@@ -1,0 +1,454 @@
+{
+  "version": "1.0",
+  "scope": "Selected publications; thematic editorial grouping, not a systematic review or meta-analysis.",
+  "source": "research-catalogue.json",
+  "topics": [
+    {
+      "id": "trade",
+      "en": "International trade and global value chains",
+      "ar": "التجارة الدولية وسلاسل القيمة العالمية",
+      "questionEn": "How do trade facilitation, logistics and institutional quality relate to participation, upgrading and human development?",
+      "questionAr": "كيف ترتبط كفاءة التيسير التجاري والأداء اللوجستي وجودة المؤسسات بالمشاركة والارتقاء والتنمية البشرية؟",
+      "publications": [
+        "institutional-quality-gvc-upgrading",
+        "trade-facilitation-human-development",
+        "environmental-regulation-trade-flows",
+        "environmental-standards-trade",
+        "logistics-gvc-arab-countries",
+        "gvc-economic-development"
+      ]
+    },
+    {
+      "id": "environment",
+      "en": "Environmental economics, energy and green growth",
+      "ar": "الاقتصاد البيئي والطاقة والنمو الأخضر",
+      "questionEn": "How do environmental regulation, innovation and economic complexity relate to renewable energy, trade and green productivity? Compare distributional associations with predictive results rather than treating them as causal estimates.",
+      "questionAr": "كيف ترتبط السياسات البيئية والابتكار والتعقيد الاقتصادي بالطاقة المتجددة والتجارة والإنتاجية الخضراء؟ ينبغي التمييز بين العلاقات عبر الكميات والتنبؤ والاستدلال السببي.",
+      "publications": [
+        "environmental-standards-innovation",
+        "innovation-renewable-energy-mmqr",
+        "green-growth-arab-countries",
+        "environmental-regulation-trade-flows",
+        "environmental-standards-trade",
+        "renewable-energy",
+        "environmental-kuznets-industrialized-countries"
+      ]
+    },
+    {
+      "id": "development",
+      "en": "Growth, institutions and economic development",
+      "ar": "النمو والمؤسسات والتنمية الاقتصادية",
+      "questionEn": "How are investment, institutional quality and macroeconomic conditions associated with growth and development? The studies use distinct outcomes and samples, so their coefficients cannot be directly pooled.",
+      "questionAr": "كيف ترتبط الاستثمارات والمؤسسات والظروف الاقتصادية الكلية بالنمو والتنمية؟ تختلف المتغيرات التابعة والعينات بين الدراسات، فلا تجوز المفاضلة المباشرة بين معاملات غير متجانسة.",
+      "publications": [
+        "corruption-economic-growth",
+        "growth-acceleration",
+        "algerian-economy-ardl",
+        "gvc-economic-development",
+        "trade-facilitation-human-development"
+      ]
+    },
+    {
+      "id": "ai-finance",
+      "en": "AI, financial markets and entrepreneurship",
+      "ar": "الذكاء الاصطناعي والأسواق المالية والمقاولاتية",
+      "questionEn": "What can prediction, structural-break analysis and behavioral models reveal about financial and entrepreneurial outcomes? Predictive importance and structural changes do not themselves establish causal effects.",
+      "questionAr": "ما الذي تكشفه النماذج التنبؤية والانقطاعات الهيكلية والنماذج السلوكية عن الأسواق المالية والمقاولاتية؟ لا تعني الأهمية التنبؤية أو الانقطاعات الهيكلية إثبات السببية.",
+      "publications": [
+        "cryptocurrency-random-forest",
+        "ai-us-financial-markets-random-forest",
+        "imposter-ai-entrepreneurial-intentions",
+        "covid-financial-markets"
+      ]
+    },
+    {
+      "id": "methods",
+      "en": "Applied econometrics and machine learning",
+      "ar": "الاقتصاد القياسي التطبيقي والتعلم الآلي",
+      "questionEn": "Compare the methodological choices across the selected research: panel estimators, quantile regression, ARDL, structural breaks and machine learning. Method selection depends on the question, data structure and identification assumptions.",
+      "questionAr": "مقارنة الخيارات المنهجية عبر الدراسات المختارة: نماذج البيانات الطولية والانحدار الكمي والإبطاءات الموزعة والانقطاعات الهيكلية والتعلم الآلي. يتوقف الاختيار على السؤال البحثي وبنية البيانات وافتراضات التحديد.",
+      "publications": [
+        "environmental-standards-innovation",
+        "institutional-quality-gvc-upgrading",
+        "innovation-renewable-energy-mmqr",
+        "green-growth-arab-countries",
+        "cryptocurrency-random-forest",
+        "trade-facilitation-human-development",
+        "ai-us-financial-markets-random-forest",
+        "imposter-ai-entrepreneurial-intentions",
+        "environmental-regulation-trade-flows",
+        "environmental-standards-trade",
+        "logistics-gvc-arab-countries",
+        "covid-financial-markets",
+        "corruption-economic-growth",
+        "renewable-energy",
+        "growth-acceleration",
+        "environmental-kuznets-industrialized-countries",
+        "algerian-economy-ardl",
+        "gvc-economic-development"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "environmental-standards-innovation",
+      "en": "environmental-standards-innovation.html",
+      "ar": "environmental-standards-innovation-ar.html",
+      "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
+      "titleAr": "المعايير والمتطلبات البيئية والابتكار: اختبار فرضية بورتر في دول منظمة التعاون والتنمية الاقتصادية",
+      "methods": [
+        "FGLS",
+        "Unconditional quantile regression"
+      ],
+      "official": "https://doi.org/10.7250/eb-2026-0009",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-innovation-evidence.csv",
+        "source": "Tables 1–5, pp. 146–150",
+        "records": 196
+      }
+    },
+    {
+      "id": "institutional-quality-gvc-upgrading",
+      "en": "institutional-quality-gvc-upgrading.html",
+      "ar": "institutional-quality-gvc-upgrading-ar.html",
+      "title": "Institutional quality, GVC participation, and upgrading: Evidence from Arab countries using bias-corrected method of moments (1996–2020)",
+      "titleAr": "تأثير جودة المؤسسات على المشاركة والارتقاء في سلاسل القيمة العالمية: دليل تجريبي من الدول العربية باستخدام طريقة اللحظات المصححة للانحياز (1996–2020)",
+      "methods": [
+        "Bias-corrected method of moments (BC-MM)",
+        "Dynamic panel model"
+      ],
+      "official": "https://asjp.cerist.dz/en/article/305150",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-evidence.csv",
+        "variablesCsv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-variables.csv",
+        "dynamicsCsv": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-dynamics.csv",
+        "source": "Table 1 p.174 and Appendices 1–5 pp.183–185",
+        "records": 48
+      }
+    },
+    {
+      "id": "innovation-renewable-energy-mmqr",
+      "en": "innovation-renewable-energy-mmqr.html",
+      "ar": "innovation-renewable-energy-mmqr-ar.html",
+      "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
+      "titleAr": "هل يحفز الابتكار الطاقات المتجددة في الدول العربية؟ أدلة من الانحدار الكمي بطريقة العزوم",
+      "methods": [
+        "Method of Moments Quantile Regression",
+        "Location-scale model",
+        "Wald pairwise coefficient equality tests",
+        "Variance inflation factor"
+      ],
+      "official": "https://doi.org/10.2991/978-94-6239-743-9_8",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-evidence.csv",
+        "waldCsv": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-wald.csv",
+        "records": 63,
+        "waldRecords": 80,
+        "source": "Tables 1–7, pp. 138–146; figure 1, p. 145"
+      }
+    },
+    {
+      "id": "green-growth-arab-countries",
+      "en": "green-growth-arab-countries.html",
+      "ar": "green-growth-arab-countries-ar.html",
+      "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
+      "titleAr": "النمو الأخضر في الدول العربية: تحليل تنبؤي باستخدام التعقيد الاقتصادي ومؤشرات الاقتصاد الكلي وخوارزمية XGBoost",
+      "methods": [
+        "Directional distance function",
+        "XGBoost regression",
+        "Bayesian optimization"
+      ],
+      "official": "https://doi.org/10.2991/978-94-6239-743-9_9",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/green-growth-arab-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/green-growth-arab-countries-evidence.csv",
+        "records": 24,
+        "source": "Table 1, p. 170; Figure 1 and discussion, p. 171; abstract, p. 157"
+      }
+    },
+    {
+      "id": "cryptocurrency-random-forest",
+      "en": "cryptocurrency-random-forest.html",
+      "ar": "cryptocurrency-random-forest-ar.html",
+      "title": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
+      "titleAr": "التحليل التنبؤي لتقلب العملات المشفرة باستخدام خوارزمية الغابة العشوائية: أثر مؤشرات الاقتصاد الكلي في بيتكوين وإيثريوم",
+      "methods": [
+        "Random Forest regression"
+      ],
+      "official": "https://doi.org/10.34140/bjbv7n2-032",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-evidence.csv",
+        "source": "Tables 1–2, pp. 9–10",
+        "records": 2,
+        "importanceCsv": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-importance.csv"
+      }
+    },
+    {
+      "id": "trade-facilitation-human-development",
+      "en": "trade-facilitation-human-development.html",
+      "ar": "trade-facilitation-human-development-ar.html",
+      "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
+      "titleAr": "هل يسهم تيسير التجارة في التنمية البشرية في البلدان ذات الدخل المتوسط الأدنى؟",
+      "methods": [
+        "FGLS",
+        "FGLS-igls",
+        "PCSE",
+        "Driscoll–Kraay"
+      ],
+      "official": "https://doi.org/10.2478/zireb-2024-0023",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/trade-facilitation-human-development-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/trade-facilitation-human-development-evidence.csv",
+        "source": "Selected numerical facts: Tables 2–4, 6–10 and Figure 2, pp.206–214; no original article or modified article redistributed.",
+        "records": 79
+      }
+    },
+    {
+      "id": "ai-us-financial-markets-random-forest",
+      "en": "ai-us-financial-markets-random-forest.html",
+      "ar": "ai-us-financial-markets-random-forest-ar.html",
+      "title": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
+      "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
+      "methods": [
+        "Random Forest Regression",
+        "Feature importance",
+        "Out-of-bag error",
+        "80/20 partition"
+      ],
+      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=50",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-evidence.csv",
+        "modelsCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-models.csv",
+        "variablesCsv": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-variables.csv",
+        "records": 78,
+        "models": 3,
+        "source": "Author-distributed full paper, Tables 1–6, pp. 9–18; Figures 2, 4, 6, pp. 14, 17, 20"
+      }
+    },
+    {
+      "id": "imposter-ai-entrepreneurial-intentions",
+      "en": "imposter-ai-entrepreneurial-intentions.html",
+      "ar": "imposter-ai-entrepreneurial-intentions-ar.html",
+      "title": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
+      "titleAr": "متلازمة المحتال والنوايا الريادية: دور الذكاء الاصطناعي لدى طالبات جامعة تيزي وزو، الجزائر",
+      "methods": [
+        "Partial Least Squares Structural Equation Modeling",
+        "Reflective measurement",
+        "Bootstrapping",
+        "Specific and sequential mediation",
+        "Moderation analysis"
+      ],
+      "official": "https://www.qu.edu.qa/en-us/conference/esi2024/documents/esi2024%20conference%20proceeding.pdf#page=44",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-evidence.csv",
+        "mediationCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-mediation.csv",
+        "measurementCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-measurement.csv",
+        "reliabilityCsv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-reliability.csv",
+        "r2Csv": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-r2.csv",
+        "records": 11,
+        "mediationRecords": 7,
+        "indicatorRecords": 43,
+        "source": "Author-distributed full paper, Tables 1–10, pp. 10–16; Figure 3, p. 17"
+      }
+    },
+    {
+      "id": "environmental-regulation-trade-flows",
+      "en": "environmental-regulation-trade-flows.html",
+      "ar": "environmental-regulation-trade-flows-ar.html",
+      "title": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "titleAr": "أثر التنظيم البيئي على التدفقات التجارية في دول منظمة التعاون الاقتصادي والتنمية: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
+      "methods": [
+        "Generalized panel unconditional quantile regression",
+        "Conventional and bootstrap inference"
+      ],
+      "official": "https://asjp.cerist.dz/en/article/255703",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-evidence.csv",
+        "source": "Annexes 1–4, pp.241–242",
+        "records": 200
+      }
+    },
+    {
+      "id": "environmental-standards-trade",
+      "en": "environmental-standards-trade.html",
+      "ar": "environmental-standards-trade-ar.html",
+      "title": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
+      "titleAr": "أثر المعايير والمتطلبات البيئية في تحرير التجارة: أدلة تجريبية من دول منظمة التعاون والتنمية الاقتصادية",
+      "methods": [
+        "Unconditional quantile regression",
+        "Non-robust inference",
+        "Bootstrap inference"
+      ],
+      "official": "https://doi.org/10.26668/businessreview/2024.v9i11.5116",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-standards-trade-evidence.csv",
+        "source": "Tables 1–2, pp.9–10; 100 coefficient entries and 10 observation counts",
+        "records": 110
+      }
+    },
+    {
+      "id": "logistics-gvc-arab-countries",
+      "en": "logistics-gvc-arab-countries.html",
+      "ar": "logistics-gvc-arab-countries-ar.html",
+      "title": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
+      "titleAr": "تأثير الأداء اللوجستي على المشاركة في سلاسل القيمة العالمية في الدول العربية",
+      "methods": [
+        "Bias-corrected method of moments (BC-MM)",
+        "Dynamic panel model"
+      ],
+      "official": "https://asjp.cerist.dz/en/article/256953",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-evidence.csv",
+        "source": "Appendices 1–2, p.107",
+        "records": 14
+      }
+    },
+    {
+      "id": "covid-financial-markets",
+      "en": "covid-financial-markets.html",
+      "ar": "covid-financial-markets-ar.html",
+      "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
+      "titleAr": "التغيرات الهيكلية في تأثير جائحة كوفيد-19 على أداء الأسواق المالية: تحليل سوق الأسهم باستخدام المربعات الصغرى مع الانقطاعات الهيكلية",
+      "methods": [
+        "Bai–Perron least squares with multiple structural breaks"
+      ],
+      "official": "https://doi.org/10.61093/fmir.8(2).37-49.2024",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/covid-financial-markets-evidence.csv",
+        "source": "Tables 1–4, pp.40–42; 33 coefficient, 8 test and 7 date records",
+        "records": 48
+      }
+    },
+    {
+      "id": "corruption-economic-growth",
+      "en": "corruption-economic-growth.html",
+      "ar": "corruption-economic-growth-ar.html",
+      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "titleAr": "العلاقة بين الفساد والنمو الاقتصادي: أدلة تجريبية من نماذج العتبة الديناميكية للبيانات الطولية",
+      "methods": [
+        "Panel threshold estimation",
+        "Dynamic panel models"
+      ],
+      "official": "https://doi.org/10.61093/bel.8(2).49-62.2024",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/corruption-growth-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/corruption-growth-regression-diagnostics.csv",
+        "source": "Tables 1–7, pp.54–58; CSV contains Tables 6–7",
+        "regressionDiagnosticRecords": 118
+      }
+    },
+    {
+      "id": "renewable-energy",
+      "en": "renewable-energy.html",
+      "ar": "renewable-energy-ar.html",
+      "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "titleAr": "التنظيم البيئي والطاقات المتجددة: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
+      "methods": [
+        "Generalized panel unconditional quantile regression"
+      ],
+      "official": "https://doi.org/10.2478/ceej-2024-0017",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/renewable-energy-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/renewable-energy-evidence.csv",
+        "source": "Tables 3–7, pp.259–261",
+        "records": 192
+      }
+    },
+    {
+      "id": "growth-acceleration",
+      "en": "growth-acceleration.html",
+      "ar": "growth-acceleration-ar.html",
+      "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
+      "titleAr": "محددات تسارع النمو في شرق آسيا والشرق الأوسط وشمال إفريقيا: أدلة تجريبية من نماذج التأثيرات المختلطة",
+      "methods": [
+        "Mixed-effects Logit",
+        "Mixed-effects Probit",
+        "Mixed-effects Tobit (outcome coding not established)"
+      ],
+      "official": "https://doi.org/10.61093/sec.8(1).208-218.2024",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/growth-acceleration-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/growth-acceleration-evidence.csv",
+        "source": "Tables 2–3, pp.214–215; 72 coefficients and 24 test statistics",
+        "records": 96
+      }
+    },
+    {
+      "id": "environmental-kuznets-industrialized-countries",
+      "en": "environmental-kuznets-industrialized-countries.html",
+      "ar": "environmental-kuznets-industrialized-countries-ar.html",
+      "title": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach",
+      "titleAr": "فرضية منحنى كوزنتس البيئي في الدول الصناعية: مقاربة قياسية من الجيل الثاني",
+      "methods": [
+        "MG",
+        "CCEMG",
+        "AMG",
+        "CS-DL",
+        "CS-ARDL"
+      ],
+      "official": "https://doi.org/10.32479/ijefi.12771",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-evidence.csv",
+        "countryMeans": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-country-means.csv",
+        "records": 34,
+        "source": "Tables 2, 4–6 and equation 7, pp. 99, 101",
+        "diagnostics": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-diagnostics.csv",
+        "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv",
+        "recordArray": "coefficients"
+      }
+    },
+    {
+      "id": "algerian-economy-ardl",
+      "en": "algerian-economy-ardl.html",
+      "ar": "algerian-economy-ardl-ar.html",
+      "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
+      "titleAr": "محددات الاقتصاد الجزائري: مقاربة الانحدار الذاتي للإبطاءات الموزعة",
+      "methods": [
+        "Autoregressive distributed lag",
+        "Error correction model"
+      ],
+      "official": "https://www.econjournals.com/index.php/ijefi/article/view/6650",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/algerian-economy-ardl-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/algerian-economy-ardl-coefficients.csv",
+        "records": 10,
+        "recordArrays": [
+          "long_run.rows",
+          "error_correction.rows"
+        ],
+        "source": "Tables 2–3, p. 9 (coefficient CSV); JSON also preserves ADF and diagnostic tables."
+      }
+    },
+    {
+      "id": "gvc-economic-development",
+      "en": "gvc-economic-development.html",
+      "ar": "gvc-economic-development-ar.html",
+      "title": "The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015)",
+      "titleAr": "أثر المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول العربية: دراسة حالة عينة من الدول العربية خلال الفترة 1995–2015",
+      "methods": [
+        "Pooled Mean Group (PMG)",
+        "Panel cointegration",
+        "Error correction"
+      ],
+      "official": "https://doi.org/10.34066/0271-020-002-001",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/gvc-economic-development-evidence.csv",
+        "source": "Tables 5, 6, 7, 11; printed pp. 27, 28, 31, 35",
+        "records": 48,
+        "recordArray": "coefficients"
+      }
+    }
+  ]
+}
