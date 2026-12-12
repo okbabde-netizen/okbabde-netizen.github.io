@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, research-impact/discovery-v1, research-impact/discovery-v2, research-impact/discovery-coverage-v3]
+    branches: [main, research-impact/discovery-v1, research-impact/discovery-v2, research-impact/discovery-coverage-v3, research-impact/knowledge-discovery-v4]
   workflow_dispatch:
   schedule:
     - cron: '20 6 * * 1'
@@ -23,6 +23,9 @@ jobs:
       - name: Validate scholarly metadata and evidence in repository
         if: always()
         run: python3 .github/scripts/discovery_audit.py | tee discovery-repository.json
+      - name: Validate thematic discovery and catalogue synchronization
+        if: always()
+        run: python3 .github/scripts/knowledge_discovery_audit.py
       - name: Full public HTTP coverage report
         if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: python3 .github/scripts/discovery_coverage.py --live --output discovery-coverage-live.json
