@@ -16,14 +16,14 @@
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/publications.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/publications-ar.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
@@ -405,5 +405,19 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/abdc-erih-compare-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/abdc-erih-compare.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/islamic-finance-sudan.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/islamic-finance-sudan.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/islamic-finance-sudan.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/islamic-finance-sudan.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/islamic-finance-sudan.html" />
   </url>
 </urlset>
