@@ -1,5 +1,16 @@
 {
   "files": {
+    "covid-financial-markets": {
+      "bytes": 648131,
+      "doi": "10.61093/fmir.8(2).37-49.2024",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/covid-financial-markets.pdf",
+      "resolvedSource": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+      "sha256": "c217dd182de69542222e9f0b812cddfe8949fa341976f98c50bcf21a536ac66d",
+      "source": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+      "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
+      "version": "Publisher PDF, unmodified"
+    },
     "environmental-kuznets-industrialized-countries": {
       "bytes": 862521,
       "doi": "10.32479/ijefi.12771",
