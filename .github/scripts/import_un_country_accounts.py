@@ -35,10 +35,14 @@ def parse(wb):
     header=(ci,vi,yi);break
   if not header: continue
   ci,vi,yi=header
+  print('HEADER',ws.title,header)
+  inspected=0
   for row in it:
    if len(row)<=max(ci,vi):continue
    name=str(row[ci] or "").strip();labels.add(str(row[vi]));v=variable(row[vi])
    if not name or not v:continue
+   if inspected<4:
+    print('RAW',name,v,repr(row[:12]),repr([(idx,y,row[idx] if idx<len(row) else None) for idx,y in list(yi.items())[:6]]));inspected+=1
    g=groups.setdefault(name,{})
    for idx,y in yi.items():
     x=num(row[idx]) if idx<len(row) else None
