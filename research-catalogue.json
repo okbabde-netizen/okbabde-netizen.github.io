@@ -1733,6 +1733,75 @@
         "ouafa-bahi"
       ],
       "fullText": "https://www.arab-api.org/Files/Publications/PDF/522/522_j20-2-1.pdf"
+    },
+    {
+      "title": "Towards the Construction of an Islamic Economic Model: Modeling Rules of Islamic Economics According to Economic Theories",
+      "titleAr": "نحو بناء نموذج اقتصادي إسلامي: نمذجة كلية لمرتكزات الاقتصاد الإسلامي وفق النظريات الاقتصادية",
+      "authors": [
+        "Okba Abdelaoui",
+        "Faouzi Mehirig"
+      ],
+      "authorRefs": [
+        "okba-abdelaoui",
+        "faouzi-mehirig"
+      ],
+      "citation": "Abdelaoui, O., & Mehirig, F. (2013). Towards the Construction of an Islamic Economic Model: Modeling Rules of Islamic Economics According to Economic Theories. Conference manuscript, 9th ICIEF, Istanbul, 9–10 September 2013.",
+      "doi": "10.5281/zenodo.25166315",
+      "doiVerification": "author-supplied; Zenodo record not independently accessible",
+      "publicationType": "conferenceManuscript",
+      "publicationDate": "2013-09-09",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Conference date printed on manuscript; not Zenodo deposit date",
+      "libraryType": "conference-paper",
+      "librarySortDate": "2013-09-09",
+      "official": "https://doi.org/10.5281/zenodo.25166315",
+      "publisher": "https://sesric.azurewebsites.net/event-detail.php?id=783",
+      "fullText": "https://doi.org/10.5281/zenodo.25166315",
+      "fullTextKind": "landingPage",
+      "fullTextNote": "Author-supplied DOI; record and PDF availability pending independent verification. Conference event record verified separately.",
+      "brief": "https://okbabde-netizen.github.io/islamic-economic-model.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html",
+      "visual": "https://okbabde-netizen.github.io/islamic-economic-model-graphical-abstract.svg",
+      "methods": [
+        "Theoretical macroeconomic modeling",
+        "IS–LM",
+        "Zakat multiplier",
+        "Comparative statics",
+        "Shapley attribution (analytical extension)"
+      ],
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/islamic-economic-model-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/islamic-economic-model-evidence.csv",
+        "records": 14,
+        "recordArray": "equations",
+        "source": "Original theoretical conference manuscript, PDF pp. 6–24; source relationships and separately identified analytical extensions"
+      },
+      "interpretation": "Theoretical 2013 conference manuscript: behavioral functions, zakat gap, goods–money equilibrium and labour consistency. Interactive algebraic scenarios, not estimated effects. The supplied Zenodo DOI awaits independent resolution.",
+      "feedSummary": "Theoretical 2013 conference manuscript: behavioral functions, zakat gap, goods–money equilibrium and labour consistency. Interactive algebraic scenarios, not estimated effects. The supplied Zenodo DOI awaits independent resolution.",
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/islamic-economic-model.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
+        "width": 2700,
+        "height": 1800,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual photograph of Istanbul market, January 2013; not conference documentation",
+        "alt": {
+          "en": "Grand Bazaar in Istanbul, January 2013",
+          "ar": "السوق الكبير في إسطنبول، يناير 2013"
+        },
+        "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_Grand_Bazaar,_Istanbul.jpg",
+        "credit": "Maksym Kozlenko / Wikimedia Commons",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "webImage": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
+          "width": 2700,
+          "height": 1800,
+          "mimeType": "image/jpeg"
+        }
+      }
     }
   ],
   "visualIdentityPolicy": "https://okbabde-netizen.github.io/editorial-visual-policy.md",
