@@ -4,12 +4,12 @@ const records={"environmental-standards-innovation":{"id":"environmental-standar
 const slug=location.pathname.split("/").pop().replace(/(?:-ar)?\.html$/,""),data=records[slug];if(!data)return;
 const publication=document.querySelector(".scholarly-publication");if(!publication||document.getElementById("article-access"))return;
 const ar=document.documentElement.lang==="ar",tr=(en,arabic)=>ar?arabic:en;
-const iconPaths={external:["M14 3h7v7","M21 3l-9 9","M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"],pdf:["M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z","M14 2v6h6","M12 11v7","M9 15l3 3 3-3"],archive:["M3 4h18v4H3z","M5 8v12h14V8","M10 12h4"],doi:["M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2","M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"]};
+const iconPaths={copy:["M8 8h12v12H8z","M16 8V4H4v12h4"],external:["M14 3h7v7","M21 3l-9 9","M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"],pdf:["M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z","M14 2v6h6","M12 11v7","M9 15l3 3 3-3"],archive:["M3 4h18v4H3z","M5 8v12h14V8","M10 12h4"],doi:["M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2","M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"]};
 function node(tag,cls,txt){let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 function icon(k){const ns="http://www.w3.org/2000/svg",svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("class","access-icon");svg.setAttribute("aria-hidden","true");for(const d of iconPaths[k]){const p=document.createElementNS(ns,"path");p.setAttribute("d",d);svg.append(p);}return svg;}
 function link(url,label,role,k,format){const a=node("a","access-link");a.href=url;a.dataset.role=role;a.append(icon(k),node("span","",label));if(format)a.append(node("span","access-format",format));return a;}
 const nav=node("nav","article-access");nav.id="article-access";nav.setAttribute("aria-label",tr("Publication identifiers and full text","معرف المقال والوصول إلى النص الكامل"));
-if(data.doi){const row=node("div","access-identifier"),a=node("a","access-doi");a.href="https://doi.org/"+data.doi;a.dir="ltr";a.append(icon("doi"),node("strong","","DOI"),node("bdi","",data.doi));row.append(a);nav.append(row);}
+if(data.doi){const row=node("div","access-identifier"),chip=node("div","doi-chip"),a=node("a","access-doi");chip.dir="ltr";a.href="https://doi.org/"+data.doi;a.dir="ltr";a.setAttribute("aria-label",tr("Open DOI ","فتح معرف DOI ")+data.doi);a.append(node("strong","","DOI"),node("bdi","doi-chip-value",data.doi));const copy=node("button","doi-chip-copy");copy.type="button";copy.dataset.copyDoi=data.doi;copy.title=tr("Copy DOI","نسخ DOI");copy.setAttribute("aria-label",copy.title);copy.append(icon("copy"));chip.append(a,copy);const status=node("span","doi-copy-status");status.setAttribute("role","status");row.append(chip,status);nav.append(row);}
 const actions=node("div","access-actions");actions.append(link(data.publisher,tr(data.kind==="archive"?"Publisher archive":"Publisher page",data.kind==="archive"?"أرشيف الناشر":"صفحة الناشر"),"publisher","external"));
 if(data.pdf)actions.append(link(data.pdf,data.kind==="abstract"?tr("Official abstract","الملخص الرسمي"):tr("Publisher PDF","تحميل من الناشر"),"publisher-pdf","pdf","PDF"));
 if(data.other){const o=data.other;actions.append(link(o.url,o.kind==="externalPdf"?tr("Full text · ","النص الكامل · ")+o.label:o.kind==="fullPaper"?tr("Full paper · ","البحث الكامل · ")+o.label:tr("Bibliographic record","السجل الببليوغرافي"),"external-copy",o.kind==="externalPdf"?"pdf":"external",o.kind==="externalPdf"?"PDF":null));}
@@ -25,3 +25,15 @@ fetch("research-pdf-archive.json",{credentials:"same-origin"}).then(r=>r.ok?r.js
 })();
 
 (()=>{"use strict";const controls=document.getElementById("reading-controls"),toc=document.getElementById("article-contents");if(!controls||!toc)return;const sections=()=>document.querySelectorAll("main details:not(#article-contents)");controls.hidden=false;document.getElementById("expand-reading").addEventListener("click",()=>sections().forEach(d=>d.open=true));document.getElementById("collapse-reading").addEventListener("click",()=>sections().forEach(d=>d.open=false));if(matchMedia("(max-width: 700px)").matches)toc.open=false;function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}const target=document.getElementById(id);if(!target)return;for(let p=target;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:"start"}));}window.addEventListener("hashchange",reveal);if(location.hash)reveal();})();
+// Shared DOI copy control, also works with pre-rendered static access bars.
+(()=>{"use strict";
+const ar=document.documentElement.lang==="ar",t=(en,arabic)=>ar?arabic:en;
+for(const b of document.querySelectorAll("button[data-copy-doi]"))b.hidden=false;
+function legacyCopy(value){const el=document.createElement("textarea");el.value=value;el.setAttribute("readonly","");el.style.cssText="position:fixed;inset:0 auto auto 0;opacity:0;pointer-events:none";document.body.append(el);el.focus();el.select();let ok=false;try{ok=document.execCommand("copy")}finally{el.remove()}return ok;}
+document.addEventListener("click",async event=>{const button=event.target.closest?.("button[data-copy-doi]");if(!button)return;const value=button.dataset.copyDoi;if(!value)return;
+const row=button.closest(".access-identifier"),status=row?.querySelector(".doi-copy-status");let ok=false;
+try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value);ok=true;}}catch{}
+if(!ok){try{ok=legacyCopy(value)}catch{}}
+button.focus({preventScroll:true});if(ok){button.classList.add("is-copied");if(status)status.textContent=t("Copied","تم النسخ");}else{const v=row?.querySelector(".doi-chip-value");if(v&&window.getSelection){const range=document.createRange();range.selectNodeContents(v);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);}if(status)status.textContent=t("Select and copy the DOI","حدد المعرف وانسخه");}
+});
+})();
