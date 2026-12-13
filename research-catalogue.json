@@ -1817,6 +1817,15 @@
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/islamic-economic-model-graphical-abstract.svg",
         "ar": "https://okbabde-netizen.github.io/islamic-economic-model-graphical-abstract.svg"
+      },
+      "countryScenarioLab": {
+        "en": "https://okbabde-netizen.github.io/islamic-economic-model.html#country-explorer",
+        "ar": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html#country-explorer",
+        "source": "United Nations Statistics Division, National Accounts Main Aggregates Database",
+        "sourceUrl": "https://unstats.un.org/unsd/snaama/Downloads",
+        "units": "constant 2020 US dollars",
+        "estimation": "Country-specific OLS with intercept in levels or consecutive first differences; reference-year calibration; hypothetical Islamic parameters not estimated",
+        "limits": "Descriptive slopes only; no monetary or labour equation estimation or causal identification. Existing transfers may be embedded in national accounts."
       }
     }
   ],
