@@ -1453,6 +1453,19 @@
           "mimeType": "image/jpeg"
         },
         "displayAspectRatio": "640:336"
+      },
+      "scenarioLab": {
+        "en": "https://okbabde-netizen.github.io/zakat-development-sudan.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html#explorers",
+        "method": "Equal-exposure receipt timing scenarios; finite-horizon conditional recursion and exact lagged contribution accounting; transformed and reconstructed units; conservative Holm correction across 12 individual Wald tests.",
+        "diagnostic": {
+          "conditionalCompanionDimension": 12,
+          "spectralRadius": 1.156181749033793,
+          "scope": "Three printed outcome equations with LZAKAT externally imposed; not original four-variable VAR",
+          "source": "Tables 8–10, pp. 49, 52–53, 55",
+          "status": "unstable at printed point estimates; no long-run inference"
+        },
+        "limitations": "Assumes natural logarithms; equal percentage-point-period exposure is not necessarily equal monetary receipts. No causal identification, confidence intervals, original IRF replication or actual allocation recommendation."
       }
     },
     {
