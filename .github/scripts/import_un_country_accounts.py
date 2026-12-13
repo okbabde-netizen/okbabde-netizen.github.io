@@ -25,13 +25,17 @@ def num(v):
 def parse(wb):
  groups={}; labels=set()
  for ws in wb:
+  if 'footnote' in ws.title.lower():continue
   it=iter(ws.values); header=None
   for row in it:
    keys=[norm(x) for x in row]
    yi={i:year(x) for i,x in enumerate(row) if year(x)}
-   ci=next((i for i,x in enumerate(keys) if x in ("country","country or area","country area","country name")),None)
-   vi=next((i for i,x in enumerate(keys) if x in ("item","indicator","item name","indicator name","series","transaction")),None)
-   if ci is not None and vi is not None and len(yi)>=10:
+   ci=next((i for i,x in enumerate(keys) if x in ("country","country or area","country area","country name","countryname","countryorarea")),None)
+   vi=next((i for i,x in enumerate(keys) if x in ("item","indicator","item name","indicator name","series","transaction","itemname","indicatorname","seriesname")),None)
+   if len(yi)>=10:
+    print('DATA HEADER',ws.title,repr(row[:12]))
+    if ci is None:ci=1
+    if vi is None:vi=2
     header=(ci,vi,yi);break
   if not header: continue
   ci,vi,yi=header
