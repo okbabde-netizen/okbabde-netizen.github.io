@@ -23,7 +23,7 @@ def num(v):
   return x if math.isfinite(x) else None
  except (ValueError,TypeError): return None
 def parse(wb):
- groups={}
+ groups={}; labels=set()
  for ws in wb:
   it=iter(ws.values); header=None
   for row in it:
@@ -37,7 +37,7 @@ def parse(wb):
   ci,vi,yi=header
   for row in it:
    if len(row)<=max(ci,vi):continue
-   name=str(row[ci] or "").strip();v=variable(row[vi])
+   name=str(row[ci] or "").strip();labels.add(str(row[vi]));v=variable(row[vi])
    if not name or not v:continue
    g=groups.setdefault(name,{})
    for idx,y in yi.items():
@@ -46,6 +46,7 @@ def parse(wb):
     rec=g.setdefault(y,{})
     if v in rec and rec[v]!=x:raise ValueError(f"conflicting series {name} {y} {v}")
     rec[v]=x
+ print('SERIES',sorted(labels)[:100]);print('SAMPLE',[(k,list(v.items())[:1]) for k,v in list(groups.items())[:2]])
  if not groups:raise ValueError("UN workbook layout not recognized; no data written")
  out={}
  for country,g in groups.items():
