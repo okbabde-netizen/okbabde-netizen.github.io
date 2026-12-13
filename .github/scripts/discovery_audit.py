@@ -75,7 +75,11 @@ def main():
         if pub.get("articleNumber"):
             assert p.meta.get("citation_article_number")==[pub["articleNumber"]],u
             pagination_fields = ["citation_article_number"]
-        if pub.get("publicationType")=="conferencePaper":
+        if pub.get("publicationType")=="conferenceManuscript":
+            required_fields=["citation_title","citation_author","citation_publication_date","citation_conference_title"]
+            assert pub.get("doiVerification") and pub.get("fullTextKind")=="landingPage",u
+            assert not any(p.meta.get(k) for k in ["citation_volume","citation_firstpage","citation_lastpage","citation_isbn"]),u
+        elif pub.get("publicationType")=="conferencePaper":
             required_fields=["citation_title","citation_author","citation_publication_date","citation_conference_title"]
             assert not any(p.meta.get(k) for k in ["citation_doi","citation_volume","citation_firstpage","citation_lastpage","citation_isbn"]),u
         else:
