@@ -47,7 +47,8 @@
         "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development",
-        "trade-facilitation-human-development"
+        "trade-facilitation-human-development",
+        "islamic-economic-model"
       ]
     },
     {
@@ -89,7 +90,8 @@
         "zakat-development-sudan",
         "islamic-finance-sudan",
         "algerian-economy-ardl",
-        "gvc-economic-development"
+        "gvc-economic-development",
+        "islamic-economic-model"
       ]
     }
   ],
@@ -493,6 +495,28 @@
         "source": "Tables 5, 6, 7, 11; printed pp. 27, 28, 31, 35",
         "records": 48,
         "recordArray": "coefficients"
+      }
+    },
+    {
+      "id": "islamic-economic-model",
+      "en": "islamic-economic-model.html",
+      "ar": "islamic-economic-model-ar.html",
+      "title": "Towards the Construction of an Islamic Economic Model: Modeling Rules of Islamic Economics According to Economic Theories",
+      "titleAr": "نحو بناء نموذج اقتصادي إسلامي: نمذجة كلية لمرتكزات الاقتصاد الإسلامي وفق النظريات الاقتصادية",
+      "methods": [
+        "Theoretical macroeconomic modeling",
+        "IS–LM",
+        "Zakat multiplier",
+        "Comparative statics",
+        "Shapley attribution (analytical extension)"
+      ],
+      "official": "https://doi.org/10.5281/zenodo.25166315",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/islamic-economic-model-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/islamic-economic-model-evidence.csv",
+        "records": 14,
+        "recordArray": "equations",
+        "source": "Original theoretical conference manuscript, PDF pp. 6–24; source relationships and separately identified analytical extensions"
       }
     }
   ]
