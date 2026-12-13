@@ -1466,7 +1466,12 @@
           "status": "unstable at printed point estimates; no long-run inference"
         },
         "limitations": "Assumes natural logarithms; equal percentage-point-period exposure is not necessarily equal monetary receipts. No causal identification, confidence intervals, original IRF replication or actual allocation recommendation."
-      }
+      },
+      "publicationIdentifier": "https://search.emarefa.net/detail/BIM-1241260",
+      "fullText": "https://search.emarefa.net/detail/BIM-1241260",
+      "fullTextKind": "landingPage",
+      "fullTextNote": "Bibliographic access record; full text may require subscription. Publisher archive link retained separately.",
+      "visual": "https://okbabde-netizen.github.io/zakat-development-sudan-graphical-abstract.svg"
     },
     {
       "title": "Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan",
@@ -1552,7 +1557,8 @@
         "en": "https://okbabde-netizen.github.io/islamic-finance-sudan.html#portfolio-lab",
         "ar": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html#portfolio-lab",
         "method": "Conditional direct and simultaneous algebraic responses from printed Table 3; not a causal or predictive model"
-      }
+      },
+      "visual": "https://okbabde-netizen.github.io/islamic-finance-sudan-graphical-abstract.svg"
     },
     {
       "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
