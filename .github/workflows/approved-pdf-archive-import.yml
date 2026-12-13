@@ -1,0 +1,40 @@
+name: Approved PDF archive import
+on:
+  push:
+    branches:
+      - feature/unified-article-access-20261213
+    paths:
+      - '.github/workflows/approved-pdf-archive-import.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/unified-article-access-20261213
+      - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - run: python3 .github/scripts/import_open_pdfs.py
+      - name: Commit verified PDFs only to the feature branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research-pdf-archive.json
+          if [ -d pdf/articles ]; then git add pdf/articles; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Archive validated open-licence article PDFs"
+          git push origin HEAD:feature/unified-article-access-20261213
+      - name: Verify responsive article access in Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium --with-deps
+          python3 -m http.server 8765 > /tmp/article-access-server.log 2>&1 &
+          node .github/scripts/article_access_qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: article-access-visual-qa
+          path: article-access-qa/
+          if-no-files-found: ignore

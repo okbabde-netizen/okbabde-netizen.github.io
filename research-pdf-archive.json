@@ -1,0 +1,105 @@
+{
+  "files": {
+    "corruption-economic-growth": {
+      "bytes": 647307,
+      "doi": "10.61093/bel.8(2).49-62.2024",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/corruption-economic-growth.pdf",
+      "resolvedSource": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "sha256": "2ff74379df122f7617bb6b161e377872b889e526e22257a0031cc3aa6b765040",
+      "source": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "version": "Publisher PDF, unmodified"
+    },
+    "covid-financial-markets": {
+      "bytes": 648131,
+      "doi": "10.61093/fmir.8(2).37-49.2024",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/covid-financial-markets.pdf",
+      "resolvedSource": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+      "sha256": "c217dd182de69542222e9f0b812cddfe8949fa341976f98c50bcf21a536ac66d",
+      "source": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+      "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
+      "version": "Publisher PDF, unmodified"
+    },
+    "environmental-kuznets-industrialized-countries": {
+      "bytes": 862521,
+      "doi": "10.32479/ijefi.12771",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/environmental-kuznets-industrialized-countries.pdf",
+      "resolvedSource": "https://www.econjournals.com/index.php/ijefi/article/download/12771/6698",
+      "sha256": "a6249d631224d2f43ccbf4f9661258eccb593b2011377d28941e7e35fa6efb39",
+      "source": "https://www.econjournals.com/index.php/ijefi/article/download/12771/6698",
+      "title": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach",
+      "version": "Publisher PDF, unmodified"
+    },
+    "environmental-standards-innovation": {
+      "bytes": 414921,
+      "doi": "10.7250/eb-2026-0009",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/environmental-standards-innovation.pdf",
+      "resolvedSource": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
+      "sha256": "f8957ed70e0f907b1fa4672a37a1ab1df1362ca6424fed6c6b71a9fa92943d39",
+      "source": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
+      "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
+      "version": "Publisher PDF, unmodified"
+    },
+    "green-growth-arab-countries": {
+      "bytes": 766847,
+      "doi": "10.2991/978-94-6239-743-9_9",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "path": "pdf/articles/green-growth-arab-countries.pdf",
+      "resolvedSource": "https://www.atlantis-press.com/article/126026522.pdf",
+      "sha256": "f9ada496c5a2fc38ce61bfc12fd6b9fd77cb5c167d072ae38052b2dd05ff7848",
+      "source": "https://www.atlantis-press.com/article/126026522.pdf",
+      "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
+      "version": "Publisher PDF, unmodified"
+    },
+    "growth-acceleration": {
+      "bytes": 731640,
+      "doi": "10.61093/sec.8(1).208-218.2024",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/growth-acceleration.pdf",
+      "resolvedSource": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
+      "sha256": "1bbdc3ac7fe1ecc511884da5799538aa52f9be5d4f2f7d5f473c7c82f6a0bf63",
+      "source": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
+      "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
+      "version": "Publisher PDF, unmodified"
+    },
+    "innovation-renewable-energy-mmqr": {
+      "bytes": 713074,
+      "doi": "10.2991/978-94-6239-743-9_8",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "path": "pdf/articles/innovation-renewable-energy-mmqr.pdf",
+      "resolvedSource": "https://www.atlantis-press.com/article/126026525.pdf",
+      "sha256": "bfb4d4efa28235e8d62e8a4f69d095937b89b622c4e14d646dd0f071e952c3f0",
+      "source": "https://www.atlantis-press.com/article/126026525.pdf",
+      "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
+      "version": "Publisher PDF, unmodified"
+    },
+    "renewable-energy": {
+      "bytes": 854055,
+      "doi": "10.2478/ceej-2024-0017",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/renewable-energy.pdf",
+      "resolvedSource": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
+      "sha256": "fff67676bc1ad21d2fe5e6aa95d6dc71a00a84a3e92d64850148c382c4651204",
+      "source": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
+      "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "version": "Publisher PDF, unmodified"
+    },
+    "trade-facilitation-human-development": {
+      "bytes": 438252,
+      "doi": "10.2478/zireb-2024-0023",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "path": "pdf/articles/trade-facilitation-human-development.pdf",
+      "resolvedSource": "https://hrcak.srce.hr/en/file/467345",
+      "sha256": "8be916ad0307cde7e48c565625f0c8a873cf2aebbd900a199d1d81b1a5351e99",
+      "source": "https://hrcak.srce.hr/en/file/467345",
+      "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
+      "version": "Publisher PDF, unmodified"
+    }
+  },
+  "policy": "Only unmodified, lawfully redistributable full-text PDFs; each entry records source, licence and SHA-256. No inaccessible or unverified files are advertised.",
+  "schemaVersion": 1
+}

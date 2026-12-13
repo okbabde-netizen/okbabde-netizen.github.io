@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "environmental-standards-innovation",
+    "source": "https://eb-journals.rtu.lv/eb/article/download/eb-2026-0009/247",
+    "doi": "10.7250/eb-2026-0009",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries"
+  },
+  {
+    "slug": "innovation-renewable-energy-mmqr",
+    "source": "https://www.atlantis-press.com/article/126026525.pdf",
+    "doi": "10.2991/978-94-6239-743-9_8",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "title": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression"
+  },
+  {
+    "slug": "green-growth-arab-countries",
+    "source": "https://www.atlantis-press.com/article/126026522.pdf",
+    "doi": "10.2991/978-94-6239-743-9_9",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "title": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm"
+  },
+  {
+    "slug": "trade-facilitation-human-development",
+    "source": "https://hrcak.srce.hr/en/file/467345",
+    "doi": "10.2478/zireb-2024-0023",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?"
+  },
+  {
+    "slug": "renewable-energy",
+    "source": "https://www.econstor.eu/bitstream/10419/324614/1/1928980961.pdf",
+    "doi": "10.2478/ceej-2024-0017",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression"
+  },
+  {
+    "slug": "growth-acceleration",
+    "source": "https://armgpublishing.com/wp-content/uploads/2024/04/SEC_1_2024_14.pdf",
+    "doi": "10.61093/sec.8(1).208-218.2024",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models"
+  },
+  {
+    "slug": "environmental-kuznets-industrialized-countries",
+    "source": "https://www.econjournals.com/index.php/ijefi/article/download/12771/6698",
+    "doi": "10.32479/ijefi.12771",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach"
+  },
+  {
+    "slug": "covid-financial-markets",
+    "source": "https://armgpublishing.com/wp-content/uploads/2024/07/FMIR_2_2024_3.pdf",
+    "doi": "10.61093/fmir.8(2).37-49.2024",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks"
+  },
+  {
+    "slug": "corruption-economic-growth",
+    "source": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+    "doi": "10.61093/bel.8(2).49-62.2024",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data"
+  }
+]

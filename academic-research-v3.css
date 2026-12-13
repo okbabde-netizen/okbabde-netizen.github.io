@@ -154,3 +154,26 @@ html[lang="ar"] .research-page .article-body p{hyphens:none}
 .research-page .article-body p:is(.chart-note,.caption,.meta,.links,.key-card,.gvc-formula),.research-page .article-body figcaption,.research-page .article-body p[role="status"],.research-page .article-body p[id="portfolio-shares"]{text-align:start;text-align-last:auto}
 .research-page .article-body svg text{font-family:inherit}
 @media print{.research-page .article-body p,.research-page .study-columns section p{text-align:justify;text-align-last:start}}
+
+/* Unified article access — one bilingual masthead for the research library */
+.research-page .article-access{display:grid;gap:.65rem;margin-block:.85rem 1.15rem;padding:.85rem 1rem;border:1px solid #d2e0e2;border-radius:10px;background:#f6faf9;text-align:start;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
+.research-page .article-access .access-identifier{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;min-width:0}
+.research-page .article-access .access-label{font:650 .75rem/1.5 system-ui,sans-serif;color:#526975;letter-spacing:.025em}
+html[lang="ar"] .research-page .article-access .access-label{font-family:inherit;font-size:.95rem}
+.research-page .article-access .access-doi{display:inline-flex;align-items:center;gap:.5rem;max-width:100%;box-sizing:border-box;padding:.45rem .68rem;border-radius:6px;background:#234b55;border:1px solid #234b55;color:#fff;text-decoration:none;font:600 .82rem/1.5 system-ui,sans-serif;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.research-page .article-access .access-doi bdi{min-width:0;overflow-wrap:anywhere}
+.research-page .article-access .access-doi strong{font-size:.7rem;letter-spacing:.065em;border-inline-end:1px solid #8bafb4;padding-inline-end:.5rem}
+.research-page .article-access .access-doi:hover{background:#193b44;color:#fff;text-decoration:underline}
+.research-page .article-access .access-actions{display:flex;flex-wrap:wrap;align-items:stretch;gap:.48rem;min-width:0}
+.research-page .article-access .access-link,.research-page .article-access .access-unavailable{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:42px;padding:.42rem .68rem;max-width:100%;box-sizing:border-box;border:1px solid #b6d0d2;border-radius:7px;background:#fff;color:#14515a;font-size:.85rem;line-height:1.45;font-weight:650;text-decoration:none;white-space:normal}
+.research-page .article-access .access-link[data-role="publisher-pdf"]{background:#176369;border-color:#176369;color:#fff}
+.research-page .article-access .access-link[data-role="publisher-pdf"]:hover{background:#104c52;color:#fff}
+.research-page .article-access .access-link:hover{background:#e6f2f1;border-color:#6fa2a5;text-decoration:underline;text-underline-offset:.18em}
+.research-page .article-access .access-link:focus-visible,.research-page .article-access .access-doi:focus-visible{outline:3px solid #166b72;outline-offset:3px}
+.research-page .article-access .access-unavailable{border-style:dashed;background:transparent;color:#526975;font-weight:500;font-size:.8rem;cursor:default}
+.research-page .article-access .access-icon{width:17px;height:17px;flex:none;display:inline-block;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.research-page .article-access .access-format{font:700 .66rem/1.4 system-ui,sans-serif;letter-spacing:.025em;direction:ltr;unicode-bidi:isolate}
+.research-page .article-access .access-note{margin:0;color:#526975;font-size:.79rem;line-height:1.55}
+html[lang="ar"] .research-page .article-access .access-link,html[lang="ar"] .research-page .article-access .access-unavailable{font-family:inherit;font-size:.96rem}
+@media(max-width:520px){.research-page .article-access{padding:.7rem;gap:.5rem}.research-page .article-access .access-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.research-page .article-access .access-link,.research-page .article-access .access-unavailable{justify-content:flex-start;min-width:0;min-height:44px;padding:.45rem .5rem;overflow-wrap:anywhere}.research-page .article-access .access-doi{font-size:.77rem}.research-page .article-access .access-format{font-size:.62rem}}
+@media print{.research-page .article-access{background:transparent;border:0;padding:0}.research-page .article-access .access-doi{color:#111;background:transparent;border:1px solid #777}.research-page .article-access .access-actions,.research-page .article-access .access-note{display:none}}
