@@ -18,13 +18,14 @@ def retrieve(entry):
             meta=subprocess.run(['pdfinfo',str(p)],capture_output=True,text=True,check=True,timeout=20).stdout
             if not re.search(r'^Pages:\s+[1-9]\d*',meta,re.M): raise ValueError('invalid page count')
             text=subprocess.run(['pdftotext','-f','1','-l','3',str(p),'-'],capture_output=True,text=True,check=True,timeout=25).stdout
-            compact=re.sub(r'\s+','',text).lower()
+            compact=re.sub(r'\s+','',text).lower().translate(str.maketrans({'–':'-','—':'-','−':'-'}))
             if entry['doi'].lower() not in compact: raise ValueError('DOI not confirmed in first pages')
         relative=f'pdf/articles/{slug}.pdf'
         target=root/relative; target.parent.mkdir(parents=True,exist_ok=True); target.write_bytes(data)
         return slug,dict(path=relative,source=entry['source'],resolvedSource=final,doi=entry['doi'],title=entry['title'],license=entry['license'],sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),version='Publisher PDF, unmodified'),None
     except Exception as e:
         return slug,None,str(e)
+entries=[e for e in entries if e['slug'] not in state['files']]
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
     for slug, record, error in pool.map(retrieve,entries):
         if record:
