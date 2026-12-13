@@ -1,6 +1,6 @@
 {
   "version": "1.11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-13",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -1378,6 +1378,80 @@
         "abdellah-ayachi",
         "okba-abdelaoui"
       ]
+    },
+    {
+      "title": "Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan",
+      "titleAr": "نمذجة أثر التمويل الإسلامي على متغيرات الاقتصاد الكلي في السودان",
+      "authors": [
+        "Okba Abdelaoui",
+        "Faouzi Mehirig",
+        "Issam Djouadi"
+      ],
+      "publishedAuthorNames": [
+        "Okba Abdellaoui",
+        "Faouzi Mehirig",
+        "Isam Djoudi"
+      ],
+      "authorRefs": [
+        "okba-abdelaoui",
+        "faouzi-mehirig",
+        "issam-djouadi"
+      ],
+      "citation": "Abdelaoui, O., Mhiregue, F., & Jaouadi, I. (2020). Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan. International Arabic Journal of Islamic Finance, 11(1), 124–167.",
+      "doi": "10.55188/ijifarabic.v11i1.255",
+      "publicationType": "journalArticle",
+      "publicationDate": "2020-06-29",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Author-supplied publisher record; June 2020 printed edition",
+      "libraryType": "journal-article",
+      "librarySortDate": "2020-06-29",
+      "official": "https://doi.org/10.55188/ijifarabic.v11i1.255",
+      "publisher": "https://journal.inceif.edu.my/index.php/ijif-arabic/article/view/255",
+      "fullText": "https://journal.inceif.edu.my/index.php/ijif-arabic/article/view/255/223",
+      "brief": "https://okbabde-netizen.github.io/islamic-finance-sudan.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html",
+      "methods": [
+        "Three-stage least squares (3SLS)",
+        "Simultaneous equations"
+      ],
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/islamic-finance-sudan-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/islamic-finance-sudan-evidence.csv",
+        "source": "Table 3, printed pp. 152–153",
+        "records": 67,
+        "recordArray": "records"
+      },
+      "sample": {
+        "countries": 1,
+        "period": [
+          2000,
+          2014
+        ],
+        "calendarYears": 15
+      },
+      "interpretation": "Seven simultaneous equations for Sudan, 2000–2014, estimated by 3SLS; 67 published coefficients and a conditional direct-effect calculator, not a forecast.",
+      "feedSummary": "Seven simultaneous equations for Sudan, 2000–2014, estimated by 3SLS; 67 published coefficients and a conditional direct-effect calculator, not a forecast.",
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/islamic-finance-sudan.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://okbabde-netizen.github.io/assets/editorial/islamic-finance-sudan.svg",
+        "width": 640,
+        "height": 336,
+        "mimeType": "image/svg+xml",
+        "purpose": "Original conceptual vector illustration, not study data",
+        "alt": {
+          "en": "Conceptual illustration of Islamic finance and economic activity",
+          "ar": "رسم مفاهيمي للتمويل الإسلامي والنشاط الاقتصادي"
+        },
+        "webImage": {
+          "url": "https://okbabde-netizen.github.io/assets/editorial/islamic-finance-sudan.svg",
+          "width": 640,
+          "height": 336,
+          "mimeType": "image/svg+xml"
+        }
+      }
     },
     {
       "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",

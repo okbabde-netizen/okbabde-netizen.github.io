@@ -1,0 +1,740 @@
+{
+  "doi": "10.55188/ijifarabic.v11i1.255",
+  "period": "2000–2014",
+  "method": "3SLS",
+  "source": "Table 3, pp. 152–153, supplied June 2020 print edition",
+  "notes": "Printed stars only; no exact p-values or standard errors; model-unit ambiguity for Shahama. GFC follows Table 3, GCF in Table 1. Coefficients not independently re-estimated.",
+  "records": [
+    {
+      "equation": "GDP",
+      "regressor": "Cm",
+      "coefficient_display": "0.263",
+      "coefficient": 0.263,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "Cm",
+      "coefficient_display": "-1.73e-09",
+      "coefficient": -1.73e-9,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "GFC",
+      "coefficient_display": "0.313",
+      "coefficient": 0.313,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "GFC",
+      "coefficient_display": "-3.52e-11",
+      "coefficient": -3.52e-11,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "MORABHA",
+      "coefficient_display": "-54.218",
+      "coefficient": -54.218,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "MORABHA",
+      "coefficient_display": "119.320",
+      "coefficient": 119.32,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "MORABHA",
+      "coefficient_display": "1.21e-06",
+      "coefficient": 0.00000121,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "MORABHA",
+      "coefficient_display": "9.93e-08",
+      "coefficient": 9.93e-8,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "MORABHA",
+      "coefficient_display": "0.0009",
+      "coefficient": 0.0009,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "MORABHA",
+      "coefficient_display": "493.396",
+      "coefficient": 493.396,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "MORABHA",
+      "coefficient_display": "1.000021",
+      "coefficient": 1.000021,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "-706.562",
+      "coefficient": -706.562,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "3171.813",
+      "coefficient": 3171.813,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "3.18e-06",
+      "coefficient": 0.00000318,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "-1.55e-07",
+      "coefficient": -1.55e-7,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "0.001",
+      "coefficient": 0.001,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "1259.984",
+      "coefficient": 1259.984,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "MOUCHARKA",
+      "coefficient_display": "0.0000588",
+      "coefficient": 0.0000588,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "2272.125",
+      "coefficient": 2272.125,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "-16773.5",
+      "coefficient": -16773.5,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "-0.0000326",
+      "coefficient": -0.0000326,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "-2.96e-07",
+      "coefficient": -2.96e-7,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "0.011",
+      "coefficient": 0.011,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "1326.184",
+      "coefficient": 1326.184,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "MOUDARABA",
+      "coefficient_display": "-0.0001034",
+      "coefficient": -0.0001034,
+      "printed_stars": 1,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "SALAM",
+      "coefficient_display": "1837.469",
+      "coefficient": 1837.469,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "SALAM",
+      "coefficient_display": "-4429.375",
+      "coefficient": -4429.375,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "SALAM",
+      "coefficient_display": "-4.94e-06",
+      "coefficient": -0.00000494,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "SALAM",
+      "coefficient_display": "7.26e-08",
+      "coefficient": 7.26e-8,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "SALAM",
+      "coefficient_display": "0.005",
+      "coefficient": 0.005,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "SALAM",
+      "coefficient_display": "-4596.875",
+      "coefficient": -4596.875,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "SALAM",
+      "coefficient_display": "-0.0001233",
+      "coefficient": -0.0001233,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "OTHER",
+      "coefficient_display": "290.718",
+      "coefficient": 290.718,
+      "printed_stars": 1,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "OTHER",
+      "coefficient_display": "2689.332",
+      "coefficient": 2689.332,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "OTHER",
+      "coefficient_display": "5.25e-06",
+      "coefficient": 0.00000525,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "OTHER",
+      "coefficient_display": "9.20e-08",
+      "coefficient": 9.2e-8,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "OTHER",
+      "coefficient_display": "-0.002",
+      "coefficient": -0.002,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "OTHER",
+      "coefficient_display": "1022.281",
+      "coefficient": 1022.281,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "OTHER",
+      "coefficient_display": "0.0000147",
+      "coefficient": 0.0000147,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GDP",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "-674112",
+      "coefficient": -674112,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "5460224",
+      "coefficient": 5460224,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "0.0084249",
+      "coefficient": 0.0084249,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "-0.0000938",
+      "coefficient": -0.0000938,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "-1.669",
+      "coefficient": -1.669,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "-461607",
+      "coefficient": -461607,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "CHAHAMA",
+      "coefficient_display": "0.0742798",
+      "coefficient": 0.0742798,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "GNIPP",
+      "coefficient_display": "0.064",
+      "coefficient": 0.064,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "GNIPP",
+      "coefficient_display": "-7.46e-12",
+      "coefficient": -7.46e-12,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "GNIPP",
+      "coefficient_display": "2.48e-07",
+      "coefficient": 2.48e-7,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "GFC",
+      "regressor": "GNIPP",
+      "coefficient_display": "0.068",
+      "coefficient": 0.068,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "NX",
+      "regressor": "GNIPP",
+      "coefficient_display": "4.83e-09",
+      "coefficient": 4.83e-9,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "Cm",
+      "regressor": "INF",
+      "coefficient_display": "-5.94e+08",
+      "coefficient": -594000000,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "INF",
+      "coefficient_display": "-0.000618",
+      "coefficient": -0.000618,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "M2",
+      "regressor": "INF",
+      "coefficient_display": "1116.375",
+      "coefficient": 1116.375,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 152
+    },
+    {
+      "equation": "INF",
+      "regressor": "UNEM",
+      "coefficient_display": "-11.87012",
+      "coefficient": -11.87012,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "M2",
+      "regressor": "S",
+      "coefficient_display": "-549.562",
+      "coefficient": -549.562,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "GFC",
+      "regressor": "S",
+      "coefficient_display": "-2.36e+07",
+      "coefficient": -23600000,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "GFC",
+      "regressor": "M2",
+      "coefficient_display": "-58770",
+      "coefficient": -58770,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "NX",
+      "regressor": "M2",
+      "coefficient_display": "-0.0377",
+      "coefficient": -0.0377,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "NX",
+      "regressor": "EXR",
+      "coefficient_display": "262.75",
+      "coefficient": 262.75,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "GDP",
+      "regressor": "Cons",
+      "coefficient_display": "5.37e+09",
+      "coefficient": 5370000000,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "Cm",
+      "regressor": "Cons",
+      "coefficient_display": "3.25e+10",
+      "coefficient": 32500000000,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "INF",
+      "regressor": "Cons",
+      "coefficient_display": "226.9688",
+      "coefficient": 226.9688,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "Cons",
+      "coefficient_display": "14.37195",
+      "coefficient": 14.37195,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "M2",
+      "regressor": "Cons",
+      "coefficient_display": "-12119",
+      "coefficient": -12119,
+      "printed_stars": 3,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "GFC",
+      "regressor": "Cons",
+      "coefficient_display": "-1.04e+09",
+      "coefficient": -1040000000,
+      "printed_stars": 0,
+      "source_table": 3,
+      "printed_page": 153
+    },
+    {
+      "equation": "NX",
+      "regressor": "Cons",
+      "coefficient_display": "-898.75",
+      "coefficient": -898.75,
+      "printed_stars": 2,
+      "source_table": 3,
+      "printed_page": 153
+    }
+  ],
+  "fit": {
+    "GDP": [
+      0.9959,
+      15496.08
+    ],
+    "Cm": [
+      0.9976,
+      26709.29
+    ],
+    "INF": [
+      0.9711,
+      687.86
+    ],
+    "UNEM": [
+      0.9372,
+      73.87
+    ],
+    "M2": [
+      0.9978,
+      49843.74
+    ],
+    "GFC": [
+      0.9979,
+      26453.83
+    ],
+    "NX": [
+      0.9999,
+      8080000000000
+    ]
+  },
+  "variables": [
+    {
+      "symbol": "GDP",
+      "en": "Real GDP, constant local currency",
+      "ar": "الناتج المحلي الإجمالي الحقيقي بالعملة المحلية الثابتة",
+      "source": "World Bank"
+    },
+    {
+      "symbol": "Cm",
+      "en": "Household final consumption, current international dollars (PPP)",
+      "ar": "الاستهلاك النهائي للأسر بالدولار الدولي الجاري وفق تعادل القوة الشرائية",
+      "source": "World Bank ICP"
+    },
+    {
+      "symbol": "INF",
+      "en": "Consumer price inflation, annual %",
+      "ar": "التضخم السنوي وفق مؤشر أسعار المستهلك",
+      "source": "IMF IFS"
+    },
+    {
+      "symbol": "UNEM",
+      "en": "Unemployment, % of labour force",
+      "ar": "البطالة كنسبة من القوة العاملة",
+      "source": "World Bank"
+    },
+    {
+      "symbol": "M2",
+      "en": "Broad money relative to GDP",
+      "ar": "عرض النقود بالمفهوم الواسع نسبة إلى الناتج",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "GFC",
+      "en": "Gross capital formation, current USD (GCF in Table 1)",
+      "ar": "إجمالي تكوين رأس المال بالدولار الجاري (GCF في الجدول 1)",
+      "source": "World Bank"
+    },
+    {
+      "symbol": "NX",
+      "en": "Exports less imports, local currency",
+      "ar": "صافي صادرات السلع والخدمات بالعملة المحلية",
+      "source": "World Bank"
+    },
+    {
+      "symbol": "MORABHA",
+      "en": "Murabahah",
+      "ar": "المرابحة",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "MOUCHARKA",
+      "en": "Musharakah",
+      "ar": "المشاركة",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "MOUDARABA",
+      "en": "Mudarabah",
+      "ar": "المضاربة",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "SALAM",
+      "en": "Salam",
+      "ar": "السلم",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "OTHER",
+      "en": "Ijara, istisna and musaqat grouped",
+      "ar": "الإجارة والاستصناع والمساقاة مجتمعة",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "CHAHAMA",
+      "en": "Shahama government participation certificates; Table 1 mentions both value and log",
+      "ar": "شهادات المشاركة الحكومية شهامة؛ يرد في الجدول 1 وصف للقيمة واللوغاريتم",
+      "source": "CBOS"
+    },
+    {
+      "symbol": "GNIPP",
+      "en": "Gross national income, current international dollars (PPP)",
+      "ar": "إجمالي الدخل القومي بالدولار الدولي الجاري وفق تعادل القوة الشرائية",
+      "source": "World Bank"
+    },
+    {
+      "symbol": "S",
+      "en": "Gross saving",
+      "ar": "إجمالي الادخار",
+      "source": "World Bank/OECD"
+    },
+    {
+      "symbol": "EXR",
+      "en": "Sudanese pounds per US dollar",
+      "ar": "عدد الجنيهات السودانية لكل دولار أمريكي",
+      "source": "CBOS"
+    }
+  ]
+}
