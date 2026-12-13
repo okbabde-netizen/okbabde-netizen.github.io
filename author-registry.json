@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-13",
   "policy": {
     "canonical": "Use stable author IDs and canonical names in visible bylines and normalized citations. Preserve publisher spellings separately as source metadata when different.",
     "matching": "Resolve exact canonical name, Arabic name, or explicitly recorded alias; never fuzzy-match distinct people.",
@@ -262,6 +262,19 @@
       "aliases": [],
       "orcid": null,
       "identifierSource": "Not supplied; do not infer"
+    },
+    {
+      "id": "faouzi-mehirig",
+      "name": {
+        "en": "Faouzi Mehirig",
+        "ar": "فوزي محيريق"
+      },
+      "aliases": [
+        "Fawzi Mhiregue",
+        "Faouzi Mhiregue"
+      ],
+      "orcid": "https://orcid.org/0000-0002-7421-0401",
+      "identifierSource": "Owner supplied, 2026-12-13"
     }
   ]
 }
