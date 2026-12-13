@@ -177,3 +177,20 @@ html[lang="ar"] .research-page .article-access .access-label{font-family:inherit
 html[lang="ar"] .research-page .article-access .access-link,html[lang="ar"] .research-page .article-access .access-unavailable{font-family:inherit;font-size:.96rem}
 @media(max-width:520px){.research-page .article-access{padding:.7rem;gap:.5rem}.research-page .article-access .access-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.research-page .article-access .access-link,.research-page .article-access .access-unavailable{justify-content:flex-start;min-width:0;min-height:44px;padding:.45rem .5rem;overflow-wrap:anywhere}.research-page .article-access .access-doi{font-size:.77rem}.research-page .article-access .access-format{font-size:.62rem}}
 @media print{.research-page .article-access{background:transparent;border:0;padding:0}.research-page .article-access .access-doi{color:#111;background:transparent;border:1px solid #777}.research-page .article-access .access-actions,.research-page .article-access .access-note{display:none}}
+
+/* DOI chip — static bilingual masthead, integrated copy button */
+.research-page .article-access .access-identifier{gap:.45rem;align-items:center}
+.research-page .article-access .doi-chip{display:inline-flex;align-items:stretch;max-inline-size:100%;min-inline-size:0;border-radius:999px;background:#234b55;border:1px solid #234b55;box-sizing:border-box;direction:ltr;unicode-bidi:isolate;vertical-align:middle}
+.research-page .article-access .doi-chip .access-doi{display:flex;flex:1 1 auto;align-items:center;min-width:0;min-height:42px;max-width:100%;padding:.42rem .7rem;gap:.55rem;border:0;border-radius:999px 0 0 999px;background:#234b55;color:#fff;font:600 .86rem/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none!important;box-shadow:none;text-align:left}
+.research-page .article-access .doi-chip .access-doi strong{flex:none;border:0;padding:.2rem .46rem;border-radius:999px;background:#ffffff20;color:#fff;font-size:.7rem;letter-spacing:.065em;line-height:1.3}
+.research-page .article-access .doi-chip-value{display:block;min-width:0;overflow-wrap:anywhere;word-break:normal;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;color:#fff}
+.research-page .article-access .doi-chip .access-doi:hover{background:#193b44;text-decoration:underline!important;text-underline-offset:.18em}
+.research-page .article-access .doi-chip-copy{flex:0 0 44px;display:inline-flex;align-items:center;justify-content:center;align-self:stretch;min-width:44px;min-height:42px;margin:0;padding:0 .55rem;border:0;border-inline-start:1px solid #ffffff38;border-radius:0 999px 999px 0;background:transparent;color:#fff;cursor:pointer;font:inherit;box-shadow:none}
+.research-page .article-access .doi-chip-copy[hidden]{display:none!important}
+.research-page .article-access .doi-chip-copy:hover,.research-page .article-access .doi-chip-copy.is-copied{background:#ffffff20;color:#fff}
+.research-page .article-access .doi-chip-copy:focus-visible,.research-page .article-access .doi-chip .access-doi:focus-visible{outline:3px solid #176369;outline-offset:3px;position:relative;z-index:1}
+.research-page .article-access .doi-copy-status{color:#14515a;font-size:.8rem;line-height:1.5;min-width:0}
+.research-page .article-access .doi-copy-status:empty{display:none}
+.research-page .article-access a::before,.research-page .article-access a::after,.research-page .article-access button::before,.research-page .article-access button::after{content:none!important;display:none!important}
+@media(max-width:520px){.research-page .article-access .doi-chip .access-doi{font-size:.76rem;gap:.35rem;padding:.45rem .5rem;min-height:44px}.research-page .article-access .doi-chip-copy{min-height:44px}}
+@media print{.research-page .article-access .doi-chip{background:none;border:1px solid #777}.research-page .article-access .doi-chip .access-doi,.research-page .article-access .doi-chip .access-doi strong,.research-page .article-access .doi-chip-value{background:none;color:#111}.research-page .article-access .doi-chip-copy,.research-page .article-access .doi-copy-status{display:none!important}}
