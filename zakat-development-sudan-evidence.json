@@ -1,0 +1,749 @@
+{
+  "source": "Tables 7–10, printed pp. 47, 49, 52–53, 55",
+  "period": [
+    1996,
+    2016
+  ],
+  "notes": "Printed p=0.0000 is rounded. Four-variable VAR(4) reported; only three coefficient equations printed. Not a replicated model. Table 4 reports 24–25 observations, incompatible with the declared annual 1996–2016 window without clarification.",
+  "bounds": {
+    "F": 14.09924,
+    "lower": 3.272,
+    "upper": 4.306,
+    "level": 0.05,
+    "table": 6,
+    "page": 46
+  },
+  "lag": {
+    "k": 3,
+    "dmax": 1,
+    "estimated": 4,
+    "table": 5,
+    "page": 45
+  },
+  "wald": [
+    {
+      "equation": "DINF",
+      "excluded": "LZAKAT",
+      "chi2": 27.96608,
+      "df": 3,
+      "p_display": "0.0000",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DINF",
+      "excluded": "DLC",
+      "chi2": 11.90158,
+      "df": 3,
+      "p_display": "0.0077",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DINF",
+      "excluded": "UNEM",
+      "chi2": 2.822666,
+      "df": 3,
+      "p_display": "0.4198",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DINF",
+      "excluded": "All",
+      "chi2": 144.725,
+      "df": 9,
+      "p_display": "0.0000",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DLC",
+      "excluded": "DINF",
+      "chi2": 7.211835,
+      "df": 3,
+      "p_display": "0.0654",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DLC",
+      "excluded": "LZAKAT",
+      "chi2": 17.8261,
+      "df": 3,
+      "p_display": "0.0005",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DLC",
+      "excluded": "UNEM",
+      "chi2": 24.64844,
+      "df": 3,
+      "p_display": "0.0000",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "DLC",
+      "excluded": "All",
+      "chi2": 127.2095,
+      "df": 9,
+      "p_display": "0.0000",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "LZAKAT",
+      "excluded": "DINF",
+      "chi2": 5.959823,
+      "df": 3,
+      "p_display": "0.1136",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "LZAKAT",
+      "excluded": "DLC",
+      "chi2": 0.22571,
+      "df": 3,
+      "p_display": "0.9733",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "LZAKAT",
+      "excluded": "UNEM",
+      "chi2": 1.488319,
+      "df": 3,
+      "p_display": "0.6850",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "LZAKAT",
+      "excluded": "All",
+      "chi2": 46.92599,
+      "df": 9,
+      "p_display": "0.0000",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "UNEM",
+      "excluded": "DINF",
+      "chi2": 10.53711,
+      "df": 3,
+      "p_display": "0.0145",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "UNEM",
+      "excluded": "LZAKAT",
+      "chi2": 10.38322,
+      "df": 3,
+      "p_display": "0.0156",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "UNEM",
+      "excluded": "DLC",
+      "chi2": 5.490862,
+      "df": 3,
+      "p_display": "0.1392",
+      "table": 7,
+      "page": 47
+    },
+    {
+      "equation": "UNEM",
+      "excluded": "All",
+      "chi2": 14.39227,
+      "df": 9,
+      "p_display": "0.1090",
+      "table": 7,
+      "page": 47
+    }
+  ],
+  "records": [
+    {
+      "equation": "DINF",
+      "regressor": "DINF",
+      "lag": 1,
+      "coefficient": -1.471407,
+      "se": 0.330157,
+      "t": -4.456689,
+      "p": 0.0002,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DINF",
+      "lag": 2,
+      "coefficient": -0.936604,
+      "se": 0.393135,
+      "t": -2.382395,
+      "p": 0.0272,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DINF",
+      "lag": 3,
+      "coefficient": -0.016619,
+      "se": 0.306854,
+      "t": -0.054159,
+      "p": 0.9573,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "LZAKAT",
+      "lag": 1,
+      "coefficient": 113.95,
+      "se": 57.50166,
+      "t": 1.981682,
+      "p": 0.0614,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "LZAKAT",
+      "lag": 2,
+      "coefficient": -252.6175,
+      "se": 105.2604,
+      "t": -2.399928,
+      "p": 0.0263,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "LZAKAT",
+      "lag": 3,
+      "coefficient": 64.12471,
+      "se": 91.09055,
+      "t": 0.703967,
+      "p": 0.4896,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DLC",
+      "lag": 1,
+      "coefficient": 38.72776,
+      "se": 52.48928,
+      "t": 0.737822,
+      "p": 0.4692,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DLC",
+      "lag": 2,
+      "coefficient": 102.0395,
+      "se": 38.68611,
+      "t": 2.637627,
+      "p": 0.0158,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DLC",
+      "lag": 3,
+      "coefficient": 56.86831,
+      "se": 35.51739,
+      "t": 1.60114,
+      "p": 0.125,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "UNEM",
+      "lag": 1,
+      "coefficient": -38.44035,
+      "se": 26.80384,
+      "t": -1.434136,
+      "p": 0.167,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "UNEM",
+      "lag": 2,
+      "coefficient": 24.01659,
+      "se": 22.0648,
+      "t": 1.088457,
+      "p": 0.2893,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "UNEM",
+      "lag": 3,
+      "coefficient": 2.973295,
+      "se": 13.94657,
+      "t": 0.213192,
+      "p": 0.8333,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "C",
+      "lag": 0,
+      "coefficient": 712.8072,
+      "se": 298.5127,
+      "t": 2.387862,
+      "p": 0.0269,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DINF",
+      "lag": 4,
+      "coefficient": -0.383696,
+      "se": 0.1674,
+      "t": -2.292092,
+      "p": 0.0329,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "LZAKAT",
+      "lag": 4,
+      "coefficient": 64.0647,
+      "se": 39.29116,
+      "t": 1.630512,
+      "p": 0.1186,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "DLC",
+      "lag": 4,
+      "coefficient": -69.45906,
+      "se": 42.45406,
+      "t": -1.636099,
+      "p": 0.1175,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DINF",
+      "regressor": "UNEM",
+      "lag": 4,
+      "coefficient": -31.84468,
+      "se": 14.26787,
+      "t": -2.231916,
+      "p": 0.0372,
+      "table": 8,
+      "page": 49
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DINF",
+      "lag": 1,
+      "coefficient": 0.001047,
+      "se": 0.001914,
+      "t": 0.547204,
+      "p": 0.5903,
+      "table": 9,
+      "page": 52
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DINF",
+      "lag": 2,
+      "coefficient": 0.00527,
+      "se": 0.002279,
+      "t": 2.312082,
+      "p": 0.0315,
+      "table": 9,
+      "page": 52
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DINF",
+      "lag": 3,
+      "coefficient": 0.003047,
+      "se": 0.001779,
+      "t": 1.712626,
+      "p": 0.1022,
+      "table": 9,
+      "page": 52
+    },
+    {
+      "equation": "DLC",
+      "regressor": "LZAKAT",
+      "lag": 1,
+      "coefficient": -0.335438,
+      "se": 0.304319,
+      "t": -1.102257,
+      "p": 0.2834,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "LZAKAT",
+      "lag": 2,
+      "coefficient": 0.190987,
+      "se": 0.224292,
+      "t": 0.851511,
+      "p": 0.4046,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "LZAKAT",
+      "lag": 3,
+      "coefficient": -0.137158,
+      "se": 0.20592,
+      "t": -0.666072,
+      "p": 0.513,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DLC",
+      "lag": 1,
+      "coefficient": 0.205924,
+      "se": 0.333379,
+      "t": 0.617687,
+      "p": 0.5438,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DLC",
+      "lag": 2,
+      "coefficient": -0.782617,
+      "se": 0.610272,
+      "t": -1.282407,
+      "p": 0.2144,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DLC",
+      "lag": 3,
+      "coefficient": 1.495061,
+      "se": 0.528119,
+      "t": 2.830918,
+      "p": 0.0103,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "UNEM",
+      "lag": 1,
+      "coefficient": -0.345688,
+      "se": 0.155402,
+      "t": -2.22448,
+      "p": 0.0378,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "UNEM",
+      "lag": 2,
+      "coefficient": 0.446882,
+      "se": 0.127926,
+      "t": 3.493292,
+      "p": 0.0023,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "UNEM",
+      "lag": 3,
+      "coefficient": -0.1613,
+      "se": 0.080858,
+      "t": -1.99484,
+      "p": 0.0599,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "C",
+      "lag": 0,
+      "coefficient": -5.408988,
+      "se": 1.730697,
+      "t": -3.125323,
+      "p": 0.0053,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DINF",
+      "lag": 4,
+      "coefficient": -0.000576,
+      "se": 0.000971,
+      "t": -0.592987,
+      "p": 0.5598,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "LZAKAT",
+      "lag": 4,
+      "coefficient": -0.803953,
+      "se": 0.2278,
+      "t": -3.529212,
+      "p": 0.0021,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "DLC",
+      "lag": 4,
+      "coefficient": 0.286844,
+      "se": 0.246137,
+      "t": 1.16538,
+      "p": 0.2576,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "DLC",
+      "regressor": "UNEM",
+      "lag": 4,
+      "coefficient": 0.355465,
+      "se": 0.082721,
+      "t": 4.297134,
+      "p": 0.0004,
+      "table": 9,
+      "page": 53
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DINF",
+      "lag": 1,
+      "coefficient": 0.020414,
+      "se": 0.006366,
+      "t": 3.206641,
+      "p": 0.0044,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DINF",
+      "lag": 2,
+      "coefficient": 0.004117,
+      "se": 0.00758,
+      "t": 0.54306,
+      "p": 0.5931,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DINF",
+      "lag": 3,
+      "coefficient": -0.010885,
+      "se": 0.005917,
+      "t": -1.839664,
+      "p": 0.0807,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "LZAKAT",
+      "lag": 1,
+      "coefficient": 1.81425,
+      "se": 1.012106,
+      "t": 1.792549,
+      "p": 0.0882,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "LZAKAT",
+      "lag": 2,
+      "coefficient": -0.949028,
+      "se": 0.745951,
+      "t": -1.272239,
+      "p": 0.2179,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "LZAKAT",
+      "lag": 3,
+      "coefficient": -0.998482,
+      "se": 0.684851,
+      "t": -1.457954,
+      "p": 0.1604,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DLC",
+      "lag": 1,
+      "coefficient": -1.851163,
+      "se": 1.108755,
+      "t": -1.669587,
+      "p": 0.1106,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DLC",
+      "lag": 2,
+      "coefficient": 5.073206,
+      "se": 2.029647,
+      "t": 2.499551,
+      "p": 0.0213,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DLC",
+      "lag": 3,
+      "coefficient": -3.926393,
+      "se": 1.756421,
+      "t": -2.23545,
+      "p": 0.037,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "UNEM",
+      "lag": 1,
+      "coefficient": 1.386827,
+      "se": 0.516836,
+      "t": 2.683305,
+      "p": 0.0143,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "UNEM",
+      "lag": 2,
+      "coefficient": -0.676137,
+      "se": 0.425457,
+      "t": -1.589202,
+      "p": 0.1277,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "UNEM",
+      "lag": 3,
+      "coefficient": 0.239709,
+      "se": 0.26892,
+      "t": 0.891379,
+      "p": 0.3833,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "C",
+      "lag": 0,
+      "coefficient": 2.984581,
+      "se": 5.755965,
+      "t": 0.51852,
+      "p": 0.6098,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DINF",
+      "lag": 4,
+      "coefficient": 0.000863,
+      "se": 0.003228,
+      "t": 0.267473,
+      "p": 0.7918,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "LZAKAT",
+      "lag": 4,
+      "coefficient": 0.668282,
+      "se": 0.757618,
+      "t": 0.882083,
+      "p": 0.3882,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "DLC",
+      "lag": 4,
+      "coefficient": 0.379024,
+      "se": 0.818605,
+      "t": 0.463012,
+      "p": 0.6484,
+      "table": 10,
+      "page": 55
+    },
+    {
+      "equation": "UNEM",
+      "regressor": "UNEM",
+      "lag": 4,
+      "coefficient": -0.156135,
+      "se": 0.275115,
+      "t": -0.567526,
+      "p": 0.5767,
+      "table": 10,
+      "page": 55
+    }
+  ],
+  "fit": {
+    "DINF": [
+      0.983785,
+      0.931898,
+      18.96017
+    ],
+    "DLC": [
+      0.977289,
+      0.904613,
+      13.44717
+    ],
+    "UNEM": [
+      0.980753,
+      0.919161,
+      15.92341
+    ]
+  }
+}

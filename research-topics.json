@@ -43,6 +43,7 @@
       "publications": [
         "corruption-economic-growth",
         "growth-acceleration",
+        "zakat-development-sudan",
         "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development",
@@ -85,6 +86,7 @@
         "renewable-energy",
         "growth-acceleration",
         "environmental-kuznets-industrialized-countries",
+        "zakat-development-sudan",
         "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development"
@@ -408,6 +410,28 @@
         "diagnostics": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-diagnostics.csv",
         "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv",
         "recordArray": "coefficients"
+      }
+    },
+    {
+      "id": "zakat-development-sudan",
+      "en": "zakat-development-sudan.html",
+      "ar": "zakat-development-sudan-ar.html",
+      "title": "Measuring the Impact of Zakat on Economic Development: The Case of Sudan, 1996–2016",
+      "titleAr": "قياس أثر الزكاة في تحقيق التنمية الاقتصادية: دراسة حالة السودان خلال الفترة 1996–2016",
+      "methods": [
+        "Toda–Yamamoto augmented VAR",
+        "Granger predictability",
+        "ARDL bounds test",
+        "Impulse response analysis"
+      ],
+      "official": "https://search.emarefa.net/detail/BIM-1241260",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/zakat-development-sudan-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/zakat-development-sudan-evidence.csv",
+        "wald": "https://okbabde-netizen.github.io/zakat-development-sudan-wald.csv",
+        "records": 51,
+        "recordArray": "records",
+        "source": "Tables 7–10, printed pp. 47, 49, 52–53, 55"
       }
     },
     {

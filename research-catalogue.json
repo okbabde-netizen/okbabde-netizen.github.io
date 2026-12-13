@@ -1380,6 +1380,100 @@
       ]
     },
     {
+      "title": "Measuring the Impact of Zakat on Economic Development: The Case of Sudan, 1996–2016",
+      "titleAr": "قياس أثر الزكاة في تحقيق التنمية الاقتصادية: دراسة حالة السودان خلال الفترة 1996–2016",
+      "authors": [
+        "Okba Abdelaoui",
+        "Lotfi Mekhzoumi",
+        "Faouzi Mehirig"
+      ],
+      "authorRefs": [
+        "okba-abdelaoui",
+        "lotfi-mekhzoumi",
+        "faouzi-mehirig"
+      ],
+      "citation": "Abdelaoui, O., Mekhzoumi, L., & Mehirig, F. (2020). Measuring the Impact of Zakat on Economic Development: The Case of Sudan, 1996–2016 [in Arabic]. Islamic Economic Studies, 26(1), 5–66.",
+      "publicationType": "journalArticle",
+      "publicationDate": "2020-06-30",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "e-Marefa record BIM-1241260; June 2020 printed issue",
+      "libraryType": "journal-article",
+      "librarySortDate": "2020-06-30",
+      "official": "https://search.emarefa.net/detail/BIM-1241260",
+      "publisher": "https://isdbinstitute.org/ar/ies-journal/",
+      "legacyIssuePdf": "http://iesjournal.org/arabic/Docs/48.pdf",
+      "brief": "https://okbabde-netizen.github.io/zakat-development-sudan.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html",
+      "methods": [
+        "Toda–Yamamoto augmented VAR",
+        "Granger predictability",
+        "ARDL bounds test",
+        "Impulse response analysis"
+      ],
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/zakat-development-sudan-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/zakat-development-sudan-evidence.csv",
+        "wald": "https://okbabde-netizen.github.io/zakat-development-sudan-wald.csv",
+        "records": 51,
+        "recordArray": "records",
+        "source": "Tables 7–10, printed pp. 47, 49, 52–53, 55"
+      },
+      "sample": {
+        "countries": 1,
+        "period": [
+          1996,
+          2016
+        ],
+        "calendarYears": 21,
+        "sampleNote": "Declared period; Table 4 observations require reconciliation."
+      },
+      "interpretation": "Zakat and economic development in Sudan: 51 published coefficients, 16 Wald test records and a conditional three-equation dynamic scenario explorer; not a replication of the four-variable impulse responses.",
+      "feedSummary": "Zakat and economic development in Sudan: 51 published coefficients, 16 Wald test records and a conditional three-equation dynamic scenario explorer; not a replication of the four-variable impulse responses.",
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/zakat-development-sudan.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Vegetable_Market_-_Khartoum_Bahri-Sudan.JPG",
+        "width": 4486,
+        "height": 3270,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual documentary photograph, not study data",
+        "alt": {
+          "en": "Vegetable market, Khartoum Bahri, 2012",
+          "ar": "سوق الخضار بالخرطوم بحري، 2012"
+        },
+        "credit": "عاصم الرشيد التوم / Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Market_-_Khartoum_Bahri-Sudan.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "webImage": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Vegetable_Market_-_Khartoum_Bahri-Sudan.JPG",
+          "width": 4486,
+          "height": 3270,
+          "mimeType": "image/jpeg"
+        },
+        "displayAspectRatio": "640:336"
+      },
+      "scenarioLab": {
+        "en": "https://okbabde-netizen.github.io/zakat-development-sudan.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html#explorers",
+        "method": "Equal-exposure receipt timing scenarios; finite-horizon conditional recursion and exact lagged contribution accounting; transformed and reconstructed units; conservative Holm correction across 12 individual Wald tests.",
+        "diagnostic": {
+          "conditionalCompanionDimension": 12,
+          "spectralRadius": 1.156181749033793,
+          "scope": "Three printed outcome equations with LZAKAT externally imposed; not original four-variable VAR",
+          "source": "Tables 8–10, pp. 49, 52–53, 55",
+          "status": "unstable at printed point estimates; no long-run inference"
+        },
+        "limitations": "Assumes natural logarithms; equal percentage-point-period exposure is not necessarily equal monetary receipts. No causal identification, confidence intervals, original IRF replication or actual allocation recommendation."
+      },
+      "publicationIdentifier": "https://search.emarefa.net/detail/BIM-1241260",
+      "fullText": "https://search.emarefa.net/detail/BIM-1241260",
+      "fullTextKind": "landingPage",
+      "fullTextNote": "Bibliographic access record; full text may require subscription. Publisher archive link retained separately.",
+      "visual": "https://okbabde-netizen.github.io/zakat-development-sudan-graphical-abstract.svg"
+    },
+    {
       "title": "Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan",
       "titleAr": "نمذجة أثر التمويل الإسلامي على متغيرات الاقتصاد الكلي في السودان",
       "authors": [
@@ -1463,7 +1557,8 @@
         "en": "https://okbabde-netizen.github.io/islamic-finance-sudan.html#portfolio-lab",
         "ar": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html#portfolio-lab",
         "method": "Conditional direct and simultaneous algebraic responses from printed Table 3; not a causal or predictive model"
-      }
+      },
+      "visual": "https://okbabde-netizen.github.io/islamic-finance-sudan-graphical-abstract.svg"
     },
     {
       "title": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
