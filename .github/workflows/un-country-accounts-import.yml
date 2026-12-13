@@ -25,3 +25,5 @@ jobs:
 # Check source labels.
 
 # Inspect workbook numeric cells.
+
+# Parse data worksheet instead of footnotes.
