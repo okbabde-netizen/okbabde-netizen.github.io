@@ -1,5 +1,16 @@
 {
   "files": {
+    "corruption-economic-growth": {
+      "bytes": 647307,
+      "doi": "10.61093/bel.8(2).49-62.2024",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "pdf/articles/corruption-economic-growth.pdf",
+      "resolvedSource": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "sha256": "2ff74379df122f7617bb6b161e377872b889e526e22257a0031cc3aa6b765040",
+      "source": "https://armgpublishing.com/wp-content/uploads/2024/07/BEL_8_2_2024_4.pdf",
+      "title": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "version": "Publisher PDF, unmodified"
+    },
     "covid-financial-markets": {
       "bytes": 648131,
       "doi": "10.61093/fmir.8(2).37-49.2024",
