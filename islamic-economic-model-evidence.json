@@ -1,0 +1,100 @@
+{
+  "type": "Theoretical model; no estimated coefficients or empirical dataset",
+  "source": "Uploaded conference manuscript, printed/PDF pages as indicated",
+  "doiSupplied": "10.5281/zenodo.25166315",
+  "doiVerified": false,
+  "equations": [
+    {
+      "equation": "C₀ = a + bqY",
+      "page": 6,
+      "en": "Consumption before redistribution",
+      "ar": "الاستهلاك قبل إعادة التوزيع"
+    },
+    {
+      "equation": "E = w + eqY",
+      "page": 7,
+      "en": "Voluntary social expenditure",
+      "ar": "الإنفاق في سبيل الله (الاجتماعي)"
+    },
+    {
+      "equation": "S₀ = qY − C₀ − E",
+      "page": 8,
+      "en": "Saving before redistribution",
+      "ar": "الادخار قبل إعادة التوزيع"
+    },
+    {
+      "equation": "R = zhY + zjS₀ + zKₙ",
+      "page": 10,
+      "en": "Stylized aggregate zakat receipts with common rate",
+      "ar": "حصيلة الزكاة وفق افتراض النسبة الموحدة"
+    },
+    {
+      "equation": "Cᵢ = C₀ + dR",
+      "page": 11,
+      "en": "Consumption after allocation",
+      "ar": "الاستهلاك بعد تخصيص الحصيلة"
+    },
+    {
+      "equation": "Iᵢ = I₀ − μ(r−z) + (1−d)R",
+      "page": 13,
+      "en": "Investment after allocation",
+      "ar": "الاستثمار بعد تخصيص الحصيلة"
+    },
+    {
+      "equation": "ADᵢ = Cᵢ + E + Iᵢ + G₀ + X₀ − M₀ − mY",
+      "page": 14,
+      "en": "Aggregate demand",
+      "ar": "الطلب الكلي"
+    },
+    {
+      "equation": "A = a+w+I₀+G₀+X₀−M₀+z[Kₙ−j(a+w)]",
+      "page": 15,
+      "en": "Autonomous demand (compact notation)",
+      "ar": "الطلب المستقل بصياغة مختصرة"
+    },
+    {
+      "equation": "L = q(b+e)−m+z[h+jq(1−b−e)]",
+      "page": 15,
+      "en": "Demand slope (compact notation)",
+      "ar": "ميل الطلب بصياغة مختصرة"
+    },
+    {
+      "equation": "Yᵢ* = A/(1−L); Kᵢ = 1/(1−L)",
+      "page": 15,
+      "en": "Goods equilibrium and multiplier at zero net return",
+      "ar": "توازن السلع والمضاعف عند عائد صاف صفري"
+    },
+    {
+      "equation": "Zg = ADᵢ(Yᵢ*) − ADₑ(Yᵢ*)",
+      "page": 17,
+      "en": "Vertical demand gap",
+      "ar": "الفجوة الرأسية للطلب"
+    },
+    {
+      "equation": "Mˢ = αY − g(r−z)",
+      "page": 20,
+      "en": "Money-market equilibrium",
+      "ar": "توازن سوق النقد"
+    },
+    {
+      "equation": "(1−L)Y = A−μ(r−z)",
+      "page": 21,
+      "en": "Goods-market equilibrium (IS)",
+      "ar": "توازن سوق السلع (IS)"
+    },
+    {
+      "equation": "Nᵈ = £ − (w/p)ⁿ; Nˢ = £″ + (w/p)ⁿ",
+      "page": 24,
+      "en": "Labour demand and supply",
+      "ar": "الطلب على العمل وعرضه"
+    }
+  ],
+  "extension": {
+    "joint": "Y=(gA+μMs)/(g(1−L)+μα)",
+    "attribution": "Four-factor Shapley decomposition of fixed-net-return equilibrium relative to z=e=w=0,q=1",
+    "inverse": "z=(Ytarget D0−A0)/(K−j(a+w)+Ytarget[h+jq(1−b−e)])",
+    "labour": "Production closure Y=prod*N illustrative; not estimated",
+    "q": "Theoretical sensitivity parameter; no measurement of divine blessing",
+    "assumptions": "Common hypothetical zakat parameter, not a religious rate calculator; nonnegative pre-allocation saving; |L|<1 for simple quantity adjustment; full gross allocation is a stylized model, not consolidated accounting"
+  }
+}
