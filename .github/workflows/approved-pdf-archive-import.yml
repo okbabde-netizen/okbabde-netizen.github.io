@@ -10,7 +10,7 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,5 +26,15 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Archive validated open-licence article PDFs"
           git push origin HEAD:feature/unified-article-access-20261213
-
-# Second approved import batch, 2026-12-13.
+      - name: Verify responsive article access in Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium --with-deps
+          python3 -m http.server 8765 > /tmp/article-access-server.log 2>&1 &
+          node .github/scripts/article_access_qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: article-access-visual-qa
+          path: article-access-qa/
+          if-no-files-found: ignore
