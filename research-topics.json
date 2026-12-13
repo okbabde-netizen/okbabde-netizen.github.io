@@ -43,6 +43,7 @@
       "publications": [
         "corruption-economic-growth",
         "growth-acceleration",
+        "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development",
         "trade-facilitation-human-development"
@@ -84,6 +85,7 @@
         "renewable-energy",
         "growth-acceleration",
         "environmental-kuznets-industrialized-countries",
+        "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development"
       ]
@@ -406,6 +408,25 @@
         "diagnostics": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-diagnostics.csv",
         "derivedTurningPoints": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-shape-check.csv",
         "recordArray": "coefficients"
+      }
+    },
+    {
+      "id": "islamic-finance-sudan",
+      "en": "islamic-finance-sudan.html",
+      "ar": "islamic-finance-sudan-ar.html",
+      "title": "Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan",
+      "titleAr": "نمذجة أثر التمويل الإسلامي على متغيرات الاقتصاد الكلي في السودان",
+      "methods": [
+        "Three-stage least squares (3SLS)",
+        "Simultaneous equations"
+      ],
+      "official": "https://doi.org/10.55188/ijifarabic.v11i1.255",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/islamic-finance-sudan-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/islamic-finance-sudan-evidence.csv",
+        "source": "Table 3, printed pp. 152–153",
+        "records": 67,
+        "recordArray": "records"
       }
     },
     {
