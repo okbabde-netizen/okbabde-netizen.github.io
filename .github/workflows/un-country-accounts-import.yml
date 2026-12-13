@@ -21,3 +21,5 @@ jobs:
           git add islamic-economic-model-country-data.json
           git commit -m "Import validated UN constant-price country accounts"
           git push origin HEAD:research/country-national-accounts-lab-20261214
+
+# Check source labels.
