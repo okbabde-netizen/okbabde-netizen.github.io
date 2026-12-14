@@ -2,28 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://okbabde-netizen.github.io/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/ar.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/publications.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/publications-ar.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/publications-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/publications.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/publications.html" />
@@ -44,14 +44,14 @@
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/research-topics.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/research-topics-ar.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/research-topics-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/research-topics.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/research-topics.html" />
@@ -349,6 +349,20 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/islamic-economic-model-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/islamic-economic-model.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/islamic-economic-model.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/zakat-policy-matrix.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/zakat-policy-matrix.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/zakat-policy-matrix.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/zakat-policy-matrix.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/zakat-policy-matrix.html" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/scholarly-guides.html</loc>
