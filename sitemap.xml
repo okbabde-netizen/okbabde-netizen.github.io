@@ -393,18 +393,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/diamond-open-access-ssci-2026.html" />
   </url>
   <url>
-    <loc>https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html" />
-  </url>
-  <url>
-    <loc>https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html" />
-  </url>
-  <url>
     <loc>https://okbabde-netizen.github.io/journal-explorer.html</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-explorer-ar.html" />
@@ -431,6 +419,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/journal-compare-ar.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/journal-compare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okbabde-netizen.github.io/journal-compare.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html" />
+  </url>
+  <url>
+    <loc>https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html" />
   </url>
   <url>
     <loc>https://okbabde-netizen.github.io/abdc-erih-explorer.html</loc>
