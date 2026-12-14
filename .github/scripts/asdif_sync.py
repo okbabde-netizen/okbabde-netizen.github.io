@@ -102,6 +102,12 @@ def inventory(root, pages):
         if name.startswith(".github/"):
             excluded.append((name, "CI fixture"))
             continue
+        # Shared interactive implementation; editorial landing pages are registered.
+        if name == "scopus-diamond-oa-2026-guide.html":
+            require({"scopus-diamond-oa-2026.html", "scopus-diamond-oa-2026-ar.html"} <= registered,
+                    "Missing registered Scopus guide landing pages")
+            excluded.append((name, "Shared interactive guide implementation; bilingual landing pages registered"))
+            continue
         if name == "404.html" or re.fullmatch(r"google[0-9a-f]+\.html", name):
             excluded.append((name, "technical page"))
             continue
