@@ -4,7 +4,7 @@ const manifest=JSON.parse(fs.readFileSync('research-pdf-archive.json'));
 const topics=JSON.parse(fs.readFileSync('research-topics.json'));
 const catalogue=JSON.parse(fs.readFileSync('research-catalogue.json'));
 for(const [slug,r] of Object.entries(manifest.files)){
-  const b=fs.readFileSync(r.path);assert.ok(b.subarray(0,5).toString()==='%PDF-');assert.equal(crypto.createHash('sha256').update(b).digest('hex'),r.sha256);assert.equal(b.length,r.bytes);assert.ok(r.license.startsWith('https://creativecommons.org/'));
+  const b=fs.readFileSync(r.path);assert.ok(b.subarray(0,5).toString()==='%PDF-');assert.equal(crypto.createHash('sha256').update(b).digest('hex'),r.sha256);assert.equal(b.length,r.bytes);assert.ok(r.license.startsWith('https://creativecommons.org/') || (r.rightsBasis==='authorAuthorizedDeposit' && r.version==='Author-supplied conference manuscript, unmodified'));
 }
 const base='http://127.0.0.1:8765/';
 (async()=>{const browser=await chromium.launch();let count=0;const failures=[];

@@ -1,6 +1,6 @@
 {
   "version": "1.11",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-14",
   "title": "Okba Abdelaoui – Academic Research & Publications",
   "homepage": "https://okbabde-netizen.github.io/",
   "arabicHomepage": "https://okbabde-netizen.github.io/ar.html",
@@ -1826,6 +1826,97 @@
         "units": "constant 2020 US dollars",
         "estimation": "Country-specific OLS with intercept in levels or consecutive first differences; reference-year calibration; hypothetical Islamic parameters not estimated",
         "limits": "Descriptive slopes only; no monetary or labour equation estimation or causal identification. Existing transfers may be embedded in national accounts."
+      }
+    },
+    {
+      "title": "Matrix of Zakat Policy Tools: A Separate Proposal on Economic Policy",
+      "titleAr": "مصفوفة أدوات السياسة الزكوية: مقترح مستقل ضمن السياسة الاقتصادية",
+      "authors": [
+        "Faouzi Mehirig",
+        "Okba Abdelaoui"
+      ],
+      "authorRefs": [
+        "faouzi-mehirig",
+        "okba-abdelaoui"
+      ],
+      "citation": "Mehirig, F., & Abdelaoui, O. (2013). Matrix of zakat policy tools: A separate proposal on economic policy. Conference manuscript, 9th ICIEF, Istanbul, 9–10 September 2013. https://doi.org/10.5281/zenodo.25210796",
+      "doi": "10.5281/zenodo.25210796",
+      "doiVerification": "Author-supplied; independent resolution unavailable",
+      "publicationType": "conferenceManuscript",
+      "publicationDate": "2013-09-09",
+      "publicationDatePrecision": "day",
+      "publicationDateBasis": "Conference date on manuscript and event record; distinct from deposit date",
+      "libraryType": "conference-paper",
+      "librarySortDate": "2013-09-09",
+      "official": "https://doi.org/10.5281/zenodo.25210796",
+      "publisher": "https://sesric.azurewebsites.net/event-detail.php?id=783",
+      "fullText": "https://okbabde-netizen.github.io/pdf/articles/zakat-policy-matrix.pdf",
+      "fullTextKind": "authorManuscriptPdf",
+      "fullTextNote": "Author-supplied original conference manuscript",
+      "brief": "https://okbabde-netizen.github.io/zakat-policy-matrix.html",
+      "arabicBrief": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html",
+      "visual": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg",
+      "methods": [
+        "Theoretical economic policy",
+        "Ordinal matrix",
+        "Pareto comparison (extension)",
+        "IS–LM comparative statics"
+      ],
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/zakat-policy-matrix-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/zakat-policy-matrix-evidence.csv",
+        "records": 196,
+        "recordArray": "records",
+        "source": "Tables 1 and 2 (pp. 18, 22), legend p. 17; original symbols preserved."
+      },
+      "interpretation": "Theoretical ordinal zakat-policy matrices for inflation and recession: 196 source cells, scope-aware Pareto comparison, weighted-rate calculator and conditional IS–LM scenarios.",
+      "feedSummary": "Theoretical ordinal zakat-policy matrices for inflation and recession: 196 source cells, scope-aware Pareto comparison, weighted-rate calculator and conditional IS–LM scenarios.",
+      "interactiveEvidence": {
+        "en": "https://okbabde-netizen.github.io/zakat-policy-matrix.html#explorers",
+        "ar": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html#explorers"
+      },
+      "editorialImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
+        "width": 2700,
+        "height": 1800,
+        "mimeType": "image/jpeg",
+        "purpose": "Contextual photograph of Istanbul market, January 2013; not conference documentation",
+        "alt": {
+          "en": "Grand Bazaar in Istanbul, January 2013",
+          "ar": "السوق الكبير في إسطنبول، يناير 2013"
+        },
+        "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_Grand_Bazaar,_Istanbul.jpg",
+        "credit": "Maksym Kozlenko / Wikimedia Commons",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "webImage": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
+          "width": 2700,
+          "height": 1800,
+          "mimeType": "image/jpeg"
+        },
+        "localFallback": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg"
+      },
+      "graphicalAbstract": {
+        "en": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg",
+        "ar": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg"
+      },
+      "conference": {
+        "name": "9th International Conference on Islamic Economics and Finance (ICIEF): Growth, Equity and Stability: An Islamic Perspective",
+        "nameAr": "المؤتمر الدولي التاسع للاقتصاد والتمويل الإسلامي: النمو والعدالة والاستقرار من منظور إسلامي",
+        "organizers": [
+          "Islamic Research and Training Institute (IRTI), Islamic Development Bank Group",
+          "Qatar Faculty of Islamic Studies (QFIS), Hamad Bin Khalifa University",
+          "Statistical, Economic and Social Research and Training Centre for Islamic Countries (SESRIC)",
+          "International Association for Islamic Economics (IAIE)"
+        ],
+        "startDate": "2013-09-09",
+        "endDate": "2013-09-10",
+        "url": "https://sesric.azurewebsites.net/event-detail.php?id=783"
+      },
+      "repository": {
+        "path": "pdf/articles/zakat-policy-matrix.pdf",
+        "sha256": "c898586484bd0180eed24cbec287c219fedb274cb32aa1bf53426d00d3c9dbb1",
+        "version": "Author-supplied conference manuscript, unmodified"
       }
     }
   ],

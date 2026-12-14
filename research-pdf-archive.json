@@ -98,6 +98,18 @@
       "source": "https://hrcak.srce.hr/en/file/467345",
       "title": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
       "version": "Publisher PDF, unmodified"
+    },
+    "zakat-policy-matrix": {
+      "path": "pdf/articles/zakat-policy-matrix.pdf",
+      "bytes": 2171858,
+      "sha256": "c898586484bd0180eed24cbec287c219fedb274cb32aa1bf53426d00d3c9dbb1",
+      "source": "Author-supplied original PDF",
+      "title": "Matrix of Zakat Policy Tools: A Separate Proposal on Economic Policy",
+      "doi": "10.5281/zenodo.25210796",
+      "license": "Author-authorized repository deposit; no public reuse licence asserted",
+      "rightsBasis": "authorAuthorizedDeposit",
+      "version": "Author-supplied conference manuscript, unmodified",
+      "pages": 29
     }
   },
   "policy": "Only unmodified, lawfully redistributable full-text PDFs; each entry records source, licence and SHA-256. No inaccessible or unverified files are advertised.",
