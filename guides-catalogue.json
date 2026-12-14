@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "section": {
     "ar": "الأدلة والموارد العلمية",
     "en": "Scholarly Guides & Resources",
@@ -52,6 +52,28 @@
         "release": 2026,
         "metricYear": 2025,
         "privacy": "Keep source workbooks in restricted storage outside public GitHub Pages; publish only separately authorized source-linked observations."
+      }
+    },
+    {
+      "id": "scopus-diamond-oa-2026",
+      "title": {
+        "ar": "دليل مجلات سكوبيس ذات الوصول المفتوح الماسي – 2026",
+        "en": "Scopus Diamond Open Access Journal Guide – 2026"
+      },
+      "authorRef": "okba-abdelaoui",
+      "series": {
+        "ar": "المعرفة بلا حواجز",
+        "en": "Knowledge Without Barriers"
+      },
+      "datePublished": "2026-12-14",
+      "en": "https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html",
+      "ar": "https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html",
+      "snapshot": "2026-12-13",
+      "edition": "1.1",
+      "publicScope": "Interactive directory of 2,072 audited journals across economics, business, accounting and social sciences. Fee and activity labels are snapshots from supplied lists. 131 records lack a fee-reference URL; 187 supplied fee references point to DOAJ records.",
+      "explorer": {
+        "ar": "https://okbabde-netizen.github.io/scopus-diamond-oa-2026-ar.html",
+        "en": "https://okbabde-netizen.github.io/scopus-diamond-oa-2026.html"
       }
     }
   ],
