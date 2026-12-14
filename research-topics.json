@@ -48,7 +48,8 @@
         "algerian-economy-ardl",
         "gvc-economic-development",
         "trade-facilitation-human-development",
-        "islamic-economic-model"
+        "islamic-economic-model",
+        "zakat-policy-matrix"
       ]
     },
     {
@@ -91,7 +92,8 @@
         "islamic-finance-sudan",
         "algerian-economy-ardl",
         "gvc-economic-development",
-        "islamic-economic-model"
+        "islamic-economic-model",
+        "zakat-policy-matrix"
       ]
     }
   ],
@@ -517,6 +519,27 @@
         "records": 14,
         "recordArray": "equations",
         "source": "Original theoretical conference manuscript, PDF pp. 6–24; source relationships and separately identified analytical extensions"
+      }
+    },
+    {
+      "id": "zakat-policy-matrix",
+      "en": "zakat-policy-matrix.html",
+      "ar": "zakat-policy-matrix-ar.html",
+      "title": "Matrix of Zakat Policy Tools: A Separate Proposal on Economic Policy",
+      "titleAr": "مصفوفة أدوات السياسة الزكوية: مقترح مستقل ضمن السياسة الاقتصادية",
+      "methods": [
+        "Theoretical economic policy",
+        "Ordinal matrix",
+        "Pareto comparison (extension)",
+        "IS–LM comparative statics"
+      ],
+      "official": "https://doi.org/10.5281/zenodo.25210796",
+      "evidence": {
+        "json": "https://okbabde-netizen.github.io/zakat-policy-matrix-evidence.json",
+        "csv": "https://okbabde-netizen.github.io/zakat-policy-matrix-evidence.csv",
+        "records": 196,
+        "recordArray": "records",
+        "source": "Tables 1 and 2 (pp. 18, 22), legend p. 17; original symbols preserved."
       }
     }
   ]
