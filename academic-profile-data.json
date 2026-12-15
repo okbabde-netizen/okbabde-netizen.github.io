@@ -1,0 +1,717 @@
+{
+  "version": "1.0",
+  "scope": "Selected professional record for the public academic profile; not the complete CV. Career, teaching and service records are reported in the supplied CV; external credential and current appointment verification are separate.",
+  "asOf": "2026-12-15",
+  "person": {
+    "name": {
+      "en": "Prof. Okba Abdelaoui",
+      "ar": "أ.د. عقبة عبداللاوي"
+    },
+    "role": {
+      "en": "Professor of Economics",
+      "ar": "أستاذ الاقتصاد"
+    },
+    "institution": {
+      "en": "University of El Oued, Algeria",
+      "ar": "جامعة الشهيد حمه لخضر – الوادي، الجزائر"
+    },
+    "orcid": "0000-0001-5367-4912",
+    "scopus": "59675411100",
+    "scholar": "tIKqOBYAAAAJ",
+    "wos": "ADW-0029-2022"
+  },
+  "career": [
+    {
+      "date": "2020-12-08",
+      "title": {
+        "en": "Full Professor (Management Sciences)",
+        "ar": "أستاذ التعليم العالي (علوم التسيير)"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2016-04-28 – 2020-12-07",
+      "title": {
+        "en": "Maître de conférences A (Algerian academic rank)",
+        "ar": "أستاذ محاضر أ"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2014-12-08 – 2016-04-27",
+      "title": {
+        "en": "Maître de conférences B (Algerian academic rank)",
+        "ar": "أستاذ محاضر ب"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2013-05-02 – 2014-12-07",
+      "title": {
+        "en": "Maître-assistant A (Algerian academic rank)",
+        "ar": "أستاذ مساعد أ"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2009-12-31 – 2013-05-01",
+      "title": {
+        "en": "Maître-assistant B (Algerian academic rank)",
+        "ar": "أستاذ مساعد ب"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2007-09 – 2009-12",
+      "title": {
+        "en": "Contract lecturer",
+        "ar": "أستاذ متعاقد"
+      },
+      "group": "career",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2016-04-28",
+      "title": {
+        "en": "Habilitation in Management Sciences — University of Ghardaïa",
+        "ar": "التأهيل الجامعي في علوم التسيير – جامعة غرداية"
+      },
+      "group": "education",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2014-11-26",
+      "title": {
+        "en": "Doctorat ès Sciences in International Trade — Kasdi Merbah University, Ouargla",
+        "ar": "دكتوراه علوم في التجارة الدولية – جامعة قاصدي مرباح ورقلة"
+      },
+      "group": "education",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2009-07-11",
+      "title": {
+        "en": "Magister in International Trade — Kasdi Merbah University, Ouargla",
+        "ar": "ماجستير في التجارة الدولية – جامعة قاصدي مرباح ورقلة"
+      },
+      "group": "education",
+      "source": "CV p. 1"
+    },
+    {
+      "date": "2005-07-02",
+      "title": {
+        "en": "Licence in Finance — University Centre of El Oued",
+        "ar": "ليسانس في المالية – المركز الجامعي بالوادي"
+      },
+      "group": "education",
+      "source": "CV p. 1"
+    }
+  ],
+  "domains": [
+    {
+      "id": "trade",
+      "title": {
+        "en": "Trade, global value chains and upgrading",
+        "ar": "التجارة الدولية وسلاسل القيمة العالمية والارتقاء"
+      },
+      "question": {
+        "en": "How do trade costs, logistics and institutions shape participation and domestic capabilities?",
+        "ar": "كيف تشكل تكاليف التجارة واللوجستيات والمؤسسات المشاركة في شبكات الإنتاج وتراكم القدرات المحلية؟"
+      },
+      "works": [
+        "institutional-quality-gvc-upgrading",
+        "logistics-gvc-arab-countries",
+        "trade-facilitation-human-development",
+        "gvc-economic-development"
+      ]
+    },
+    {
+      "id": "green",
+      "title": {
+        "en": "Environment, energy and green growth",
+        "ar": "البيئة والطاقة والنمو الأخضر"
+      },
+      "question": {
+        "en": "How do environmental regulation, innovation and economic complexity relate to transition pathways?",
+        "ar": "كيف ترتبط السياسات البيئية والابتكار والتعقيد الاقتصادي بمسارات التحول الأخضر؟"
+      },
+      "works": [
+        "environmental-standards-innovation",
+        "green-growth-arab-countries",
+        "innovation-renewable-energy-mmqr",
+        "renewable-energy",
+        "environmental-regulation-trade-flows",
+        "environmental-standards-trade",
+        "environmental-kuznets-industrialized-countries"
+      ]
+    },
+    {
+      "id": "development",
+      "title": {
+        "en": "Macroeconomics, institutions and development",
+        "ar": "الاقتصاد الكلي والمؤسسات والتنمية"
+      },
+      "question": {
+        "en": "What explains growth transitions, human development and macroeconomic adjustment?",
+        "ar": "ما محددات التحولات في النمو والتنمية البشرية والتكيف الاقتصادي الكلي؟"
+      },
+      "works": [
+        "growth-acceleration",
+        "corruption-economic-growth",
+        "algerian-economy-ardl",
+        "trade-facilitation-human-development"
+      ]
+    },
+    {
+      "id": "islamic",
+      "title": {
+        "en": "Islamic economics and finance",
+        "ar": "الاقتصاد والمالية الإسلامية"
+      },
+      "question": {
+        "en": "How can zakat and Islamic finance be represented in macroeconomic models and policy analysis?",
+        "ar": "كيف يمكن نمذجة الزكاة والمالية الإسلامية ضمن التحليل الاقتصادي الكلي والسياسات الاقتصادية؟"
+      },
+      "works": [
+        "islamic-finance-sudan",
+        "zakat-development-sudan",
+        "islamic-economic-model",
+        "zakat-policy-matrix"
+      ]
+    },
+    {
+      "id": "financial",
+      "title": {
+        "en": "Financial markets and machine learning",
+        "ar": "الأسواق المالية والتعلم الآلي"
+      },
+      "question": {
+        "en": "How can predictive methods illuminate market dynamics, while respecting the distinction between prediction and causation?",
+        "ar": "كيف تتيح المقاربات التنبؤية فهم ديناميكية الأسواق مع ضبط التمييز بين التنبؤ والسببية؟"
+      },
+      "works": [
+        "cryptocurrency-random-forest",
+        "ai-us-financial-markets-random-forest",
+        "covid-financial-markets"
+      ]
+    },
+    {
+      "id": "innovation",
+      "title": {
+        "en": "Innovation, knowledge and entrepreneurship",
+        "ar": "الابتكار والمعرفة وريادة الأعمال"
+      },
+      "question": {
+        "en": "How do knowledge, technology and individual capabilities relate to productive transformation?",
+        "ar": "كيف ترتبط المعرفة والتكنولوجيا والقدرات الفردية بالتحول الإنتاجي؟"
+      },
+      "works": [
+        "imposter-ai-entrepreneurial-intentions",
+        "green-growth-arab-countries",
+        "innovation-renewable-energy-mmqr",
+        "environmental-standards-innovation"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "title": {
+        "en": "Dynamic panels and institutional analysis",
+        "ar": "البانل الديناميكي والتحليل المؤسسي"
+      },
+      "detail": "BC-MM · Dynamic threshold models",
+      "works": [
+        "institutional-quality-gvc-upgrading",
+        "logistics-gvc-arab-countries",
+        "corruption-economic-growth"
+      ]
+    },
+    {
+      "title": {
+        "en": "Distributional econometrics",
+        "ar": "اقتصاد قياسي للتوزيعات والتباين"
+      },
+      "detail": "UQR · GUQR · MMQR",
+      "works": [
+        "environmental-standards-innovation",
+        "renewable-energy",
+        "innovation-renewable-energy-mmqr"
+      ]
+    },
+    {
+      "title": {
+        "en": "Long-run relationships and macroeconomic modelling",
+        "ar": "العلاقات طويلة الأجل والنمذجة الكلية"
+      },
+      "detail": "ARDL · PMG · VAR · 3SLS · IS–LM",
+      "works": [
+        "algerian-economy-ardl",
+        "gvc-economic-development",
+        "zakat-development-sudan",
+        "islamic-finance-sudan",
+        "islamic-economic-model"
+      ]
+    },
+    {
+      "title": {
+        "en": "Cross-sectional dependence and structural change",
+        "ar": "الاعتماد المقطعي والتغير الهيكلي"
+      },
+      "detail": "CCEMG · AMG · CS-ARDL · Bai–Perron",
+      "works": [
+        "environmental-kuznets-industrialized-countries",
+        "covid-financial-markets"
+      ]
+    },
+    {
+      "title": {
+        "en": "Machine learning and predictive modelling",
+        "ar": "التعلم الآلي والنمذجة التنبؤية"
+      },
+      "detail": "Random Forest · XGBoost",
+      "works": [
+        "green-growth-arab-countries",
+        "cryptocurrency-random-forest",
+        "ai-us-financial-markets-random-forest"
+      ]
+    },
+    {
+      "title": {
+        "en": "Latent-variable modelling",
+        "ar": "نمذجة المتغيرات الكامنة"
+      },
+      "detail": "PLS-SEM · Mediation · Moderation",
+      "works": [
+        "imposter-ai-entrepreneurial-intentions"
+      ]
+    }
+  ],
+  "supervision": [
+    {
+      "date": "2019-04-27",
+      "title": {
+        "en": "Total quality management and competitive advantage in project management",
+        "ar": "تطبيق معايير الجودة الشاملة على إدارة المشروع لتحقيق الميزة التنافسية للمؤسسة"
+      },
+      "group": "doctoral",
+      "source": "CV p. 24"
+    },
+    {
+      "date": "2019-11-26",
+      "title": {
+        "en": "GVC participation and industrial development in developing countries: automotive industry",
+        "ar": "المشاركة في سلاسل القيمة العالمية والتنمية الصناعية في البلدان النامية: قطاع السيارات"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2020-01-20",
+      "title": {
+        "en": "GVC participation through services and economic development",
+        "ar": "المشاركة في سلاسل القيمة العالمية عبر قطاع الخدمات والتنمية الاقتصادية"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2022-05-30",
+      "title": {
+        "en": "Economic policies and the balance of payments in developing countries",
+        "ar": "السياسات الاقتصادية وميزان المدفوعات في الدول النامية"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2022-06-14",
+      "title": {
+        "en": "GVC participation and economic diversification",
+        "ar": "المشاركة في سلاسل القيمة العالمية والتنويع الاقتصادي"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2022-06-23",
+      "title": {
+        "en": "Static and dynamic effects of economic integration on development",
+        "ar": "الآثار الساكنة والديناميكية للتكامل الاقتصادي والتنمية"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2023-01-09",
+      "title": {
+        "en": "International marketing mix and agricultural exports",
+        "ar": "المزيج التسويقي الدولي وصادرات المنتجات الزراعية"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2023-01-31",
+      "title": {
+        "en": "Equilibrium real exchange rate in Algeria, 1970–2018",
+        "ar": "سعر الصرف الحقيقي التوازني في الجزائر (1970–2018)"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": "2025-04-06",
+      "title": {
+        "en": "Trade facilitation and GVC participation in OECD countries, 2000–2020",
+        "ar": "تدابير تيسير التجارة والمشاركة في سلاسل القيمة العالمية بدول OECD (2000–2020)"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25"
+    },
+    {
+      "date": null,
+      "title": {
+        "en": "Trade facilitation and economic development in developing economies",
+        "ar": "تدابير تيسير التجارة والتنمية الاقتصادية في الاقتصادات النامية"
+      },
+      "group": "doctoral",
+      "source": "CV p. 25; defense date not recorded"
+    }
+  ],
+  "teaching": [
+    {
+      "title": {
+        "en": "Doctoral training",
+        "ar": "التكوين في الدكتوراه"
+      },
+      "detail": {
+        "en": "Research methodology, literature search and modelling economic phenomena in Islamic finance.",
+        "ar": "منهجية البحث العلمي والبحث الوثائقي ونمذجة الظواهر الاقتصادية للمالية الإسلامية."
+      },
+      "source": "CV p. 22"
+    },
+    {
+      "title": {
+        "en": "Master’s teaching",
+        "ar": "التدريس في الماستر"
+      },
+      "detail": {
+        "en": "Advanced macroeconomics, international trade econometrics, trade and environment, research methodology and Islamic macroeconomic analysis.",
+        "ar": "الاقتصاد الكلي المعمق، النماذج القياسية في التجارة الدولية، التجارة والبيئة، منهجية البحث العلمي والتحليل الاقتصادي الكلي من منظور إسلامي."
+      },
+      "source": "CV pp. 23–24"
+    },
+    {
+      "title": {
+        "en": "Undergraduate teaching",
+        "ar": "التدريس في الليسانس"
+      },
+      "detail": {
+        "en": "Macroeconomic analysis and research methodology.",
+        "ar": "التحليل الاقتصادي الكلي ومنهجية البحث العلمي."
+      },
+      "source": "CV p. 24"
+    }
+  ],
+  "books": [
+    {
+      "year": 2020,
+      "title": {
+        "en": "Applications of Macroeconomic Analysis: Concise Summaries, Exercises and Advanced Problems in Macroeconomic Theory",
+        "ar": "تطبيقات التحليل الاقتصادي الكلي: ملخصات مركزة وتمارين مبسطة ومسائل معمقة في النظرية الاقتصادية الكلية"
+      },
+      "detail": "ISBN 978-9931-625-70-4",
+      "source": "CV p. 4"
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Summaries and Exercises in Advanced Macroeconomic Analysis",
+        "ar": "سلسلة ملخصات وتمارين في التحليل الاقتصادي الكلي المعمق"
+      },
+      "detail": {
+        "en": "University teaching material",
+        "ar": "مطبوعة جامعية"
+      },
+      "source": "CV p. 5"
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Theories of International Economics and Trade",
+        "ar": "نظريات الاقتصاد والتبادل الدولي"
+      },
+      "url": "https://elearning.univ-eloued.dz/course/view.php?id=2310",
+      "source": "CV p. 5"
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Lectures in Public Economics and Economic Reforms",
+        "ar": "محاضرات في الاقتصاد العمومي والإصلاحات الاقتصادية"
+      },
+      "url": "https://elearning.univ-eloued.dz/course/view.php?id=2309",
+      "source": "CV p. 5"
+    }
+  ],
+  "leadership": [
+    {
+      "date": "2010-07 – 2012-09",
+      "title": {
+        "en": "Director of Undergraduate Studies, University Centre of El Oued",
+        "ar": "مدير الدراسات في التدرج، المركز الجامعي بالوادي"
+      },
+      "group": "institutional",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2012-09 – 2013-02",
+      "title": {
+        "en": "Vice Dean for Studies and Student Affairs, University of El Oued",
+        "ar": "نائب عميد الكلية المكلف بالدراسات والمسائل المرتبطة بالطلبة"
+      },
+      "group": "institutional",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2015 – 2019-10-13",
+      "title": {
+        "en": "Deputy Head of the University Quality Assurance Unit",
+        "ar": "نائب رئيس خلية ضمان الجودة بالجامعة"
+      },
+      "group": "institutional",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2015-11 – 2018-04-01",
+      "title": {
+        "en": "Chair, Management Sciences Department Scientific Committee",
+        "ar": "رئيس اللجنة العلمية لقسم علوم التسيير"
+      },
+      "group": "institutional",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2018-04-01 – 2021-04-01",
+      "title": {
+        "en": "Chair, Commercial Sciences Department Scientific Committee",
+        "ar": "رئيس اللجنة العلمية لقسم العلوم التجارية"
+      },
+      "group": "institutional",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2018-07-16 – 2019-08-21",
+      "title": {
+        "en": "Head of doctoral training team, Commercial Sciences",
+        "ar": "رئيس فريق تكوين مدرسة الدكتوراه في العلوم التجارية"
+      },
+      "group": "training",
+      "source": "CV p. 38"
+    },
+    {
+      "date": "2020-03-15",
+      "title": {
+        "en": "Appointment to the National Diploma Equivalence Committee, Commercial Sciences (Ministerial Decision 249)",
+        "ar": "العضوية في اللجنة الوطنية لمعادلة الشهادات، شعبة العلوم التجارية (القرار الوزاري 249)"
+      },
+      "group": "national",
+      "source": "CV p. 2; start only"
+    },
+    {
+      "date": "2021",
+      "title": {
+        "en": "National committees for harmonising macroeconomics, advanced macroeconomics and growth theory curricula",
+        "ar": "اللجان الوطنية لإعداد وتوحيد برامج الاقتصاد الكلي والاقتصاد الكلي المعمق ونظريات النمو"
+      },
+      "group": "national",
+      "source": "CV p. 2"
+    },
+    {
+      "date": "2011 – 2020-12",
+      "title": {
+        "en": "Editor-in-Chief, Roa Iktissadia (ISSN 2437-0789)",
+        "ar": "رئيس تحرير مجلة رؤى اقتصادية (ISSN 2437-0789)"
+      },
+      "group": "editorial",
+      "source": "CV p. 36"
+    }
+  ],
+  "projects": [
+    {
+      "date": "2018",
+      "title": {
+        "en": "Principal investigator: GVC participation and economic development in developing countries",
+        "ar": "رئيس مشروع بحث: تأثير المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول النامية"
+      },
+      "group": "PRFU",
+      "source": "CV p. 3; code requires reconciliation"
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Research team member: knowledge economy, entrepreneurship, industrial upgrading and trade performance in middle-income countries",
+        "ar": "عضو مشروع بحث: أثر اقتصاد المعرفة وريادة الأعمال على الارتقاء الصناعي والأداء التجاري في البلدان متوسطة الدخل"
+      },
+      "group": "PRFU",
+      "source": "CV p. 3"
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Research team member: Islamic financial institutions and macroeconomic stability",
+        "ar": "عضو مشروع بحث: مساهمة المؤسسات المالية الإسلامية في الاستقرار الاقتصادي الكلي"
+      },
+      "group": "PRFU",
+      "source": "CV p. 3"
+    },
+    {
+      "date": "2023",
+      "title": {
+        "en": "Research team member: agricultural projects and services in southern Algeria and food security",
+        "ar": "عضو مشروع بحث: تقييم المشاريع والخدمات الزراعية بالجنوب الجزائري في ظل سياسة تحقيق الأمن الغذائي"
+      },
+      "group": "PRFU",
+      "source": "CV p. 3"
+    },
+    {
+      "date": "2025-09",
+      "title": {
+        "en": "Research team membership recorded: re-engineering the Maghreb economy amid technological change, PEDAA laboratory",
+        "ar": "عضوية فرقة بحث إعادة هندسة الاقتصاد المغاربي في ظل المتغيرات التكنولوجية، مخبر PEDAA"
+      },
+      "group": "team",
+      "source": "CV p. 3; start only"
+    }
+  ],
+  "engagement": [
+    {
+      "date": "2024-11",
+      "title": {
+        "en": "Entrepreneurship for Sustainability & Impact (ESI), Qatar University, Doha",
+        "ar": "مؤتمر ريادة الأعمال من أجل الاستدامة والتأثير، جامعة قطر، الدوحة"
+      },
+      "detail": {
+        "en": "Two conference papers in the selected website collection.",
+        "ar": "دراستان في مجموعة الموقع."
+      },
+      "works": [
+        "ai-us-financial-markets-random-forest",
+        "imposter-ai-entrepreneurial-intentions"
+      ],
+      "source": "Website catalogue"
+    },
+    {
+      "date": "2025",
+      "title": {
+        "en": "Arab Planning Institute conference on energy transition and economic diversification",
+        "ar": "مؤتمر المعهد العربي للتخطيط حول تحول الطاقة والتنويع الاقتصادي"
+      },
+      "detail": {
+        "en": "Proceedings chapters published in 2026.",
+        "ar": "فصلان منشوران في أعمال المؤتمر سنة 2026."
+      },
+      "works": [
+        "green-growth-arab-countries",
+        "innovation-renewable-energy-mmqr"
+      ],
+      "source": "Website catalogue"
+    },
+    {
+      "date": "2013",
+      "title": {
+        "en": "9th International Conference on Islamic Economics and Finance",
+        "ar": "المؤتمر الدولي التاسع للاقتصاد والتمويل الإسلامي"
+      },
+      "detail": {
+        "en": "Research on zakat and macroeconomic policy.",
+        "ar": "بحوث في الزكاة والسياسة الاقتصادية الكلية."
+      },
+      "works": [
+        "islamic-economic-model",
+        "zakat-policy-matrix"
+      ],
+      "source": "Website catalogue"
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Metascience Novelty Indicators Challenge",
+        "ar": "مبادرة مؤشرات الجدة العلمية (Metascience Novelty Indicators Challenge)"
+      },
+      "detail": {
+        "en": "Research-evaluation contribution recorded in the CV, in a challenge involving SPRU, University of Sussex, and RAND Europe. This does not imply an appointment or institutional affiliation.",
+        "ar": "مساهمة في تقييم البحث العلمي وفق السجل الأكاديمي، ضمن مبادرة تشارك فيها وحدة SPRU بجامعة Sussex وRAND Europe، دون أن تعني انتسابا وظيفيا إلى المؤسستين."
+      },
+      "works": [],
+      "source": "CV p. 35"
+    }
+  ],
+  "collaboration": [
+    {
+      "title": {
+        "en": "Trade, institutions and productive transformation",
+        "ar": "التجارة والمؤسسات والتحول الإنتاجي"
+      },
+      "question": {
+        "en": "Comparative studies of GVC upgrading, trade facilitation, logistics and diversification in Arab and developing economies.",
+        "ar": "دراسات مقارنة في الارتقاء ضمن سلاسل القيمة العالمية وتيسير التجارة واللوجستيات والتنويع في الاقتصادات العربية والنامية."
+      },
+      "output": {
+        "en": "Joint papers · harmonised panel datasets · policy analysis",
+        "ar": "مقالات مشتركة · قواعد بانل منسقة · تحليل السياسات"
+      },
+      "domain": "trade"
+    },
+    {
+      "title": {
+        "en": "Energy transition and sustainable development",
+        "ar": "تحول الطاقة والتنمية المستدامة"
+      },
+      "question": {
+        "en": "Distributional responses to environmental regulation, renewable energy, innovation and green-growth drivers.",
+        "ar": "الاستجابات التوزيعية للتنظيم البيئي والطاقات المتجددة والابتكار ومحددات النمو الأخضر."
+      },
+      "output": {
+        "en": "Comparative empirical research · methodological replication",
+        "ar": "بحوث تجريبية مقارنة · إعادة إنتاج منهجية"
+      },
+      "domain": "green"
+    },
+    {
+      "title": {
+        "en": "Macroeconomic modelling and Islamic finance",
+        "ar": "النمذجة الكلية والمالية الإسلامية"
+      },
+      "question": {
+        "en": "Model-based assessment of zakat, economic stabilisation and Islamic financial institutions.",
+        "ar": "تقييم قائم على النماذج للزكاة والاستقرار الاقتصادي والمؤسسات المالية الإسلامية."
+      },
+      "output": {
+        "en": "Theoretical models · empirical validation · seminars",
+        "ar": "نماذج نظرية · تحقق تجريبي · ندوات علمية"
+      },
+      "domain": "islamic"
+    },
+    {
+      "title": {
+        "en": "Applied econometrics and research capacity",
+        "ar": "الاقتصاد القياسي التطبيقي وتنمية القدرات البحثية"
+      },
+      "question": {
+        "en": "Research design, distributional and dynamic panel models, reproducible prediction and doctoral-methods training.",
+        "ar": "تصميم البحث والنماذج التوزيعية والديناميكية والتنبؤ القابل لإعادة الإنتاج والتكوين المنهجي في الدكتوراه."
+      },
+      "output": {
+        "en": "Joint methodological workshops · research mentoring · evidence resources",
+        "ar": "ورشات منهجية مشتركة · تأطير بحثي · موارد الأدلة"
+      },
+      "domain": "methods"
+    }
+  ]
+}

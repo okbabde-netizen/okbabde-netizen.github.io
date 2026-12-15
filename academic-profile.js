@@ -1,0 +1,1 @@
+(()=>{"use strict";const b=document.getElementById("ap-print");if(!b)return;b.hidden=false;b.addEventListener("click",()=>{const ds=[...document.querySelectorAll("main details")],prior=ds.map(d=>d.open);ds.forEach(d=>d.open=true);try{window.print()}finally{ds.forEach((d,i)=>d.open=prior[i])}})})();
