@@ -1,7 +1,7 @@
 /* English presentation layer for Scopus guide tools. Source audit statements keep their original wording. */
 (function(){
 "use strict";
-if(window.__KWB_EN_TRANSLATED_V2__)return;
+window.__KWB_EN_TRANSLATED_V2__=true;
 let english=false;try{english=new URLSearchParams(parent.location.search).get("lang")==="en"}catch{english=new URLSearchParams(location.search).get("lang")==="en"}
 if(!english)return;
 window.__KWB_EN_TRANSLATED_V2__=true;
@@ -184,4 +184,18 @@ document.head.insertAdjacentHTML("beforeend",'<style>html[lang="en"] body{font-f
 translateRecords();try{if(typeof render==="function")render()}catch(e){}translateTree(document.body);
 new MutationObserver(records=>records.forEach(r=>{if(r.type==="characterData")translateNode(r.target);if(r.target&&r.target.id==="metricCoverage")translateNode(r.target);for(const n of r.addedNodes||[])translateTree(n)})).observe(document.body,{subtree:true,childList:true,characterData:true});
 if(window.KWBComparison&&typeof window.KWBComparison.render==="function"){const render=window.KWBComparison.render;const labels=["Journal title","ISSN / eISSN","Audit and fee status","SCImago 2025 quartile","SJR 2025","H-Index","Acceptance rate · officially reported","Time to first response · reported","Peer review period · reported","Time from acceptance to publication · reported","Submission to publication · reported (DOAJ/journal)","Peer review model","Review time · from articles (median | mean)","Time from acceptance to publication · from articles (median | mean)","Full cycle · from articles (median | mean)","Articles reviewed in the sample","Additional editorial indicators","Indicator source","Links to indicator sources and sample","Subjects","Fields","Country and publisher","DOAJ status","Indexing and verification links"];window.KWBComparison.render=function(mount,list,rows,options={}){const enRows=rows.map((row,i)=>Array.isArray(row)?[labels[i]||translate(row[0]),row[1]]:row);return render.call(this,mount,list,enRows,{...options,ar:false})};if(typeof window.renderComparison==="function")window.renderComparison()}
+
+function repairEnglishCopy(){
+ const tool=new URLSearchParams(location.search).get("tool");
+ if(tool==="compare"){
+  const p=document.querySelector(".top p");
+  if(p)p.textContent="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.";
+  document.querySelectorAll(".kwb-criteria-note").forEach(n=>n.textContent="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.");
+ }
+ document.querySelectorAll("body *").forEach(n=>{
+  if(n.children.length===0&&n.textContent.includes("[see linked source]"))n.textContent="Journal-specific details are available in the linked verification sources.";
+ });
+}
+repairEnglishCopy();
+new MutationObserver(()=>repairEnglishCopy()).observe(document.body,{subtree:true,childList:true,characterData:true});
 })();
