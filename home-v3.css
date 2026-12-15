@@ -74,3 +74,6 @@
 .pub-card p,.library-item h2,.library-item .meta{overflow-wrap:anywhere}
 .lab-links a:focus-visible,.domain:focus-visible{outline-offset:-3px}
 @media(max-width:600px){.feature-body{display:flex}.navlinks a{min-height:44px}.feature-copy h3{overflow-wrap:anywhere}.foot-links a{min-height:44px}}
+
+/* Preserve the approved single-row desktop navigation with the academic profile entry. */
+@media(min-width:1440px){.header .navlinks{gap:13px}}
