@@ -1,0 +1,94 @@
+name: Academic profile bilingual quality checks
+on:
+  push:
+    branches: [feature/academic-profile-aica]
+    paths: ['academic-profile*', '.github/workflows/academic-profile-qa.yml', 'index.html', 'ar.html', 'sitemap.xml']
+  pull_request:
+    branches: [main]
+    paths: ['academic-profile*']
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --check academic-profile.js
+      - name: Static privacy and bilingual link checks
+        run: |
+          python3 - <<'PY'
+          import json,re,pathlib,urllib.parse,xml.etree.ElementTree as ET
+          d=json.loads(pathlib.Path('academic-profile-data.json').read_text())
+          assert len(d['supervision'])==10 and sum(bool(x['date']) for x in d['supervision'])==9
+          assert len(d['domains'])==6 and len(d['methods'])==6 and len(d['collaboration'])==4
+          assert len(d['researchReferences'])==22
+          for s in ['','-ar']:
+              path=pathlib.Path('academic-profile'+s+'.html')
+              content=path.read_text()
+              assert len(re.findall(r'<section class="ap-section"',content))==7
+              assert not re.search(r'00213662106152|310 بريد|24 ماي 1981',content)
+              ids=re.findall(r'\bid="([^"]+)"',content)
+              assert len(ids)==len(set(ids))
+              for link in re.findall(r'\b(?:href|src)="([^"]+)"',content):
+                  u=urllib.parse.urlsplit(link)
+                  if link.startswith('#'): assert u.fragment in ids,link
+                  elif not u.scheme or u.netloc=='okbabde-netizen.github.io':
+                      assert pathlib.Path(u.path.lstrip('/') or 'index.html').exists(),link
+              schema=json.loads(re.search(r'<script type="application/ld\+json">(.+?)</script>',content).group(1))
+              assert schema['@graph'][0]['mainEntity']['@id']=='https://okbabde-netizen.github.io/#person'
+          ET.parse('sitemap.xml')
+          print('Static links, profile data, privacy checks and bilingual structure passed')
+          PY
+      - run: npm install --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - name: Browser and responsive checks
+        run: |
+          mkdir -p profile-qa
+          python3 -m http.server 8765 >/tmp/ap-server.log 2>&1 &
+          for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8765/academic-profile.html -o /dev/null && break; sleep 1; done
+          node <<'JS'
+          const {chromium}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright'),assert=require('node:assert/strict');
+          const root='http://127.0.0.1:8765/';
+          (async()=>{const b=await chromium.launch();try{
+            for(const ar of [false,true])for(const width of [390,768,1440]){
+              const ctx=await b.newContext({viewport:{width,height:950}});
+              await ctx.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+              await ctx.addInitScript(()=>{window.print=()=>{window.__printCalled=true}});
+              const p=await ctx.newPage(),errors=[],bad=[];
+              p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.url().startsWith(root)&&r.status()>=400)bad.push(r.url())});
+              const slug='academic-profile'+(ar?'-ar':'')+'.html';
+              assert.equal((await p.goto(root+slug)).status(),200);
+              await p.evaluate(()=>document.fonts.ready);
+              assert.equal(await p.locator('.ap-section').count(),7);
+              assert.equal(await p.locator('#research .ap-card').count(),6);
+              assert.equal(await p.locator('#methods .ap-card').count(),6);
+              assert.equal(await p.locator('#collaboration .ap-card').count(),4);
+              assert.ok(await p.locator('.ap-portrait img').evaluate(async i=>{await i.decode();return i.naturalWidth>0}));
+              await p.locator('#research details summary').first().click();assert.ok(await p.locator('#research details').first().evaluate(d=>d.open));
+              await p.locator('#ap-print').click();assert.ok(await p.evaluate(()=>window.__printCalled));assert.ok(await p.locator('#research details').first().evaluate(d=>d.open));
+              await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+              const geo=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth,dir:getComputedStyle(document.body).direction,fonts:[...document.fonts].map(f=>[f.family,f.status])}));
+              assert.ok(geo.s<=width+1,JSON.stringify(geo));assert.equal(geo.dir,ar?'rtl':'ltr');
+              const axe=(await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations;
+              assert.equal(axe.length,0,JSON.stringify(axe.map(x=>({id:x.id,nodes:x.nodes.map(n=>n.target)}))));
+              assert.deepEqual(errors,[]);assert.deepEqual(bad,[]);
+              await p.evaluate(()=>{document.querySelectorAll('details').forEach(d=>d.open=false);scrollTo(0,0)});
+              await p.screenshot({path:'profile-qa/'+(ar?'ar':'en')+'-'+width+'-hero.png'});
+              for(const id of ['research','methods','training','collaboration'])await p.locator('#'+id).screenshot({path:'profile-qa/'+(ar?'ar':'en')+'-'+width+'-'+id+'.png'});
+              await p.goto(root+(ar?'ar.html':'index.html'));
+              assert.equal(await p.locator('.actions a[href="'+slug+'"]').count(),1);
+              assert.equal(await p.locator('.navlinks a[href="'+slug+'"]').count(),1);
+              console.log('PROFILE PASS',JSON.stringify({lang:ar?'ar':'en',width,geo,axe:0,errors,bad}));
+              await ctx.close();
+            }
+          }finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: academic-profile-preview
+          path: profile-qa
+          retention-days: 30

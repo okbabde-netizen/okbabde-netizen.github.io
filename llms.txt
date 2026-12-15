@@ -8,6 +8,7 @@ Original publications and publisher records take precedence. Research summaries 
 - [Selected publications | Okba Abdelaoui](https://okbabde-netizen.github.io/publications.html) — [Arabic](https://okbabde-netizen.github.io/publications-ar.html)
 - [Research resources and detailed catalogue | Okba Abdelaoui](https://okbabde-netizen.github.io/research-resources.html) — [Arabic](https://okbabde-netizen.github.io/research-resources-ar.html)
 - [Economic research topics | Okba Abdelaoui](https://okbabde-netizen.github.io/research-topics.html) — [Arabic](https://okbabde-netizen.github.io/research-topics-ar.html)
+- [Academic Profile & Career | Okba Abdelaoui](https://okbabde-netizen.github.io/academic-profile.html) — [Arabic](https://okbabde-netizen.github.io/academic-profile-ar.html)
 - [Scholarly Guides & Resources | Okba Abdelaoui](https://okbabde-netizen.github.io/scholarly-guides.html) — [Arabic](https://okbabde-netizen.github.io/scholarly-guides-ar.html)
 - [Knowledge Without Barriers | Okba Abdelaoui](https://okbabde-netizen.github.io/knowledge-without-barriers.html) — [Arabic](https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html)
 - [Research catalogue (JSON)](https://okbabde-netizen.github.io/research-catalogue.json)
