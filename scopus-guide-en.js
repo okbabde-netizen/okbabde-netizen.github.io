@@ -198,5 +198,5 @@ function repairEnglishCopy(){
  });
 }
 repairEnglishCopy();
-new MutationObserver(()=>repairEnglishCopy()).observe(document.body,{subtree:true,childList:true,characterData:true});
+
 })();
