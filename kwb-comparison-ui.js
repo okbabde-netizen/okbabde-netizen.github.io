@@ -55,11 +55,18 @@ if(kwbEnglishMode){
   const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT),items=[];while(walker.nextNode())items.push(walker.currentNode);for(const item of items)kwbTranslateNode(item);
  }
  function kwbTranslateTree(root){if(root.nodeType===Node.TEXT_NODE){kwbTranslateNode(root);return}kwbTranslateNode(root);if(root.querySelectorAll)root.querySelectorAll("*").forEach(kwbTranslateNode)}
+ function kwbFixSummary(){
+  if(!kwbEnglishMode)return;
+  const q=document.getElementById("quartileSummary"),qText="Quartile distribution: Q1: 423 • Q2: 614 • Q3: 630 • Q4: 401 • Unranked: 4";
+  if(q&&q.textContent!==qText)q.textContent=qText;
+  const m=document.getElementById("metricCoverage");
+  if(m&&!m.textContent.startsWith("Metric coverage in the register:"))m.innerHTML="<strong>Metric coverage in the register:</strong> Reported acceptance rate: 171 · First response: 231 · Reported review period: 337 · Time from acceptance to publication (reported): 98 · Total time (reported): 896 · Review time measured from articles: 1,249 · Time from acceptance to publication (from articles): 600 · Full cycle measured from articles: 599. Counts include recorded values only; unreported or unavailable values are excluded. Indicator coverage does not mean a journal guarantees a timeframe.";
+ }
  function kwbStartEnglish(){
   if(!document.body)return;
   const style=document.createElement("style");style.textContent='html[lang="en"] body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75}html[lang="en"] .notes ul{padding-left:20px;padding-right:0}html[lang="en"] .notes .important{border-right:0;border-left:3px solid #d39b30}html[lang="en"] .top{text-align:left}html[lang="en"] .summary-table{direction:ltr}';document.head.appendChild(style);
-  kwbTranslateTree(document.body);
-  new MutationObserver(records=>{for(const record of records){if(record.type==="characterData")kwbTranslateNode(record.target);for(const node of record.addedNodes||[])kwbTranslateTree(node)}}).observe(document.body,{subtree:true,childList:true,characterData:true});
+  kwbTranslateTree(document.body);kwbFixSummary();
+  new MutationObserver(records=>{for(const record of records){if(record.type==="characterData")kwbTranslateNode(record.target);for(const node of record.addedNodes||[])kwbTranslateTree(node)}kwbFixSummary()}).observe(document.body,{subtree:true,childList:true,characterData:true});
  }
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",kwbStartEnglish,{once:true});else kwbStartEnglish();
  if(window.KWBComparison&&typeof window.KWBComparison.render==="function"){const render=window.KWBComparison.render;window.KWBComparison.render=function(mount,list,rows,options={}){return render.call(this,mount,list,rows,{...options,ar:false})}}
