@@ -186,6 +186,23 @@ new MutationObserver(records=>records.forEach(r=>{if(r.type==="characterData")tr
 if(window.KWBComparison&&typeof window.KWBComparison.render==="function"){const render=window.KWBComparison.render;const labels=["Journal title","ISSN / eISSN","Audit and fee status","SCImago 2025 quartile","SJR 2025","H-Index","Acceptance rate · officially reported","Time to first response · reported","Peer review period · reported","Time from acceptance to publication · reported","Submission to publication · reported (DOAJ/journal)","Peer review model","Review time · from articles (median | mean)","Time from acceptance to publication · from articles (median | mean)","Full cycle · from articles (median | mean)","Articles reviewed in the sample","Additional editorial indicators","Indicator source","Links to indicator sources and sample","Subjects","Fields","Country and publisher","DOAJ status","Indexing and verification links"];window.KWBComparison.render=function(mount,list,rows,options={}){const enRows=rows.map((row,i)=>Array.isArray(row)?[labels[i]||translate(row[0]),row[1]]:row);return render.call(this,mount,list,enRows,{...options,ar:false})};if(typeof window.renderComparison==="function")window.renderComparison()}
 
 function repairEnglishCopy(){
+ const normalize=n=>n.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[٬،]/g,",");
+ const nums=s=>(s.match(/[0-9٠-٩٬,]+/g)||[]).map(normalize);
+ const quart=document.getElementById("quartileSummary");
+ if(quart){const n=nums(quart.textContent);if(n.length>=5)quart.textContent=`Quartile distribution: Q1: ${n[0]} • Q2: ${n[1]} • Q3: ${n[2]} • Q4: ${n[3]} • Unranked: ${n[4]}`}
+ const coverage=document.getElementById("metricCoverage");
+ if(coverage){const n=nums(coverage.textContent);if(n.length>=8)coverage.textContent=`Metric coverage in the register: Reported acceptance rate: ${n[0]} · First response: ${n[1]} · Reported review period: ${n[2]} · Time from acceptance to publication (reported): ${n[3]} · Total time (reported): ${n[4]} · Review time measured from articles: ${n[5]} · Time from acceptance to publication (from articles): ${n[6]} · Full cycle measured from articles: ${n[7]}. Counts include recorded values only; unreported or unavailable values are excluded. Indicator coverage does not mean a journal guarantees a timeframe.`}
+ const version=document.getElementById("version");if(version)version.textContent="Version 1.1 • 14 December 2026";
+ document.querySelectorAll("body *").forEach(n=>{
+  if(n.children.length===0){
+   const t=n.textContent.trim();
+   if(t==="غير مصنفة")n.textContent="Unranked";
+   else if(t==="تاريخ التدقيق الوارد في القوائم: 13 ديسمبر 2026")n.textContent="Audit date in source lists: 13 December 2026";
+   else if(t==="انتقل إلى المفاضلة")n.textContent="Open comparison lab";
+   else if(t==="تنزيل النتائج المعروضة CSV")n.textContent="Download displayed results CSV";
+   else if(t==="طباعة / حفظ PDF")n.textContent="Print / save PDF";
+  }
+ });
  let tool="";try{tool=new URLSearchParams(parent.location.search).get("tool")||new URLSearchParams(location.search).get("tool")}catch{tool=new URLSearchParams(location.search).get("tool")}
  if(tool==="compare"){
   const p=document.querySelector(".top p");
