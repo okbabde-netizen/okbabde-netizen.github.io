@@ -189,9 +189,9 @@ function repairEnglishCopy(){
  let tool="";try{tool=new URLSearchParams(parent.location.search).get("tool")||new URLSearchParams(location.search).get("tool")}catch{tool=new URLSearchParams(location.search).get("tool")}
  if(tool==="compare"){
   const p=document.querySelector(".top p");
-  if(p)p.textContent="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.";
-  document.querySelectorAll(".compare-help").forEach(n=>n.textContent="Add up to four journals to compare the available indicators. Official disclosures are kept separate from measurements calculated from article dates. Sources and samples are shown where available. These indicators do not rank journal quality.");
-  document.querySelectorAll(".kwb-criteria-note").forEach(n=>n.textContent="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.");
+  if(p&&p.textContent!=="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.")p.textContent="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.";
+  document.querySelectorAll(".compare-help").forEach(n=>{const v="Add up to four journals to compare the available indicators. Official disclosures are kept separate from measurements calculated from article dates. Sources and samples are shown where available. These indicators do not rank journal quality.";if(n.textContent!==v)n.textContent=v});
+  document.querySelectorAll(".kwb-criteria-note").forEach(n=>{const v="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.";if(n.textContent!==v)n.textContent=v});
  }
  document.querySelectorAll("body *").forEach(n=>{
   if(n.children.length===0&&n.textContent.includes("[see linked source]"))n.textContent="Journal-specific details are available in the linked verification sources.";
