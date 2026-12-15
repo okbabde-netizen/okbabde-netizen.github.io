@@ -1,10 +1,10 @@
 /* English presentation layer for Scopus guide tools. Source audit statements keep their original wording. */
 (function(){
 "use strict";
-if(window.__KWB_EN_TRANSLATED__)return;
+if(window.__KWB_EN_TRANSLATED_V2__)return;
 let english=false;try{english=new URLSearchParams(parent.location.search).get("lang")==="en"}catch{english=new URLSearchParams(location.search).get("lang")==="en"}
 if(!english)return;
-window.__KWB_EN_TRANSLATED__=true;
+window.__KWB_EN_TRANSLATED_V2__=true;
 document.documentElement.lang="en";document.documentElement.dir="ltr";
 document.title="Scopus Diamond Open Access Journal Guide";
 const map={
