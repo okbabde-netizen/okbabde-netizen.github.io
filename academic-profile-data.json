@@ -713,5 +713,95 @@
       },
       "domain": "methods"
     }
-  ]
+  ],
+  "researchReferences": {
+    "environmental-standards-innovation": {
+      "titleAr": "المعايير والمتطلبات البيئية والابتكار: اختبار فرضية بورتر في دول منظمة التعاون والتنمية الاقتصادية",
+      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html"
+    },
+    "institutional-quality-gvc-upgrading": {
+      "titleAr": "تأثير جودة المؤسسات على المشاركة والارتقاء في سلاسل القيمة العالمية: دليل تجريبي من الدول العربية باستخدام طريقة اللحظات المصححة للانحياز (1996–2020)",
+      "urlAr": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html"
+    },
+    "innovation-renewable-energy-mmqr": {
+      "titleAr": "هل يحفز الابتكار الطاقات المتجددة في الدول العربية؟ أدلة من الانحدار الكمي بطريقة العزوم",
+      "urlAr": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html"
+    },
+    "green-growth-arab-countries": {
+      "titleAr": "النمو الأخضر في الدول العربية: تحليل تنبؤي باستخدام التعقيد الاقتصادي ومؤشرات الاقتصاد الكلي وخوارزمية XGBoost",
+      "urlAr": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html"
+    },
+    "cryptocurrency-random-forest": {
+      "titleAr": "التحليل التنبؤي لتقلب العملات المشفرة باستخدام خوارزمية الغابة العشوائية: أثر مؤشرات الاقتصاد الكلي في بيتكوين وإيثريوم",
+      "urlAr": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html"
+    },
+    "trade-facilitation-human-development": {
+      "titleAr": "هل يسهم تيسير التجارة في التنمية البشرية في البلدان ذات الدخل المتوسط الأدنى؟",
+      "urlAr": "https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html"
+    },
+    "ai-us-financial-markets-random-forest": {
+      "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
+      "urlAr": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html"
+    },
+    "imposter-ai-entrepreneurial-intentions": {
+      "titleAr": "متلازمة المحتال والنوايا الريادية: دور الذكاء الاصطناعي لدى طالبات جامعة تيزي وزو، الجزائر",
+      "urlAr": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html"
+    },
+    "environmental-regulation-trade-flows": {
+      "titleAr": "أثر التنظيم البيئي على التدفقات التجارية في دول منظمة التعاون الاقتصادي والتنمية: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
+      "urlAr": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html"
+    },
+    "environmental-standards-trade": {
+      "titleAr": "أثر المعايير والمتطلبات البيئية في تحرير التجارة: أدلة تجريبية من دول منظمة التعاون والتنمية الاقتصادية",
+      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html"
+    },
+    "logistics-gvc-arab-countries": {
+      "titleAr": "تأثير الأداء اللوجستي على المشاركة في سلاسل القيمة العالمية في الدول العربية",
+      "urlAr": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html"
+    },
+    "covid-financial-markets": {
+      "titleAr": "التغيرات الهيكلية في تأثير جائحة كوفيد-19 على أداء الأسواق المالية: تحليل سوق الأسهم باستخدام المربعات الصغرى مع الانقطاعات الهيكلية",
+      "urlAr": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html"
+    },
+    "corruption-economic-growth": {
+      "titleAr": "العلاقة بين الفساد والنمو الاقتصادي: أدلة تجريبية من نماذج العتبة الديناميكية للبيانات الطولية",
+      "urlAr": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html"
+    },
+    "renewable-energy": {
+      "titleAr": "التنظيم البيئي والطاقات المتجددة: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
+      "urlAr": "https://okbabde-netizen.github.io/renewable-energy-ar.html"
+    },
+    "growth-acceleration": {
+      "titleAr": "محددات تسارع النمو في شرق آسيا والشرق الأوسط وشمال إفريقيا: أدلة تجريبية من نماذج التأثيرات المختلطة",
+      "urlAr": "https://okbabde-netizen.github.io/growth-acceleration-ar.html"
+    },
+    "environmental-kuznets-industrialized-countries": {
+      "titleAr": "فرضية منحنى كوزنتس البيئي في الدول الصناعية: مقاربة قياسية من الجيل الثاني",
+      "urlAr": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html"
+    },
+    "zakat-development-sudan": {
+      "titleAr": "قياس أثر الزكاة في تحقيق التنمية الاقتصادية: دراسة حالة السودان خلال الفترة 1996–2016",
+      "urlAr": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html"
+    },
+    "islamic-finance-sudan": {
+      "titleAr": "نمذجة أثر التمويل الإسلامي على متغيرات الاقتصاد الكلي في السودان",
+      "urlAr": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html"
+    },
+    "algerian-economy-ardl": {
+      "titleAr": "محددات الاقتصاد الجزائري: مقاربة الانحدار الذاتي للإبطاءات الموزعة",
+      "urlAr": "https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html"
+    },
+    "gvc-economic-development": {
+      "titleAr": "أثر المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول العربية: دراسة حالة عينة من الدول العربية خلال الفترة 1995–2015",
+      "urlAr": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html"
+    },
+    "islamic-economic-model": {
+      "titleAr": "نحو بناء نموذج اقتصادي إسلامي: نمذجة كلية لمرتكزات الاقتصاد الإسلامي وفق النظريات الاقتصادية",
+      "urlAr": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html"
+    },
+    "zakat-policy-matrix": {
+      "titleAr": "مصفوفة أدوات السياسة الزكوية: مقترح مستقل ضمن السياسة الاقتصادية",
+      "urlAr": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html"
+    }
+  }
 }
