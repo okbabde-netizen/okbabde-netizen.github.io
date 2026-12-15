@@ -186,11 +186,11 @@ new MutationObserver(records=>records.forEach(r=>{if(r.type==="characterData")tr
 if(window.KWBComparison&&typeof window.KWBComparison.render==="function"){const render=window.KWBComparison.render;const labels=["Journal title","ISSN / eISSN","Audit and fee status","SCImago 2025 quartile","SJR 2025","H-Index","Acceptance rate · officially reported","Time to first response · reported","Peer review period · reported","Time from acceptance to publication · reported","Submission to publication · reported (DOAJ/journal)","Peer review model","Review time · from articles (median | mean)","Time from acceptance to publication · from articles (median | mean)","Full cycle · from articles (median | mean)","Articles reviewed in the sample","Additional editorial indicators","Indicator source","Links to indicator sources and sample","Subjects","Fields","Country and publisher","DOAJ status","Indexing and verification links"];window.KWBComparison.render=function(mount,list,rows,options={}){const enRows=rows.map((row,i)=>Array.isArray(row)?[labels[i]||translate(row[0]),row[1]]:row);return render.call(this,mount,list,enRows,{...options,ar:false})};if(typeof window.renderComparison==="function")window.renderComparison()}
 
 function repairEnglishCopy(){
- const tool=new URLSearchParams(location.search).get("tool");
+ let tool="";try{tool=new URLSearchParams(parent.location.search).get("tool")||new URLSearchParams(location.search).get("tool")}catch{tool=new URLSearchParams(location.search).get("tool")}
  if(tool==="compare"){
   const p=document.querySelector(".top p");
   if(p)p.textContent="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.";
-  document.querySelectorAll(".kwb-criteria-note").forEach(n=>n.textContent="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.");
+  document.querySelectorAll(".compare-help").forEach(n=>n.textContent="Add up to four journals to compare the available indicators. Official disclosures are kept separate from measurements calculated from article dates. Sources and samples are shown where available. These indicators do not rank journal quality.");\n  document.querySelectorAll(".kwb-criteria-note").forEach(n=>n.textContent="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.");
  }
  document.querySelectorAll("body *").forEach(n=>{
   if(n.children.length===0&&n.textContent.includes("[see linked source]"))n.textContent="Journal-specific details are available in the linked verification sources.";
