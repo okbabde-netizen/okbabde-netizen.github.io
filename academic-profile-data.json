@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "scope": "Selected professional record for the public academic profile; not the complete CV. Career, teaching and service records are reported in the supplied CV; external credential and current appointment verification are separate.",
   "asOf": "2026-12-15",
   "person": {
@@ -28,7 +28,8 @@
         "ar": "أستاذ التعليم العالي (علوم التسيير)"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-001"
     },
     {
       "date": "2016-04-28 – 2020-12-07",
@@ -37,7 +38,8 @@
         "ar": "أستاذ محاضر أ"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-002"
     },
     {
       "date": "2014-12-08 – 2016-04-27",
@@ -46,7 +48,8 @@
         "ar": "أستاذ محاضر ب"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-003"
     },
     {
       "date": "2013-05-02 – 2014-12-07",
@@ -55,7 +58,8 @@
         "ar": "أستاذ مساعد أ"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-004"
     },
     {
       "date": "2009-12-31 – 2013-05-01",
@@ -64,7 +68,8 @@
         "ar": "أستاذ مساعد ب"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-005"
     },
     {
       "date": "2007-09 – 2009-12",
@@ -73,7 +78,8 @@
         "ar": "أستاذ متعاقد"
       },
       "group": "career",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-006"
     },
     {
       "date": "2016-04-28",
@@ -82,7 +88,8 @@
         "ar": "التأهيل الجامعي في علوم التسيير – جامعة غرداية"
       },
       "group": "education",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-007"
     },
     {
       "date": "2014-11-26",
@@ -91,7 +98,8 @@
         "ar": "دكتوراه علوم في التجارة الدولية – جامعة قاصدي مرباح ورقلة"
       },
       "group": "education",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-008"
     },
     {
       "date": "2009-07-11",
@@ -100,7 +108,8 @@
         "ar": "ماجستير في التجارة الدولية – جامعة قاصدي مرباح ورقلة"
       },
       "group": "education",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-009"
     },
     {
       "date": "2005-07-02",
@@ -109,7 +118,8 @@
         "ar": "ليسانس في المالية – المركز الجامعي بالوادي"
       },
       "group": "education",
-      "source": "CV p. 1"
+      "source": "CV p. 1",
+      "id": "career-010"
     }
   ],
   "domains": [
@@ -229,7 +239,8 @@
         "institutional-quality-gvc-upgrading",
         "logistics-gvc-arab-countries",
         "corruption-economic-growth"
-      ]
+      ],
+      "id": "methods-001"
     },
     {
       "title": {
@@ -241,7 +252,8 @@
         "environmental-standards-innovation",
         "renewable-energy",
         "innovation-renewable-energy-mmqr"
-      ]
+      ],
+      "id": "methods-002"
     },
     {
       "title": {
@@ -255,7 +267,8 @@
         "zakat-development-sudan",
         "islamic-finance-sudan",
         "islamic-economic-model"
-      ]
+      ],
+      "id": "methods-003"
     },
     {
       "title": {
@@ -266,7 +279,8 @@
       "works": [
         "environmental-kuznets-industrialized-countries",
         "covid-financial-markets"
-      ]
+      ],
+      "id": "methods-004"
     },
     {
       "title": {
@@ -278,7 +292,8 @@
         "green-growth-arab-countries",
         "cryptocurrency-random-forest",
         "ai-us-financial-markets-random-forest"
-      ]
+      ],
+      "id": "methods-005"
     },
     {
       "title": {
@@ -288,7 +303,8 @@
       "detail": "PLS-SEM · Mediation · Moderation",
       "works": [
         "imposter-ai-entrepreneurial-intentions"
-      ]
+      ],
+      "id": "methods-006"
     }
   ],
   "supervision": [
@@ -299,7 +315,8 @@
         "ar": "تطبيق معايير الجودة الشاملة على إدارة المشروع لتحقيق الميزة التنافسية للمؤسسة"
       },
       "group": "doctoral",
-      "source": "CV p. 24"
+      "source": "CV p. 24",
+      "id": "supervision-001"
     },
     {
       "date": "2019-11-26",
@@ -308,7 +325,8 @@
         "ar": "المشاركة في سلاسل القيمة العالمية والتنمية الصناعية في البلدان النامية: قطاع السيارات"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-002"
     },
     {
       "date": "2020-01-20",
@@ -317,7 +335,8 @@
         "ar": "المشاركة في سلاسل القيمة العالمية عبر قطاع الخدمات والتنمية الاقتصادية"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-003"
     },
     {
       "date": "2022-05-30",
@@ -326,7 +345,8 @@
         "ar": "السياسات الاقتصادية وميزان المدفوعات في الدول النامية"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-004"
     },
     {
       "date": "2022-06-14",
@@ -335,7 +355,8 @@
         "ar": "المشاركة في سلاسل القيمة العالمية والتنويع الاقتصادي"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-005"
     },
     {
       "date": "2022-06-23",
@@ -344,7 +365,8 @@
         "ar": "الآثار الساكنة والديناميكية للتكامل الاقتصادي والتنمية"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-006"
     },
     {
       "date": "2023-01-09",
@@ -353,7 +375,8 @@
         "ar": "المزيج التسويقي الدولي وصادرات المنتجات الزراعية"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-007"
     },
     {
       "date": "2023-01-31",
@@ -362,7 +385,8 @@
         "ar": "سعر الصرف الحقيقي التوازني في الجزائر (1970–2018)"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-008"
     },
     {
       "date": "2025-04-06",
@@ -371,7 +395,8 @@
         "ar": "تدابير تيسير التجارة والمشاركة في سلاسل القيمة العالمية بدول OECD (2000–2020)"
       },
       "group": "doctoral",
-      "source": "CV p. 25"
+      "source": "CV p. 25",
+      "id": "supervision-009"
     },
     {
       "date": null,
@@ -380,7 +405,8 @@
         "ar": "تدابير تيسير التجارة والتنمية الاقتصادية في الاقتصادات النامية"
       },
       "group": "doctoral",
-      "source": "CV p. 25; defense date not recorded"
+      "source": "CV p. 25; defense date not recorded",
+      "id": "supervision-010"
     }
   ],
   "teaching": [
@@ -393,7 +419,8 @@
         "en": "Research methodology, literature search and modelling economic phenomena in Islamic finance.",
         "ar": "منهجية البحث العلمي والبحث الوثائقي ونمذجة الظواهر الاقتصادية للمالية الإسلامية."
       },
-      "source": "CV p. 22"
+      "source": "CV p. 22",
+      "id": "teaching-001"
     },
     {
       "title": {
@@ -404,7 +431,8 @@
         "en": "Advanced macroeconomics, international trade econometrics, trade and environment, research methodology and Islamic macroeconomic analysis.",
         "ar": "الاقتصاد الكلي المعمق، النماذج القياسية في التجارة الدولية، التجارة والبيئة، منهجية البحث العلمي والتحليل الاقتصادي الكلي من منظور إسلامي."
       },
-      "source": "CV pp. 23–24"
+      "source": "CV pp. 23–24",
+      "id": "teaching-002"
     },
     {
       "title": {
@@ -415,7 +443,8 @@
         "en": "Macroeconomic analysis and research methodology.",
         "ar": "التحليل الاقتصادي الكلي ومنهجية البحث العلمي."
       },
-      "source": "CV p. 24"
+      "source": "CV p. 24",
+      "id": "teaching-003"
     }
   ],
   "books": [
@@ -426,7 +455,8 @@
         "ar": "تطبيقات التحليل الاقتصادي الكلي: ملخصات مركزة وتمارين مبسطة ومسائل معمقة في النظرية الاقتصادية الكلية"
       },
       "detail": "ISBN 978-9931-625-70-4",
-      "source": "CV p. 4"
+      "source": "CV p. 4",
+      "id": "books-001"
     },
     {
       "year": 2019,
@@ -438,7 +468,8 @@
         "en": "University teaching material",
         "ar": "مطبوعة جامعية"
       },
-      "source": "CV p. 5"
+      "source": "CV p. 5",
+      "id": "books-002"
     },
     {
       "year": 2019,
@@ -447,7 +478,8 @@
         "ar": "نظريات الاقتصاد والتبادل الدولي"
       },
       "url": "https://elearning.univ-eloued.dz/course/view.php?id=2310",
-      "source": "CV p. 5"
+      "source": "CV p. 5",
+      "id": "books-003"
     },
     {
       "year": 2019,
@@ -456,7 +488,8 @@
         "ar": "محاضرات في الاقتصاد العمومي والإصلاحات الاقتصادية"
       },
       "url": "https://elearning.univ-eloued.dz/course/view.php?id=2309",
-      "source": "CV p. 5"
+      "source": "CV p. 5",
+      "id": "books-004"
     }
   ],
   "leadership": [
@@ -467,7 +500,8 @@
         "ar": "مدير الدراسات في التدرج، المركز الجامعي بالوادي"
       },
       "group": "institutional",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-001"
     },
     {
       "date": "2012-09 – 2013-02",
@@ -476,7 +510,8 @@
         "ar": "نائب عميد الكلية المكلف بالدراسات والمسائل المرتبطة بالطلبة"
       },
       "group": "institutional",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-002"
     },
     {
       "date": "2015 – 2019-10-13",
@@ -485,7 +520,8 @@
         "ar": "نائب رئيس خلية ضمان الجودة بالجامعة"
       },
       "group": "institutional",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-003"
     },
     {
       "date": "2015-11 – 2018-04-01",
@@ -494,7 +530,8 @@
         "ar": "رئيس اللجنة العلمية لقسم علوم التسيير"
       },
       "group": "institutional",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-004"
     },
     {
       "date": "2018-04-01 – 2021-04-01",
@@ -503,7 +540,8 @@
         "ar": "رئيس اللجنة العلمية لقسم العلوم التجارية"
       },
       "group": "institutional",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-005"
     },
     {
       "date": "2018-07-16 – 2019-08-21",
@@ -512,7 +550,8 @@
         "ar": "رئيس فريق تكوين مدرسة الدكتوراه في العلوم التجارية"
       },
       "group": "training",
-      "source": "CV p. 38"
+      "source": "CV p. 38",
+      "id": "leadership-006"
     },
     {
       "date": "2020-03-15",
@@ -521,7 +560,8 @@
         "ar": "العضوية في اللجنة الوطنية لمعادلة الشهادات، شعبة العلوم التجارية (القرار الوزاري 249)"
       },
       "group": "national",
-      "source": "CV p. 2; start only"
+      "source": "CV p. 2; start only",
+      "id": "leadership-007"
     },
     {
       "date": "2021",
@@ -530,7 +570,8 @@
         "ar": "اللجان الوطنية لإعداد وتوحيد برامج الاقتصاد الكلي والاقتصاد الكلي المعمق ونظريات النمو"
       },
       "group": "national",
-      "source": "CV p. 2"
+      "source": "CV p. 2",
+      "id": "leadership-008"
     },
     {
       "date": "2011 – 2020-12",
@@ -539,7 +580,8 @@
         "ar": "رئيس تحرير مجلة رؤى اقتصادية (ISSN 2437-0789)"
       },
       "group": "editorial",
-      "source": "CV p. 36"
+      "source": "CV p. 36",
+      "id": "leadership-009"
     }
   ],
   "projects": [
@@ -550,7 +592,8 @@
         "ar": "رئيس مشروع بحث: تأثير المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول النامية"
       },
       "group": "PRFU",
-      "source": "CV p. 3; code requires reconciliation"
+      "source": "CV p. 3; code requires reconciliation",
+      "id": "projects-001"
     },
     {
       "date": "2023",
@@ -559,7 +602,8 @@
         "ar": "عضو مشروع بحث: أثر اقتصاد المعرفة وريادة الأعمال على الارتقاء الصناعي والأداء التجاري في البلدان متوسطة الدخل"
       },
       "group": "PRFU",
-      "source": "CV p. 3"
+      "source": "CV p. 3",
+      "id": "projects-002"
     },
     {
       "date": "2023",
@@ -568,7 +612,8 @@
         "ar": "عضو مشروع بحث: مساهمة المؤسسات المالية الإسلامية في الاستقرار الاقتصادي الكلي"
       },
       "group": "PRFU",
-      "source": "CV p. 3"
+      "source": "CV p. 3",
+      "id": "projects-003"
     },
     {
       "date": "2023",
@@ -577,7 +622,8 @@
         "ar": "عضو مشروع بحث: تقييم المشاريع والخدمات الزراعية بالجنوب الجزائري في ظل سياسة تحقيق الأمن الغذائي"
       },
       "group": "PRFU",
-      "source": "CV p. 3"
+      "source": "CV p. 3",
+      "id": "projects-004"
     },
     {
       "date": "2025-09",
@@ -586,7 +632,8 @@
         "ar": "عضوية فرقة بحث إعادة هندسة الاقتصاد المغاربي في ظل المتغيرات التكنولوجية، مخبر PEDAA"
       },
       "group": "team",
-      "source": "CV p. 3; start only"
+      "source": "CV p. 3; start only",
+      "id": "projects-005"
     }
   ],
   "engagement": [
@@ -604,7 +651,8 @@
         "ai-us-financial-markets-random-forest",
         "imposter-ai-entrepreneurial-intentions"
       ],
-      "source": "Website catalogue"
+      "source": "Website catalogue",
+      "id": "engagement-001"
     },
     {
       "date": "2025",
@@ -620,7 +668,8 @@
         "green-growth-arab-countries",
         "innovation-renewable-energy-mmqr"
       ],
-      "source": "Website catalogue"
+      "source": "Website catalogue",
+      "id": "engagement-002"
     },
     {
       "date": "2013",
@@ -636,7 +685,8 @@
         "islamic-economic-model",
         "zakat-policy-matrix"
       ],
-      "source": "Website catalogue"
+      "source": "Website catalogue",
+      "id": "engagement-003"
     },
     {
       "date": "2026",
@@ -649,7 +699,8 @@
         "ar": "مساهمة في تقييم البحث العلمي وفق السجل الأكاديمي، ضمن مبادرة تشارك فيها وحدة SPRU بجامعة Sussex وRAND Europe، دون أن تعني انتسابا وظيفيا إلى المؤسستين."
       },
       "works": [],
-      "source": "CV p. 35"
+      "source": "CV p. 35",
+      "id": "engagement-004"
     }
   ],
   "collaboration": [
@@ -666,7 +717,8 @@
         "en": "Joint papers · harmonised panel datasets · policy analysis",
         "ar": "مقالات مشتركة · قواعد بانل منسقة · تحليل السياسات"
       },
-      "domain": "trade"
+      "domain": "trade",
+      "id": "collaboration-001"
     },
     {
       "title": {
@@ -681,7 +733,8 @@
         "en": "Comparative empirical research · methodological replication",
         "ar": "بحوث تجريبية مقارنة · إعادة إنتاج منهجية"
       },
-      "domain": "green"
+      "domain": "green",
+      "id": "collaboration-002"
     },
     {
       "title": {
@@ -696,7 +749,8 @@
         "en": "Theoretical models · empirical validation · seminars",
         "ar": "نماذج نظرية · تحقق تجريبي · ندوات علمية"
       },
-      "domain": "islamic"
+      "domain": "islamic",
+      "id": "collaboration-003"
     },
     {
       "title": {
@@ -711,97 +765,186 @@
         "en": "Joint methodological workshops · research mentoring · evidence resources",
         "ar": "ورشات منهجية مشتركة · تأطير بحثي · موارد الأدلة"
       },
-      "domain": "methods"
+      "domain": "methods",
+      "id": "collaboration-004"
     }
   ],
   "researchReferences": {
     "environmental-standards-innovation": {
       "titleAr": "المعايير والمتطلبات البيئية والابتكار: اختبار فرضية بورتر في دول منظمة التعاون والتنمية الاقتصادية",
-      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-innovation-ar.html",
+      "titleEn": "Environmental Standards, Requirements, and Innovation: Testing the Porter Hypothesis in OECD Countries",
+      "urlEn": "https://okbabde-netizen.github.io/environmental-standards-innovation.html",
+      "year": 2026,
+      "source": "Existing bilingual website research catalogue"
     },
     "institutional-quality-gvc-upgrading": {
       "titleAr": "تأثير جودة المؤسسات على المشاركة والارتقاء في سلاسل القيمة العالمية: دليل تجريبي من الدول العربية باستخدام طريقة اللحظات المصححة للانحياز (1996–2020)",
-      "urlAr": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading-ar.html",
+      "titleEn": "Institutional quality, GVC participation, and upgrading: Evidence from Arab countries using bias-corrected method of moments (1996–2020)",
+      "urlEn": "https://okbabde-netizen.github.io/institutional-quality-gvc-upgrading.html",
+      "year": 2026,
+      "source": "Existing bilingual website research catalogue"
     },
     "innovation-renewable-energy-mmqr": {
       "titleAr": "هل يحفز الابتكار الطاقات المتجددة في الدول العربية؟ أدلة من الانحدار الكمي بطريقة العزوم",
-      "urlAr": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr-ar.html",
+      "titleEn": "Does Innovation Drive Renewable Energy in Arab Countries? Insights from Method of Moments Quantile Regression",
+      "urlEn": "https://okbabde-netizen.github.io/innovation-renewable-energy-mmqr.html",
+      "year": 2026,
+      "source": "Existing bilingual website research catalogue"
     },
     "green-growth-arab-countries": {
       "titleAr": "النمو الأخضر في الدول العربية: تحليل تنبؤي باستخدام التعقيد الاقتصادي ومؤشرات الاقتصاد الكلي وخوارزمية XGBoost",
-      "urlAr": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/green-growth-arab-countries-ar.html",
+      "titleEn": "Green Growth in Arab Countries: A Predictive Analysis Based on Economic Complexity and Macroeconomic Indicators Using the XGBoost Machine Learning Algorithm",
+      "urlEn": "https://okbabde-netizen.github.io/green-growth-arab-countries.html",
+      "year": 2026,
+      "source": "Existing bilingual website research catalogue"
     },
     "cryptocurrency-random-forest": {
       "titleAr": "التحليل التنبؤي لتقلب العملات المشفرة باستخدام خوارزمية الغابة العشوائية: أثر مؤشرات الاقتصاد الكلي في بيتكوين وإيثريوم",
-      "urlAr": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/cryptocurrency-random-forest-ar.html",
+      "titleEn": "Predictive analysis of cryptocurrency volatility using the random forest algorithm: the impact of macroeconomic indicators on Bitcoin and Ethereum",
+      "urlEn": "https://okbabde-netizen.github.io/cryptocurrency-random-forest.html",
+      "year": 2025,
+      "source": "Existing bilingual website research catalogue"
     },
     "trade-facilitation-human-development": {
       "titleAr": "هل يسهم تيسير التجارة في التنمية البشرية في البلدان ذات الدخل المتوسط الأدنى؟",
-      "urlAr": "https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/trade-facilitation-human-development-ar.html",
+      "titleEn": "Does Trade Facilitation Matter for Human Development in Lower-Middle-Income Countries?",
+      "urlEn": "https://okbabde-netizen.github.io/trade-facilitation-human-development.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "ai-us-financial-markets-random-forest": {
       "titleAr": "الذكاء الاصطناعي وأداء الأسواق المالية: أدلة تجريبية حول آثار ChatGPT في أداء الأسواق المالية الأمريكية باستخدام خوارزميات التعلم الآلي",
-      "urlAr": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest-ar.html",
+      "titleEn": "Artificial Intelligence and Financial Markets Performance: Empirical Evidence of ChatGPT's Effects on the Performance of US Financial Markets Using Machine Learning Algorithms",
+      "urlEn": "https://okbabde-netizen.github.io/ai-us-financial-markets-random-forest.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "imposter-ai-entrepreneurial-intentions": {
       "titleAr": "متلازمة المحتال والنوايا الريادية: دور الذكاء الاصطناعي لدى طالبات جامعة تيزي وزو، الجزائر",
-      "urlAr": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions-ar.html",
+      "titleEn": "Imposter Syndrome and Entrepreneurial Intentions: The Influence of AI Among Female Students in Tizi Ouzou, Algeria",
+      "urlEn": "https://okbabde-netizen.github.io/imposter-ai-entrepreneurial-intentions.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "environmental-regulation-trade-flows": {
       "titleAr": "أثر التنظيم البيئي على التدفقات التجارية في دول منظمة التعاون الاقتصادي والتنمية: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
-      "urlAr": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows-ar.html",
+      "titleEn": "The Impact of Environmental Regulation on Trade Flows in OECD Countries: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "urlEn": "https://okbabde-netizen.github.io/environmental-regulation-trade-flows.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "environmental-standards-trade": {
       "titleAr": "أثر المعايير والمتطلبات البيئية في تحرير التجارة: أدلة تجريبية من دول منظمة التعاون والتنمية الاقتصادية",
-      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/environmental-standards-trade-ar.html",
+      "titleEn": "The Impact of Environmental Standards and Requirements on Trade Liberalization: Empirical Evidence from OECD Countries",
+      "urlEn": "https://okbabde-netizen.github.io/environmental-standards-trade.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "logistics-gvc-arab-countries": {
       "titleAr": "تأثير الأداء اللوجستي على المشاركة في سلاسل القيمة العالمية في الدول العربية",
-      "urlAr": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries-ar.html",
+      "titleEn": "The Impact of Logistics Performance on Participation in Global Value Chains in Arab Countries",
+      "urlEn": "https://okbabde-netizen.github.io/logistics-gvc-arab-countries.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "covid-financial-markets": {
       "titleAr": "التغيرات الهيكلية في تأثير جائحة كوفيد-19 على أداء الأسواق المالية: تحليل سوق الأسهم باستخدام المربعات الصغرى مع الانقطاعات الهيكلية",
-      "urlAr": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/covid-financial-markets-ar.html",
+      "titleEn": "Structural Changes in the Impact of Covid-19 Pandemic on the Performance of Financial Markets. Stock Market by Using Least Squares WHTI Breaks",
+      "urlEn": "https://okbabde-netizen.github.io/covid-financial-markets.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "corruption-economic-growth": {
       "titleAr": "العلاقة بين الفساد والنمو الاقتصادي: أدلة تجريبية من نماذج العتبة الديناميكية للبيانات الطولية",
-      "urlAr": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/corruption-economic-growth-ar.html",
+      "titleEn": "Corruption and Economic Growth Nexus: Empirical Evidence From Dynamic Threshold Panel Data",
+      "urlEn": "https://okbabde-netizen.github.io/corruption-economic-growth.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "renewable-energy": {
       "titleAr": "التنظيم البيئي والطاقات المتجددة: أدلة من الانحدار الكمي غير الشرطي المعمم للبيانات الطولية",
-      "urlAr": "https://okbabde-netizen.github.io/renewable-energy-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/renewable-energy-ar.html",
+      "titleEn": "Environmental Regulation and Renewable Energies: Evidence from Generalized Panel Unconditional Quantile Regression",
+      "urlEn": "https://okbabde-netizen.github.io/renewable-energy.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "growth-acceleration": {
       "titleAr": "محددات تسارع النمو في شرق آسيا والشرق الأوسط وشمال إفريقيا: أدلة تجريبية من نماذج التأثيرات المختلطة",
-      "urlAr": "https://okbabde-netizen.github.io/growth-acceleration-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/growth-acceleration-ar.html",
+      "titleEn": "Growth Acceleration Determinants in East Asia and MENA: Empirical Evidence from Mixed Effect Models",
+      "urlEn": "https://okbabde-netizen.github.io/growth-acceleration.html",
+      "year": 2024,
+      "source": "Existing bilingual website research catalogue"
     },
     "environmental-kuznets-industrialized-countries": {
       "titleAr": "فرضية منحنى كوزنتس البيئي في الدول الصناعية: مقاربة قياسية من الجيل الثاني",
-      "urlAr": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries-ar.html",
+      "titleEn": "The Environmental Kuznets Curve Hypothesis in Industrialized Countries: A Second Generation Econometric Approach",
+      "urlEn": "https://okbabde-netizen.github.io/environmental-kuznets-industrialized-countries.html",
+      "year": 2022,
+      "source": "Existing bilingual website research catalogue"
     },
     "zakat-development-sudan": {
       "titleAr": "قياس أثر الزكاة في تحقيق التنمية الاقتصادية: دراسة حالة السودان خلال الفترة 1996–2016",
-      "urlAr": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/zakat-development-sudan-ar.html",
+      "titleEn": "Measuring the Impact of Zakat on Economic Development: The Case of Sudan, 1996–2016",
+      "urlEn": "https://okbabde-netizen.github.io/zakat-development-sudan.html",
+      "year": 2020,
+      "source": "Existing bilingual website research catalogue"
     },
     "islamic-finance-sudan": {
       "titleAr": "نمذجة أثر التمويل الإسلامي على متغيرات الاقتصاد الكلي في السودان",
-      "urlAr": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/islamic-finance-sudan-ar.html",
+      "titleEn": "Modeling the Impact of Islamic Finance on Macroeconomic Variables in Sudan",
+      "urlEn": "https://okbabde-netizen.github.io/islamic-finance-sudan.html",
+      "year": 2020,
+      "source": "Existing bilingual website research catalogue"
     },
     "algerian-economy-ardl": {
       "titleAr": "محددات الاقتصاد الجزائري: مقاربة الانحدار الذاتي للإبطاءات الموزعة",
-      "urlAr": "https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/algerian-economy-ardl-ar.html",
+      "titleEn": "Determinants of the Algerian Economy: Autoregressive Distributed Lag Approach",
+      "urlEn": "https://okbabde-netizen.github.io/algerian-economy-ardl.html",
+      "year": 2018,
+      "source": "Existing bilingual website research catalogue"
     },
     "gvc-economic-development": {
       "titleAr": "أثر المشاركة في سلاسل القيمة العالمية على التنمية الاقتصادية في الدول العربية: دراسة حالة عينة من الدول العربية خلال الفترة 1995–2015",
-      "urlAr": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/gvc-economic-development-ar.html",
+      "titleEn": "The Effect of Participation in Global Value Chains on Economic Development in the Arab Country: Case of Some Selected Arab Countries (1995-2015)",
+      "urlEn": "https://okbabde-netizen.github.io/gvc-economic-development.html",
+      "year": 2018,
+      "source": "Existing bilingual website research catalogue"
     },
     "islamic-economic-model": {
       "titleAr": "نحو بناء نموذج اقتصادي إسلامي: نمذجة كلية لمرتكزات الاقتصاد الإسلامي وفق النظريات الاقتصادية",
-      "urlAr": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html",
+      "titleEn": "Towards the Construction of an Islamic Economic Model: Modeling Rules of Islamic Economics According to Economic Theories",
+      "urlEn": "https://okbabde-netizen.github.io/islamic-economic-model.html",
+      "year": 2013,
+      "source": "Existing bilingual website research catalogue"
     },
     "zakat-policy-matrix": {
       "titleAr": "مصفوفة أدوات السياسة الزكوية: مقترح مستقل ضمن السياسة الاقتصادية",
-      "urlAr": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html"
+      "urlAr": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html",
+      "titleEn": "Matrix of Zakat Policy Tools: A Separate Proposal on Economic Policy",
+      "urlEn": "https://okbabde-netizen.github.io/zakat-policy-matrix.html",
+      "year": 2013,
+      "source": "Existing bilingual website research catalogue"
     }
   }
 }

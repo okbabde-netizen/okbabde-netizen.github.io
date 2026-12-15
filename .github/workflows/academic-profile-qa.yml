@@ -1,11 +1,11 @@
 name: Academic profile bilingual quality checks
 on:
   push:
-    branches: [feature/academic-profile-aica]
-    paths: ['academic-profile*', '.github/workflows/academic-profile-qa.yml', 'index.html', 'ar.html', 'sitemap.xml']
+    branches: [main, 'feature/academic-profile-*']
+    paths: ['academic-profile*', '.github/scripts/aica_sync.mjs', '.github/workflows/academic-profile-qa.yml', 'index.html', 'ar.html', 'sitemap.xml']
   pull_request:
     branches: [main]
-    paths: ['academic-profile*']
+    paths: ['academic-profile*', '.github/scripts/aica_sync.mjs', '.github/workflows/academic-profile-qa.yml']
 permissions:
   contents: read
 jobs:
@@ -18,14 +18,13 @@ jobs:
         with:
           node-version: '22'
       - run: node --check academic-profile.js
+      - run: node .github/scripts/aica_sync.mjs --check
       - name: Static privacy and bilingual link checks
         run: |
           python3 - <<'PY'
           import json,re,pathlib,urllib.parse,xml.etree.ElementTree as ET
           d=json.loads(pathlib.Path('academic-profile-data.json').read_text())
-          assert len(d['supervision'])==10 and sum(bool(x['date']) for x in d['supervision'])==9
-          assert len(d['domains'])==6 and len(d['methods'])==6 and len(d['collaboration'])==4
-          assert len(d['researchReferences'])==22
+          assert all(d[k] for k in ['supervision','domains','methods','collaboration','researchReferences'])
           for s in ['','-ar']:
               path=pathlib.Path('academic-profile'+s+'.html')
               content=path.read_text()
@@ -51,7 +50,7 @@ jobs:
           for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8765/academic-profile.html -o /dev/null && break; sleep 1; done
           node <<'JS'
           const {chromium}=require('playwright'),{AxeBuilder}=require('@axe-core/playwright'),assert=require('node:assert/strict');
-          const root='http://127.0.0.1:8765/';
+          const root='http://127.0.0.1:8765/',data=require('./academic-profile-data.json');
           (async()=>{const b=await chromium.launch();try{
             for(const ar of [false,true])for(const width of [390,768,1440]){
               const ctx=await b.newContext({viewport:{width,height:950}});
@@ -63,9 +62,9 @@ jobs:
               assert.equal((await p.goto(root+slug)).status(),200);
               await p.evaluate(()=>document.fonts.ready);
               assert.equal(await p.locator('.ap-section').count(),7);
-              assert.equal(await p.locator('#research .ap-card').count(),6);
-              assert.equal(await p.locator('#methods .ap-card').count(),6);
-              assert.equal(await p.locator('#collaboration .ap-card').count(),4);
+              assert.equal(await p.locator('#research .ap-card').count(),data.domains.length);
+              assert.equal(await p.locator('#methods .ap-card').count(),data.methods.length);
+              assert.equal(await p.locator('#collaboration .ap-card').count(),data.collaboration.length);
               assert.ok(await p.locator('.ap-portrait img').evaluate(async i=>{await i.decode();return i.naturalWidth>0}));
               await p.locator('#research details summary').first().click();assert.ok(await p.locator('#research details').first().evaluate(d=>d.open));
               await p.locator('#ap-print').click();assert.ok(await p.evaluate(()=>window.__printCalled));assert.ok(await p.locator('#research details').first().evaluate(d=>d.open));
