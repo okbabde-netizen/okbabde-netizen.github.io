@@ -1876,22 +1876,22 @@
         "ar": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html#explorers"
       },
       "editorialImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-        "width": 2700,
-        "height": 1800,
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Spice_market_Istanbul_2013_1.jpg",
+        "width": 3000,
+        "height": 2000,
         "mimeType": "image/jpeg",
-        "purpose": "Contextual photograph of Istanbul market, January 2013; not conference documentation",
+        "purpose": "Contextual photograph of a Spice Bazaar stall, Istanbul, August 2013; not conference documentation",
         "alt": {
-          "en": "Grand Bazaar in Istanbul, January 2013",
-          "ar": "السوق الكبير في إسطنبول، يناير 2013"
+          "en": "Spice Bazaar stall in Istanbul, August 2013",
+          "ar": "سوق التوابل في إسطنبول، أغسطس 2013"
         },
-        "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_Grand_Bazaar,_Istanbul.jpg",
-        "credit": "Maksym Kozlenko / Wikimedia Commons",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spice_market_Istanbul_2013_1.jpg",
+        "credit": "Karelj / Wikimedia Commons",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
         "webImage": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-          "width": 2700,
-          "height": 1800,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Spice_market_Istanbul_2013_1.jpg",
+          "width": 3000,
+          "height": 2000,
           "mimeType": "image/jpeg"
         },
         "localFallback": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg"
