@@ -22,7 +22,22 @@ function loadGuide(tool){
  frame.onload=()=>{
   try{
    const d=frame.contentDocument,script=d.createElement('script');
-   script.src=ar?'scopus-guide-ar.js?v=20261216authorial2':'scopus-guide-en.js?v=20261216voice5';
+   script.src=ar?'scopus-guide-ar.js?v=20261216authorial2':'scopus-guide-en.js?v=20261216voice6';
+   if(!ar){
+    const applyEnglishOverrides=()=>{
+     const h=d.querySelector('.top h1');
+     if(h)h.textContent=tool==='compare'?'Journal comparison lab':'Scopus Diamond Open Access Journal Guide';
+     const p=d.querySelector('.top p');
+     if(p&&tool==='compare')p.textContent='Filter journals, add up to four titles, then compare recorded fee status, editorial indicators and sources.';
+     const summary=d.querySelector('#areaSummary h2');
+     if(summary)summary.textContent='Journal records by field and fee status';
+     const label=d.querySelector('label[for="status"]');
+     if(label)label.textContent='Recorded fee status';
+     d.querySelectorAll('body *').forEach(n=>{if(n.children.length===0&&n.textContent.includes('Journal-specific details are available in the linked verification sources.'))n.textContent=n.textContent.replaceAll('Journal-specific details are available in the linked verification sources.','Journal source links.')});
+    };
+    applyEnglishOverrides();
+    script.onload=()=>{applyEnglishOverrides();const observer=new MutationObserver(applyEnglishOverrides);observer.observe(d.body,{subtree:true,childList:true,characterData:true});setTimeout(()=>observer.disconnect(),3000)};
+   }
    script.onerror=()=>{status.hidden=false;status.textContent=ar?'تعذر تحميل واجهة الدليل.':'The English interface could not be loaded.'};
    d.head.appendChild(script);
   }catch(e){status.hidden=false;status.textContent=ar?'تعذر تهيئة واجهة الدليل.':'The guide interface could not be initialized.'}
