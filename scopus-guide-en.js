@@ -208,6 +208,8 @@ function repairEnglishCopy(){
    if(n.getAttribute(attr)==="Journal-specific details are available in the linked verification sources.")n.removeAttribute(attr);
   }
  });
+ const guideHeading=document.querySelector(".top h1");
+ if(guideHeading)guideHeading.textContent=tool==="compare"?"Journal comparison lab":"Scopus Diamond Open Access Journal Guide";
  document.querySelectorAll("body *").forEach(n=>{
   if(n.children.length===0&&n.textContent.startsWith("Source-list note:"))n.textContent=n.textContent.replace(/^Source-list note:/,"Recorded fee evidence:");
  });
@@ -229,7 +231,7 @@ function repairEnglishCopy(){
  let tool="";try{tool=new URLSearchParams(parent.location.search).get("tool")||new URLSearchParams(location.search).get("tool")}catch{tool=new URLSearchParams(location.search).get("tool")}
  if(tool==="compare"){
   const p=document.querySelector(".top p");
-  if(p&&p.textContent!=="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.")p.textContent="Filter journals, add up to four titles, then compare audit status, recorded indicators and verification links.";
+  if(p&&p.textContent!=="Filter journals, add up to four titles, then compare recorded fee status, editorial indicators and sources.")p.textContent="Filter journals, add up to four titles, then compare recorded fee status, editorial indicators and sources.";
   document.querySelectorAll(".compare-help").forEach(n=>{const v="Add up to four journals to compare the available indicators. Official disclosures are kept separate from measurements calculated from article dates. Sources and samples are shown where available. These indicators do not rank journal quality.";if(n.textContent!==v)n.textContent=v});
   document.querySelectorAll(".kwb-criteria-note").forEach(n=>{const v="Choose a criterion to display its values, or use the menu to jump to a specific criterion. Colours distinguish journals and do not indicate rank.";if(n.textContent!==v)n.textContent=v});
  }
