@@ -10,7 +10,10 @@ dialog .library-item:has(.editorial-thumb){grid-template-columns:100px minmax(0,
 .wos-profile .icon{width:19px;height:19px;flex-shrink:0}
 .hero .identifiers{flex-wrap:wrap;row-gap:4px}
 @media(min-width:1100px){.hero .identifiers a{padding-inline:6px;font-size:clamp(.64rem,.78vw,.75rem)}.hero .identifiers .icon{width:18px;height:18px}.hero .identifiers .orcid{width:22px;height:22px}.hero .identifiers a:first-child{padding-inline-start:0}.hero .identifiers a:last-child{padding-inline-end:0}}
-@media(max-width:480px){.library-item:has(.editorial-thumb),dialog .library-item:has(.editorial-thumb){grid-template-columns:minmax(0,80px) minmax(0,1fr);column-gap:10px}.library-item .editorial-thumb{aspect-ratio:1.1;object-fit:cover}.feature-actions{gap:8px}}
+@media(max-width:480px){.library-item:has(.editorial-thumb),dialog .library-item:has(.editorial-thumb){grid-template-columns:minmax(0,80px) minmax(0,1fr);column-gap:10px}.library-item .editorial-thumb{aspect-ratio:10/9;object-fit:cover}.feature-actions{gap:8px}}
 
 /* The same image box is used for raster photos and SVG fallbacks; no per-image geometry. */
 @media(max-width:480px){.library-item .editorial-thumb{width:100%;aspect-ratio:10/9;object-fit:cover;object-position:center}}
+
+/* Conceptual illustrations keep their full content within the common card frame. */
+.library-item .editorial-thumb[src$='-editorial-card.webp']{object-fit:contain;background:#edf3f3}
