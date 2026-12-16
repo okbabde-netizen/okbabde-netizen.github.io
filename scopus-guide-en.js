@@ -186,6 +186,28 @@ new MutationObserver(records=>records.forEach(r=>{if(r.type==="characterData")tr
 if(window.KWBComparison&&typeof window.KWBComparison.render==="function"){const render=window.KWBComparison.render;const labels=["Journal title","ISSN / eISSN","Recorded fee status","SCImago 2025 quartile","SJR 2025","H-Index","Acceptance rate · officially reported","Time to first response · reported","Peer review period · reported","Time from acceptance to publication · reported","Submission to publication · reported (DOAJ/journal)","Peer review model","Review time · from articles (median | mean)","Time from acceptance to publication · from articles (median | mean)","Full cycle · from articles (median | mean)","Articles reviewed in the sample","Additional editorial indicators","Indicator source","Links to indicator sources and sample","Subjects","Fields","Country and publisher","DOAJ status","Indexing and verification links"];window.KWBComparison.render=function(mount,list,rows,options={}){const enRows=rows.map((row,i)=>Array.isArray(row)?[labels[i]||translate(row[0]),row[1]]:row);return render.call(this,mount,list,enRows,{...options,ar:false})};if(typeof window.renderComparison==="function")window.renderComparison()}
 
 function repairEnglishCopy(){
+ const eyebrow=document.querySelector(".eyebrow");
+ if(eyebrow)eyebrow.textContent="2026 • Diamond open access • Journal directory";
+ const intro=document.querySelector(".top p");
+ if(intro)intro.textContent="This guide brings together 2,072 journal records in economics, business, accounting and the social sciences. It presents recorded fee and submission status alongside SCImago 2025 quartile and subject information, with links to journal and indexing sources.";
+ const summaryTitle=document.querySelector("#areaSummary h2");
+ if(summaryTitle)summaryTitle.textContent="Journal records by field and fee status";
+ const notes=document.getElementById("notes");
+ if(notes){
+  const paragraphs=notes.querySelectorAll("p");
+  if(paragraphs[0])paragraphs[0].textContent="The records are organized by SCImago 2025 quartile and the fee and submission status recorded for this edition: confirmed fee-free, temporarily closed to submissions, mandatory fees, discontinued or inactive, and further verification needed.";
+  if(paragraphs[1])paragraphs[1].textContent="This edition records the sources available at the stated snapshot. Journal policies and submission status can change; authors should consult the journal’s current policy before submitting.";
+ }
+ const footer=document.querySelector(".footer");
+ if(footer)footer.textContent="Source-list snapshot: 13 December 2026 • Quartile data: SCImago 2025";
+ document.querySelectorAll("[aria-label],[title]").forEach(n=>{
+  for(const attr of ["aria-label","title"]){
+   if(n.getAttribute(attr)==="Journal-specific details are available in the linked verification sources.")n.removeAttribute(attr);
+  }
+ });
+ document.querySelectorAll("body *").forEach(n=>{
+  if(n.children.length===0&&n.textContent.startsWith("Source-list note:"))n.textContent=n.textContent.replace(/^Source-list note:/,"Recorded fee evidence:");
+ });
  const quart=document.getElementById("quartileSummary");
  if(quart)quart.textContent="Quartile distribution: Q1: 423 • Q2: 614 • Q3: 630 • Q4: 401 • Unranked: 4";
  const coverage=document.getElementById("metricCoverage");
