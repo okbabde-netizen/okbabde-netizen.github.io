@@ -9,7 +9,9 @@ function applyAuthorialCopy(){
  const intro=document.querySelector(".top p");
  if(intro)intro.textContent="يضم هذا الدليل سجلات 2,072 مجلة في الاقتصاد وإدارة الأعمال والمحاسبة والعلوم الاجتماعية. ويعرض حالة الرسوم والاستقبال المسجلة إلى جانب الربع والتخصص، مع روابط المجلات والفهارس ومؤشرات القبول والتحكيم والنشر.";
  const summaryTitle=document.querySelector("#areaSummary h2");
- if(summaryTitle)summaryTitle.textContent="سجلات المجلات حسب المجال وحالة الرسوم";
+ if(summaryTitle&&summaryTitle.textContent!=="سجلات المجلات حسب المجال وحالة الرسوم")summaryTitle.textContent="سجلات المجلات حسب المجال وحالة الرسوم";
+ const statusLabel=document.querySelector('label[for="status"]');
+ if(statusLabel&&statusLabel.textContent.trim()!=="حالة الرسوم والاستقبال")statusLabel.textContent="حالة الرسوم والاستقبال";
  const notes=document.getElementById("notes");
  if(notes){
   const paragraphs=notes.querySelectorAll("p");
