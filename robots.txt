@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://okbabde-netizen.github.io/sitemap.xml
+Sitemap: https://okbabde-netizen.github.io/research-feed.xml
