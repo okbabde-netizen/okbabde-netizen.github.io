@@ -22,7 +22,7 @@ function loadGuide(tool){
  frame.onload=()=>{
   try{
    const d=frame.contentDocument,script=d.createElement('script');
-   script.src=ar?'scopus-guide-ar.js?v=20261216authorial2':'scopus-guide-en.js?v=20261216voice4';
+   script.src=ar?'scopus-guide-ar.js?v=20261216authorial2':'scopus-guide-en.js?v=20261216voice5';
    script.onerror=()=>{status.hidden=false;status.textContent=ar?'تعذر تحميل واجهة الدليل.':'The English interface could not be loaded.'};
    d.head.appendChild(script);
   }catch(e){status.hidden=false;status.textContent=ar?'تعذر تهيئة واجهة الدليل.':'The guide interface could not be initialized.'}
