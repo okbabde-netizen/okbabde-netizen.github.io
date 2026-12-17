@@ -1794,25 +1794,29 @@
         "ar": "https://okbabde-netizen.github.io/islamic-economic-model-ar.html#explorers"
       },
       "editorialImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-        "width": 2700,
-        "height": 1800,
+        "url": "https://okbabde-netizen.github.io/assets/editorial/islamic-economic-model-editorial.jpg",
+        "width": 1200,
+        "height": 630,
         "mimeType": "image/jpeg",
-        "purpose": "Contextual photograph of Istanbul market, January 2013; not conference documentation",
+        "purpose": "Conceptual editorial illustration for discovery and social sharing; not original scientific evidence or conference documentation.",
         "alt": {
-          "en": "Grand Bazaar in Istanbul, January 2013",
-          "ar": "السوق الكبير في إسطنبول، يناير 2013"
+          "en": "Conceptual illustration of Islamic macroeconomic flows, zakat and aggregate equilibrium",
+          "ar": "رسم مفاهيمي للتدفقات الاقتصادية الكلية والزكاة والتوازن الاقتصادي"
         },
-        "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_Grand_Bazaar,_Istanbul.jpg",
-        "credit": "Maksym Kozlenko / Wikimedia Commons",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "provenance": "AI-generated editorial illustration approved by the author for preview",
+        "sourceDimensions": {
+          "width": 1448,
+          "height": 1086
+        },
+        "style": "Conceptual editorial illustration",
+        "socialImageResampled": false,
         "webImage": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-          "width": 2700,
-          "height": 1800,
-          "mimeType": "image/jpeg"
+          "url": "https://okbabde-netizen.github.io/assets/editorial/islamic-economic-model-editorial-card.webp",
+          "width": 640,
+          "height": 480,
+          "mimeType": "image/webp"
         },
-        "localFallback": "https://okbabde-netizen.github.io/islamic-economic-model-graphical-abstract.svg"
+        "derivativePolicy": "Aspect-preserving fit for social image; full 4:3 artwork retained in display version."
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/islamic-economic-model-graphical-abstract.svg",
@@ -1876,25 +1880,29 @@
         "ar": "https://okbabde-netizen.github.io/zakat-policy-matrix-ar.html#explorers"
       },
       "editorialImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-        "width": 2700,
-        "height": 1800,
+        "url": "https://okbabde-netizen.github.io/assets/editorial/zakat-policy-matrix-editorial.jpg",
+        "width": 1200,
+        "height": 630,
         "mimeType": "image/jpeg",
-        "purpose": "Contextual photograph of Istanbul market, January 2013; not conference documentation",
+        "purpose": "Conceptual editorial illustration for discovery and social sharing; not original scientific evidence or conference documentation.",
         "alt": {
-          "en": "Grand Bazaar in Istanbul, January 2013",
-          "ar": "السوق الكبير في إسطنبول، يناير 2013"
+          "en": "Conceptual illustration of zakat policy instruments, inflation and recession",
+          "ar": "رسم مفاهيمي لأدوات السياسة الزكوية والتضخم والركود"
         },
-        "source": "https://commons.wikimedia.org/wiki/File:2013-01-02_Grand_Bazaar,_Istanbul.jpg",
-        "credit": "Maksym Kozlenko / Wikimedia Commons",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "provenance": "AI-generated editorial illustration approved by the author for preview",
+        "sourceDimensions": {
+          "width": 1448,
+          "height": 1086
+        },
+        "style": "Conceptual editorial illustration",
+        "socialImageResampled": false,
         "webImage": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2013-01-02_Grand_Bazaar%2C_Istanbul.jpg",
-          "width": 2700,
-          "height": 1800,
-          "mimeType": "image/jpeg"
+          "url": "https://okbabde-netizen.github.io/assets/editorial/zakat-policy-matrix-editorial-card.webp",
+          "width": 640,
+          "height": 480,
+          "mimeType": "image/webp"
         },
-        "localFallback": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg"
+        "derivativePolicy": "Aspect-preserving fit for social image; full 4:3 artwork retained in display version."
       },
       "graphicalAbstract": {
         "en": "https://okbabde-netizen.github.io/zakat-policy-matrix-graphical-abstract.svg",

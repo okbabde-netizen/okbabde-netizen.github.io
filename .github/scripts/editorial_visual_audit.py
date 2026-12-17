@@ -23,6 +23,7 @@ def raster_dims(b, mime):
  return jpeg_dims(b)
 assert cat['researcher']['webOfScience']==wos
 assert cat['researcher']['researcherID']=='ADW-0029-2022'
+assert len({p['editorialImage']['url'] for p in cat['publications']}) == len(cat['publications']), 'Duplicate editorial images'
 for p in cat['publications']:
  e=p['editorialImage']; external=urlparse(e['url']).netloc!='okbabde-netizen.github.io'
  if external:
@@ -59,6 +60,7 @@ for home in ('index.html','ar.html','publications.html','publications-ar.html','
  assert wos in s
  if home in ('index.html','ar.html','publications.html','publications-ar.html'):
   assert s.count('class="editorial-thumb"')==len(cat['publications'])
+  assert all('aspect-ratio' not in tag for tag in re.findall(r'<img\b[^>]*class="editorial-thumb"[^>]*>', s)), 'Inline thumbnail geometry overrides responsive CSS'
   for p in cat['publications']:
    e=p['editorialImage']
    if urlparse(e['url']).netloc!='okbabde-netizen.github.io':
