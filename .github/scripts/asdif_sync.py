@@ -17,7 +17,8 @@ A = "http://www.w3.org/2005/Atom"
 CORE = [("", "ar.html"), ("publications.html", "publications-ar.html"),
         ("research-resources.html", "research-resources-ar.html"),
         ("research-topics.html", "research-topics-ar.html"),
-        ("academic-profile.html", "academic-profile-ar.html")]
+        ("academic-profile.html", "academic-profile-ar.html"),
+        ("academic-library.html", "academic-library-ar.html")]
 ET.register_namespace("", S)
 ET.register_namespace("xhtml", X)
 
