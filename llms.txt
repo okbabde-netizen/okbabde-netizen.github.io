@@ -11,6 +11,7 @@ Original publications and publisher records take precedence. Research summaries 
 - [Academic Profile & Career | Okba Abdelaoui](https://okbabde-netizen.github.io/academic-profile.html) — [Arabic](https://okbabde-netizen.github.io/academic-profile-ar.html)
 - [Academic Library | Okba Abdelaoui](https://okbabde-netizen.github.io/academic-library.html) — [Arabic](https://okbabde-netizen.github.io/academic-library-ar.html)
 - [Applications of Macroeconomic Analysis | Okba Abdelaoui](https://okbabde-netizen.github.io/macroeconomic-analysis-book.html) — [Arabic](https://okbabde-netizen.github.io/macroeconomic-analysis-book-ar.html)
+- [Intellectual Foundations & Introduction | Okba Abdelaoui](https://okbabde-netizen.github.io/macroeconomic-analysis-introduction.html) — [Arabic](https://okbabde-netizen.github.io/macroeconomic-analysis-introduction-ar.html)
 - [Scholarly Guides & Resources | Okba Abdelaoui](https://okbabde-netizen.github.io/scholarly-guides.html) — [Arabic](https://okbabde-netizen.github.io/scholarly-guides-ar.html)
 - [Knowledge Without Barriers | Okba Abdelaoui](https://okbabde-netizen.github.io/knowledge-without-barriers.html) — [Arabic](https://okbabde-netizen.github.io/knowledge-without-barriers-ar.html)
 - [Research catalogue (JSON)](https://okbabde-netizen.github.io/research-catalogue.json)
