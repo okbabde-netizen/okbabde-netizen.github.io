@@ -3,3 +3,6 @@
 
 /* Original cover: show the front panel, not the spine or back. */
 .lib .book-cover-panel{align-items:center;justify-content:center;padding:clamp(1.25rem,3vw,2rem);background:linear-gradient(145deg,#0a273e,#0b525b);min-height:0}.lib .book-cover-frame{margin:0;position:relative;direction:ltr;width:min(100%,218px);aspect-ratio:975/1527;overflow:hidden;box-shadow:0 12px 25px #0005;border-radius:2px;background:#ecefdc}.lib .book-cover-frame img{display:block;position:absolute;left:0;top:0;width:210.051282%;height:auto;max-width:none}.lib .book-detail .book-title{font-size:clamp(1.65rem,3vw,2.65rem);max-width:none;line-height:1.35}.lib .book-breadcrumb{margin-bottom:1.2rem;color:var(--l-muted);font-size:.9rem}.lib .secondary-book-action{background:transparent;border:1px solid var(--l-teal);color:var(--l-teal)}.lib .secondary-book-action:hover{background:#e9f3f2}.lib #book-outline{scroll-margin-top:1.2rem}.lib #book-outline .outline li{padding:1rem;min-height:64px;align-items:center}@media(max-width:580px){.lib .book-cover-frame{width:min(100%,190px)}}
+
+/* English cover adaptation: standalone portrait, without the Arabic spread crop. */
+.lib .book-cover-frame.book-cover-english{aspect-ratio:3/4}.lib .book-cover-frame.book-cover-english img{width:100%;height:100%;object-fit:contain}
