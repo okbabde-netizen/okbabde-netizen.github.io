@@ -18,7 +18,8 @@ CORE = [("", "ar.html"), ("publications.html", "publications-ar.html"),
         ("research-resources.html", "research-resources-ar.html"),
         ("research-topics.html", "research-topics-ar.html"),
         ("academic-profile.html", "academic-profile-ar.html"),
-        ("academic-library.html", "academic-library-ar.html")]
+        ("academic-library.html", "academic-library-ar.html"),
+        ("macroeconomic-analysis-book.html", "macroeconomic-analysis-book-ar.html")]
 ET.register_namespace("", S)
 ET.register_namespace("xhtml", X)
 
